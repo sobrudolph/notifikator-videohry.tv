@@ -4,7 +4,9 @@ Beží v GitHub Actions. Tajné hodnoty berie len z premenných prostredia
 (GitHub Secrets) a NIKDY ich nevypisuje:
   ESHOP_URL           – živý odkaz na export (skladové číslo + názov)
   VAPID_PRIVATE_KEY   – tajný kľúč pre push notifikácie
-  ALL_SECRETS         – JSON všetkých secrets; berú sa z neho PUSH_SUB_* (zariadenia)
+
+Zoznam telefónov (kto si zapol notifikácie) je v Cloudflare Workeri (worker/),
+adresa v docs/data/worker.json, prístupový kľúč sa odvodí z VAPID_PRIVATE_KEY.
 
 Do repozitára (verejne) zapisuje:
   docs/data/stav.json     – len HMAC odtlačky položiek (zoznam skladu z nich nevyčítať)
@@ -25,7 +27,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
-VERZIA = "0.01"
+VERZIA = "0.02"
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 STAV = DATA / "stav.json"
@@ -175,27 +177,45 @@ def zapis_json(p: Path, data) -> None:
 
 
 # ---------------------------------------------------------------- push
-def zariadenia() -> list[tuple[str, dict]]:
+def worker_url() -> str:
+    url = (os.environ.get("WORKER_URL") or "").strip()
+    if not url:
+        url = (nacitaj_json(DATA / "worker.json", {}) or {}).get("url", "")
+    return url.rstrip("/")
+
+
+def worker_token() -> str:
+    """Prístupový kľúč k Workerovi – odvodený z VAPID_PRIVATE_KEY (rovnako ako pri nasadení)."""
+    kluc = os.environ.get("VAPID_PRIVATE_KEY", "").strip().encode()
+    return hmac.new(kluc, b"worker-admin", hashlib.sha256).hexdigest()
+
+
+def worker(cesta: str, data: dict | None = None) -> dict:
+    req = urllib.request.Request(
+        worker_url() + cesta,
+        data=json.dumps(data).encode() if data is not None else None,
+        headers={"Authorization": "Bearer " + worker_token(), "Content-Type": "application/json",
+                 "User-Agent": "Notifikator/1.0"},
+        method="POST" if data is not None else "GET",
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def zariadenia() -> list[dict]:
+    if not worker_url():
+        log("⚠ Worker ešte nie je nasadený (chýba docs/data/worker.json).")
+        return []
     try:
-        vsetky = json.loads(os.environ.get("ALL_SECRETS") or "{}")
-    except json.JSONDecodeError:
-        vsetky = {}
-    out = []
-    for meno, hodnota in sorted(vsetky.items()):
-        if not meno.upper().startswith("PUSH_SUB"):
-            continue
-        try:
-            sub = json.loads(hodnota)
-            if sub.get("endpoint") and sub.get("keys"):
-                out.append((meno, sub))
-            else:
-                log(f"⚠ {meno}: nie je platný kód zariadenia.")
-        except (json.JSONDecodeError, AttributeError):
-            log(f"⚠ {meno}: nie je platný JSON kód zariadenia.")
-    return out
+        return worker("/subs").get("subs", [])
+    except Exception as e:  # noqa: BLE001
+        log(f"⚠ Zoznam telefónov sa nepodarilo načítať ({type(e).__name__}).")
+        return []
 
 
 def posli_push(nadpis: str, text: str, tag: str) -> None:
+    from concurrent.futures import ThreadPoolExecutor
+
     from pywebpush import WebPushException, webpush
 
     kluc = os.environ.get("VAPID_PRIVATE_KEY", "").strip()
@@ -204,22 +224,32 @@ def posli_push(nadpis: str, text: str, tag: str) -> None:
         return
     zar = zariadenia()
     if not zar:
-        log("⚠ Nie je pridané žiadne zariadenie (secret PUSH_SUB_…).")
+        log("Žiadny telefón zatiaľ nemá zapnuté notifikácie.")
         return
     payload = json.dumps({"title": nadpis, "body": text, "tag": tag, "url": "./"}, ensure_ascii=False)
-    for meno, sub in zar:
+
+    def jeden(sub: dict) -> str:
         try:
             webpush(sub, payload, vapid_private_key=kluc,
                     vapid_claims={"sub": "https://videohry.tv"}, ttl=86400, timeout=20)
-            log(f"✔ Notifikácia odoslaná: {meno}")
+            return "ok"
         except WebPushException as e:
-            kod = getattr(e.response, "status_code", None)
-            if kod in (404, 410):
-                log(f"⚠ {meno}: zariadenie už neexistuje (notifikácie vypnuté / appka zmazaná) – secret {meno} zmaž.")
-            else:
-                log(f"⚠ {meno}: odoslanie zlyhalo (HTTP {kod}).")
+            return "zmazat" if getattr(e.response, "status_code", None) in (404, 410) else "chyba"
+        except Exception:  # noqa: BLE001
+            return "chyba"
+
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        vysledky = list(ex.map(jeden, zar))
+    ok = vysledky.count("ok")
+    neplatne = [z["endpoint"] for z, v in zip(zar, vysledky) if v == "zmazat"]
+    log(f"✔ Notifikácia odoslaná na {ok} z {len(zar)} telefónov"
+        + (f", {len(neplatne)} neplatných (vypnuté/zmazané) odstraňujem" if neplatne else "")
+        + (f", {vysledky.count('chyba')} zlyhalo" if "chyba" in vysledky else "") + ".")
+    if neplatne:
+        try:
+            worker("/remove", {"endpoints": neplatne})
         except Exception as e:  # noqa: BLE001
-            log(f"⚠ {meno}: odoslanie zlyhalo ({type(e).__name__}).")
+            log(f"⚠ Odstránenie neplatných zlyhalo ({type(e).__name__}).")
 
 
 # ---------------------------------------------------------------- hlavný beh

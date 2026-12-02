@@ -1,0 +1,14 @@
+# Cloudflare Worker – ukladanie telefónov pre notifikácie.
+# Nasadzuje sa automaticky z GitHubu (.github/workflows/cloudflare.yml).
+# KV_ID sa doplní pri nasadení (nie je tajné, ale nech sa nemusí písať ručne).
+name = "notifikator-videohry-tv"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGIN = "https://sobrudolph.github.io"
+
+[[kv_namespaces]]
+binding = "SUBS"
+id = "KV_ID"

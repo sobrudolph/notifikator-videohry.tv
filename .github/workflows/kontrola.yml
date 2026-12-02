@@ -36,7 +36,6 @@ jobs:
         env:
           ESHOP_URL: ${{ secrets.ESHOP_URL }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
-          ALL_SECRETS: ${{ toJSON(secrets) }}
           TEST_NOTIFIKACIA: ${{ inputs.test == true && 'true' || 'false' }}
         run: python checker/check.py
 

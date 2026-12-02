@@ -12,6 +12,11 @@ Program ho nikdy nevypisuje (ani pri chybe). V repozitári je len:
 - `docs/data/stav.json` – odtlačky (HMAC) skladových čísel, nedá sa z nich vyčítať sklad,
 - `docs/data/novinky.json` – čo pribudlo (skladové číslo + názov) pre zobrazenie v aplikácii.
 
+## Ako to funguje
+- `docs/` – aplikácia (GitHub Pages), ktorú si hocikto pridá na plochu a zapne notifikácie.
+- `worker/` – Cloudflare Worker, ktorý ukladá telefóny so zapnutými notifikáciami (nasadzuje sa sám, workflow *Nasadenie Cloudflare*).
+- `checker/` – kontrola skladu (workflow *Kontrola skladu*, každých ~10 min); keď niečo pribudne, pošle notifikáciu všetkým telefónom.
+
 ## Nastavenie (raz)
 V repozitári: **Settings → Secrets and variables → Actions → New repository secret**
 
@@ -19,15 +24,19 @@ V repozitári: **Settings → Secrets and variables → Actions → New reposito
 |---|---|
 | `ESHOP_URL` | živý odkaz na export (code, name) |
 | `VAPID_PRIVATE_KEY` | tajný kľúč notifikácií (zo súboru `_TAJNE_NEZVEREJNOVAT/VAPID_PRIVATE_KEY.txt`) |
-| `PUSH_SUB_<ZARIADENIE>` | kód zariadenia z aplikácie (každý telefón zvlášť, napr. `PUSH_SUB_IPHONE`) |
+| `CLOUDFLARE_API_TOKEN` | Cloudflare API token so šablónou *Edit Cloudflare Workers* |
+| `CLOUDFLARE_ACCOUNT_ID` | Account ID z Cloudflare |
 
 **Settings → Pages:** Source = *Deploy from a branch*, Branch = `main`, priečinok `/docs`.
 
-## Telefón
-1. Otvor odkaz na aplikáciu.
-2. **iPhone:** Zdieľať → Pridať na plochu → otvoriť z plochy. **Android:** menu ⋮ → Pridať na plochu / Inštalovať.
-3. Zapnúť notifikácie → Kopírovať kód → pridať ako secret `PUSH_SUB_…`.
-4. Test: **Actions → Kontrola skladu → Run workflow** a zaškrtnúť „Len poslať testovaciu notifikáciu“.
+Potom **Actions → Nasadenie Cloudflare → Run workflow** (prvé nasadenie Workera).
+
+## Telefón (pre kohokoľvek)
+1. Otvoriť aplikáciu.
+2. **iPhone:** Zdieľať → Pridať na plochu → otvoriť z plochy. **Android:** menu ⋮ → Inštalovať / Pridať na plochu.
+3. Ťuknúť **Zapnúť** – hotovo.
+
+Test: **Actions → Kontrola skladu → Run workflow** a zaškrtnúť „Len poslať testovaciu notifikáciu“ (príde všetkým).
 
 ## Aktualizácie
 Pri zmene aplikácie sa zvýši `VERZIA` v `docs/app.js` aj `docs/sw.js`. Telefón si novú verziu stiahne

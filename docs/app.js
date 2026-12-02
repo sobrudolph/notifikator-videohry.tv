@@ -1,5 +1,5 @@
 /* Notifikátor videohry.tv – aplikácia */
-const VERZIA = "0.01"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
+const VERZIA = "0.02"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
 const $ = (id) => document.getElementById(id);
 const CFG = window.NOTIF_CONFIG || {};
 
@@ -43,21 +43,36 @@ function b64uNaBajty(s) {
   return Uint8Array.from(b, (c) => c.charCodeAt(0));
 }
 
-function nastavStav(text, tlacidlo) {
+function nastavStav(text, tlacidlo, vypnut = false) {
   $("notif-stav").textContent = text;
   const btn = $("notif-zapnut");
   btn.hidden = !tlacidlo;
   if (tlacidlo) btn.textContent = tlacidlo;
+  $("notif-vypnut").hidden = !vypnut;
 }
 
-function ukazKod(sub) {
+// Adresa Cloudflare Workera (ukladá telefóny so zapnutými notifikáciami)
+let workerUrl = null;
+async function dajWorker() {
+  if (workerUrl) return workerUrl;
+  const r = await fetch("data/worker.json?t=" + Date.now(), { cache: "no-store" });
+  if (!r.ok) throw new Error("Služba notifikácií ešte nie je pripravená.");
+  workerUrl = ((await r.json()).url || "").replace(/\/$/, "");
+  if (!workerUrl) throw new Error("Služba notifikácií ešte nie je pripravená.");
+  return workerUrl;
+}
+
+const ULOZENY = "notif-zaregistrovane";
+async function zaregistruj(sub, vynutit) {
   const json = JSON.stringify(sub);
-  $("kod").value = json;
-  $("kod-zariadenia").hidden = false;
-  if (GH) {
-    $("odkaz-secret").href = `https://github.com/${GH.owner}/${GH.repo}/settings/secrets/actions/new`;
-    $("odkaz-test").href = `https://github.com/${GH.owner}/${GH.repo}/actions/workflows/kontrola.yml`;
-  }
+  let posledne = "";
+  try { posledne = localStorage.getItem(ULOZENY) || ""; } catch {}
+  if (!vynutit && posledne === sub.endpoint) return; // už je uložený, zbytočne neposielať
+  const r = await fetch((await dajWorker()) + "/subscribe", {
+    method: "POST", headers: { "Content-Type": "application/json" }, body: json,
+  });
+  if (!r.ok) throw new Error("Uloženie zlyhalo (" + r.status + ").");
+  try { localStorage.setItem(ULOZENY, sub.endpoint); } catch {}
 }
 
 async function pripravNotifikacie() {
@@ -76,14 +91,16 @@ async function pripravNotifikacie() {
   }
   const sub = await reg.pushManager.getSubscription();
   if (sub && Notification.permission === "granted") {
-    nastavStav("Zapnuté ✔ Ak toto zariadenie ešte nie je v GitHube, pridaj jeho kód nižšie.", null);
-    ukazKod(sub);
+    nastavStav("Zapnuté ✔ Keď niečo pribudne na sklade, príde notifikácia.", null, true);
+    zaregistruj(sub, false).catch(() => {}); // poistka, ak sa telefónu zmenila adresa
   } else {
-    nastavStav("Vypnuté.", "Zapnúť");
+    nastavStav("Vypnuté – zapni a dostaneš upozornenie, keď niečo pribudne.", "Zapnúť");
   }
 }
 
 $("notif-zapnut").addEventListener("click", async () => {
+  const btn = $("notif-zapnut");
+  btn.disabled = true;
   try {
     const p = await Notification.requestPermission();
     if (p !== "granted") return pripravNotifikacie();
@@ -91,24 +108,28 @@ $("notif-zapnut").addEventListener("click", async () => {
       userVisibleOnly: true,
       applicationServerKey: b64uNaBajty(CFG.vapidPublicKey),
     });
-    ukazKod(sub);
-    $("kod-zariadenia").open = true;
-    nastavStav("Zapnuté ✔ Teraz pridaj kód zariadenia do GitHubu (návod nižšie).", null);
+    await zaregistruj(sub, true);
+    nastavStav("Zapnuté ✔ Keď niečo pribudne na sklade, príde notifikácia.", null, true);
   } catch (e) {
     nastavStav("Zapnutie zlyhalo: " + (e && e.message ? e.message : e), "Skúsiť znova");
+  } finally {
+    btn.disabled = false;
   }
 });
 
-$("kopirovat").addEventListener("click", async () => {
-  const t = $("kod");
+$("notif-vypnut").addEventListener("click", async () => {
   try {
-    await navigator.clipboard.writeText(t.value);
-  } catch {
-    t.select();
-    document.execCommand("copy");
-  }
-  $("kopirovat").textContent = "✔ Skopírované";
-  setTimeout(() => ($("kopirovat").textContent = "📋 Kopírovať kód"), 2000);
+    const sub = await reg.pushManager.getSubscription();
+    if (sub) {
+      fetch((await dajWorker()) + "/unsubscribe", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ endpoint: sub.endpoint }),
+      }).catch(() => {});
+      await sub.unsubscribe();
+    }
+    try { localStorage.removeItem(ULOZENY); } catch {}
+  } catch {}
+  pripravNotifikacie();
 });
 
 /* ------------------------------------------------ zoznam novniek */

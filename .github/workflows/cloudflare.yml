@@ -1,0 +1,77 @@
+name: Nasadenie Cloudflare
+
+on:
+  push:
+    branches: [main]
+    paths: ["worker/**", ".github/workflows/cloudflare.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cloudflare
+  cancel-in-progress: false
+
+jobs:
+  nasadenie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+      WRANGLER: npx --yes wrangler@4.20.0
+    defaults:
+      run:
+        working-directory: worker
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Kontrola secrets
+        run: |
+          for s in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID VAPID_PRIVATE_KEY; do
+            if [ -z "${!s}" ]; then echo "✖ Chýba secret $s"; exit 1; fi
+          done
+
+      - name: Úložisko telefónov (KV)
+        run: |
+          najdi() { $WRANGLER kv namespace list | sed -n '/^\[/,$p' | jq -r '[.[] | select(.title | test("notifikator-subs"))][0].id // empty'; }
+          ID=$(najdi)
+          if [ -z "$ID" ]; then
+            $WRANGLER kv namespace create notifikator-subs >/dev/null
+            ID=$(najdi)
+          fi
+          if [ -z "$ID" ]; then echo "✖ Nepodarilo sa vytvoriť KV úložisko"; exit 1; fi
+          sed -i "s/KV_ID/$ID/" wrangler.toml
+          echo "KV úložisko pripravené."
+
+      - name: Nasadenie Workera
+        run: |
+          $WRANGLER deploy 2>&1 | tee deploy.log
+          URL=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' deploy.log | head -1)
+          if [ -z "$URL" ]; then
+            echo "✖ Worker nemá adresu workers.dev – v Cloudflare otvorte raz 'Workers & Pages' (vytvorí sa subdoména) a spustite znova."
+            exit 1
+          fi
+          echo "URL=$URL" >> "$GITHUB_ENV"
+
+      - name: Prístupový kľúč pre kontrolu skladu
+        run: |
+          TOKEN=$(python3 -c "import hmac,hashlib,os;print(hmac.new(os.environ['VAPID_PRIVATE_KEY'].strip().encode(),b'worker-admin',hashlib.sha256).hexdigest())")
+          echo "::add-mask::$TOKEN"
+          printf '%s' "$TOKEN" | $WRANGLER secret put ADMIN_TOKEN >/dev/null
+          echo "Kľúč nastavený."
+
+      - name: Uloženie adresy Workera pre aplikáciu
+        working-directory: .
+        run: |
+          printf '{\n "url": "%s"\n}\n' "$URL" > docs/data/worker.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/worker.json
+          git diff --cached --quiet || { git commit -m "Adresa Workera"; git pull --rebase --quiet; git push --quiet; }

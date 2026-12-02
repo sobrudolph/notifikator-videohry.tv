@@ -45,19 +45,9 @@
           <p id="notif-stav" class="tlmene">Zisťujem…</p>
         </div>
         <button id="notif-zapnut" class="tlacidlo" hidden>Zapnúť</button>
+        <button id="notif-vypnut" class="tlacidlo male sive" hidden>Vypnúť</button>
       </div>
 
-      <details id="kod-zariadenia" hidden>
-        <summary>Kód tohto zariadenia (pridať do GitHubu)</summary>
-        <ol class="navod">
-          <li>Skopíruj kód: <button id="kopirovat" class="tlacidlo male">📋 Kopírovať kód</button></li>
-          <li>Otvor <a id="odkaz-secret" target="_blank" rel="noopener">GitHub → nový secret</a></li>
-          <li><b>Name:</b> <code>PUSH_SUB_</code> + meno zariadenia, napr. <code>PUSH_SUB_IPHONE</code></li>
-          <li><b>Secret:</b> vlož skopírovaný kód → <b>Add secret</b></li>
-          <li>Test: <a id="odkaz-test" target="_blank" rel="noopener">Actions → Run workflow</a> a zaškrtni „Len poslať testovaciu notifikáciu“</li>
-        </ol>
-        <textarea id="kod" readonly rows="4" aria-label="Kód zariadenia"></textarea>
-      </details>
     </section>
 
     <!-- Čo pribudlo -->
