@@ -22,12 +22,13 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
-VERZIA = "0.03"
+VERZIA = "0.04"
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 STAV = DATA / "stav.json"
@@ -45,6 +46,9 @@ SKLAD_STLPCE = ["stock", "amount", "quantity", "qty", "mnozstvo", "množstvo", "
 
 def log(msg: str) -> None:
     print(msg, flush=True)
+    # chyby a varovania aj do súhrnu behu na GitHube (Annotations) – nikdy neobsahujú odkaz
+    if os.environ.get("GITHUB_ACTIONS") and msg[:1] in ("✖", "⚠"):
+        print(("::error::" if msg[0] == "✖" else "::warning::") + msg[1:].strip(), flush=True)
 
 
 def norm(s: str) -> str:
@@ -73,6 +77,8 @@ def stiahni(url: str) -> bytes:
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return r.read()
+    except urllib.error.HTTPError as e:  # len číslo chyby, nie odkaz
+        raise RuntimeError(f"Stiahnutie exportu zlyhalo (HTTP {e.code}).") from None
     except Exception as e:  # noqa: BLE001 – správu chyby NEvypisujeme, môže obsahovať odkaz
         raise RuntimeError(f"Stiahnutie exportu zlyhalo ({type(e).__name__}).") from None
 

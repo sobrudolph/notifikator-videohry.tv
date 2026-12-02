@@ -1,5 +1,9 @@
 # Changelog – Notifikátor videohry.tv
 
+## v0.04 – 2.12.2026
+- Chyby kontroly sa zobrazia priamo v súhrne behu (Annotations), pri HTTP chybe aj jej číslo.
+- GitHub akcie na novšie verzie (koniec Node.js 20).
+
 ## v0.03 – 2.12.2026
 - Oprava nasadenia Cloudflare: adresa Workera sa uloží pre aplikáciu (krok zlyhal na neuloženom wrangler.toml).
 
