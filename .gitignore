@@ -1,0 +1,7 @@
+# TAJNÉ – nikdy nezverejniť
+_TAJNE_NEZVEREJNOVAT/
+*.xlsx
+*.csv
+.env*
+__pycache__/
+.claude/

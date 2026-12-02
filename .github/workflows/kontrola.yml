@@ -1,0 +1,51 @@
+name: Kontrola skladu
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # každých 10 minút (GitHub to môže o pár minút oneskoriť)
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Len poslať testovaciu notifikáciu"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kontrola
+  cancel-in-progress: false
+
+jobs:
+  kontrola:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Inštalácia
+        run: pip install --quiet -r checker/requirements.txt
+
+      - name: Kontrola
+        id: kontrola
+        env:
+          ESHOP_URL: ${{ secrets.ESHOP_URL }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+          TEST_NOTIFIKACIA: ${{ inputs.test == true && 'true' || 'false' }}
+        run: python checker/check.py
+
+      - name: Uloženie zmien
+        if: steps.kontrola.outputs.zmena == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || git commit -m "Sklad: aktualizácia $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --quiet
+          git push --quiet

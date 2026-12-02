@@ -1,0 +1,8 @@
+# Changelog – Notifikátor videohry.tv
+
+## v0.01 – 2.12.2026
+- Prvá verzia: aplikácia na plochu (Android aj iPhone), push notifikácie.
+- Kontrola skladu cez GitHub Actions každých 10 minút (export XLSX/CSV/XML so skladovým číslom a názvom).
+- Zoznam „Čo pribudlo“ v aplikácii, hľadanie, zvýraznenie nových od poslednej návštevy.
+- Automatická aktualizácia aplikácie aj na ploche (service worker).
+- Odkaz na eshop len v GitHub Secrets; v repozitári len odtlačky (HMAC) stavu skladu.

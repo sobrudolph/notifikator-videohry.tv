@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Notifikátor videohry.tv</title>
+  <meta name="description" content="Upozornenia, keď niečo pribudne na sklade videohry.tv">
+  <meta name="theme-color" content="#b30d12">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Notifikátor">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="aktualizacia" class="lista" hidden>Nová verzia aplikácie – načítavam…</div>
+
+  <header class="hlavicka">
+    <img src="icons/logo.png" alt="videohry.tv" class="logo" width="300" height="285">
+    <h1>Notifikátor <span>videohry.tv</span></h1>
+    <p id="kontrola" class="kontrola">Posledná kontrola: …</p>
+  </header>
+
+  <main>
+    <!-- iPhone: najprv pridať na plochu -->
+    <section id="ios-plocha" class="karta upozornenie" hidden>
+      <h2>📲 Najprv pridaj na plochu</h2>
+      <p>Na iPhone fungujú notifikácie len z ikonky na ploche:</p>
+      <ol>
+        <li>Dole ťukni na <b>Zdieľať</b> <span class="ikona-zdielat">⬆︎</span></li>
+        <li>Zvoľ <b>Pridať na plochu</b></li>
+        <li>Otvor aplikáciu z ikonky na ploche a zapni notifikácie</li>
+      </ol>
+    </section>
+
+    <!-- Notifikácie -->
+    <section id="notif" class="karta">
+      <div class="riadok">
+        <div>
+          <h2>🔔 Notifikácie</h2>
+          <p id="notif-stav" class="tlmene">Zisťujem…</p>
+        </div>
+        <button id="notif-zapnut" class="tlacidlo" hidden>Zapnúť</button>
+      </div>
+
+      <details id="kod-zariadenia" hidden>
+        <summary>Kód tohto zariadenia (pridať do GitHubu)</summary>
+        <ol class="navod">
+          <li>Skopíruj kód: <button id="kopirovat" class="tlacidlo male">📋 Kopírovať kód</button></li>
+          <li>Otvor <a id="odkaz-secret" target="_blank" rel="noopener">GitHub → nový secret</a></li>
+          <li><b>Name:</b> <code>PUSH_SUB_</code> + meno zariadenia, napr. <code>PUSH_SUB_IPHONE</code></li>
+          <li><b>Secret:</b> vlož skopírovaný kód → <b>Add secret</b></li>
+          <li>Test: <a id="odkaz-test" target="_blank" rel="noopener">Actions → Run workflow</a> a zaškrtni „Len poslať testovaciu notifikáciu“</li>
+        </ol>
+        <textarea id="kod" readonly rows="4" aria-label="Kód zariadenia"></textarea>
+      </details>
+    </section>
+
+    <!-- Čo pribudlo -->
+    <section class="karta">
+      <div class="riadok">
+        <h2>📦 Čo pribudlo</h2>
+        <button id="obnovit" class="tlacidlo male sive" aria-label="Obnoviť">🔄</button>
+      </div>
+      <input id="hladat" type="search" placeholder="Hľadať názov alebo skladové číslo…" autocomplete="off">
+      <div id="zoznam" class="zoznam"><p class="tlmene">Načítavam…</p></div>
+    </section>
+  </main>
+
+  <footer class="paticka">Notifikátor videohry.tv · <span id="verzia"></span></footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
