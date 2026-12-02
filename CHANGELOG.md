@@ -1,5 +1,8 @@
 # Changelog – Notifikátor videohry.tv
 
+## v0.03 – 2.12.2026
+- Oprava nasadenia Cloudflare: adresa Workera sa uloží pre aplikáciu (krok zlyhal na neuloženom wrangler.toml).
+
 ## v0.02 – 2.12.2026
 - Verejná aplikácia pre každého: po ťuknutí na „Zapnúť“ sa telefón uloží sám (bez kódu zariadenia).
 - Cloudflare Worker (worker/) ukladá telefóny; nasadzuje sa automaticky z GitHubu.
