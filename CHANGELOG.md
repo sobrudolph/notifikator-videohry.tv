@@ -1,5 +1,8 @@
 # Changelog – Notifikátor videohry.tv
 
+## v0.05 – 2.12.2026
+- Sťahovanie exportu sa predstaví ako prehliadač (na žiadosť; eshop vracal HTTP 403).
+
 ## v0.04 – 2.12.2026
 - Chyby kontroly sa zobrazia priamo v súhrne behu (Annotations), pri HTTP chybe aj jej číslo.
 - GitHub akcie na novšie verzie (koniec Node.js 20).

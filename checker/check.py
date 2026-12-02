@@ -28,7 +28,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
-VERZIA = "0.04"
+VERZIA = "0.05"
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 STAV = DATA / "stav.json"
@@ -73,7 +73,12 @@ def cislo(s) -> float | None:
 
 # ---------------------------------------------------------------- stiahnutie
 def stiahni(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "Notifikator/1.0"})
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                      "Chrome/131.0 Safari/537.36",
+        "Accept": "*/*",
+        "Accept-Language": "sk-SK,sk;q=0.9,cs;q=0.8",
+    })
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return r.read()
