@@ -70,6 +70,7 @@ jobs:
       - name: Uloženie adresy Workera pre aplikáciu
         working-directory: .
         run: |
+          git checkout -- worker/wrangler.toml   # ID úložiska bolo doplnené len pre nasadenie
           printf '{\n "url": "%s"\n}\n' "$URL" > docs/data/worker.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
