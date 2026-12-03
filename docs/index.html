@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Notifikátor videohry.tv</title>
   <meta name="description" content="Upozornenia, keď niečo pribudne na sklade videohry.tv">
-  <meta name="theme-color" content="#b30d12">
+  <meta name="theme-color" content="#000000">
   <meta name="robots" content="noindex, nofollow">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
@@ -13,7 +13,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Notifikátor">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -21,8 +21,10 @@
 
   <header class="hlavicka">
     <img src="icons/logo.png" alt="videohry.tv" class="logo" width="300" height="285">
-    <h1>Notifikátor <span>videohry.tv</span></h1>
-    <p id="kontrola" class="kontrola">Posledná kontrola: …</p>
+    <div>
+      <h1>Notifikátor <span>videohry.tv</span></h1>
+      <p id="kontrola" class="kontrola">Posledná kontrola: …</p>
+    </div>
   </header>
 
   <main>
@@ -38,7 +40,7 @@
     </section>
 
     <!-- Notifikácie -->
-    <section id="notif" class="karta">
+    <section id="notif" class="karta mala">
       <div class="riadok">
         <div>
           <h2>🔔 Notifikácie</h2>
@@ -61,7 +63,31 @@
     </section>
   </main>
 
-  <footer class="paticka">Notifikátor videohry.tv · <span id="verzia"></span></footer>
+  <footer class="paticka">
+    <button id="nahlasit" class="tlacidlo male sive" hidden>⚠️ Nahlásiť chybu</button><br>
+    Notifikátor videohry.tv · <span id="verzia"></span>
+  </footer>
+
+  <!-- Nahlásiť chybu -->
+  <div id="okno-chyba" class="okno-pozadie" hidden>
+    <form id="form-chyba" class="okno" novalidate>
+      <div class="riadok">
+        <h2>⚠️ Nahlásiť chybu</h2>
+        <button type="button" class="zatvorit" id="chyba-zavriet" aria-label="Zavrieť">×</button>
+      </div>
+      <label for="chyba-text">Čo nefunguje?</label>
+      <textarea id="chyba-text" maxlength="1000" required placeholder="Napíš, čo sa stalo…"></textarea>
+      <div class="pocitadlo"><span id="chyba-pocet">0</span> / 1000</div>
+      <label for="chyba-kontakt">Kontakt na odpoveď (nepovinné)</label>
+      <input id="chyba-kontakt" type="text" maxlength="100" autocomplete="email" placeholder="e-mail alebo telefón">
+      <div id="chyba-captcha" class="captcha"></div>
+      <p id="chyba-vysledok" class="vysledok" hidden></p>
+      <div class="tlacidla">
+        <button type="button" class="tlacidlo male sive" id="chyba-zrusit">Zrušiť</button>
+        <button type="submit" class="tlacidlo male" id="chyba-odoslat">Odoslať</button>
+      </div>
+    </form>
+  </div>
 
   <script src="config.js"></script>
   <script src="app.js"></script>

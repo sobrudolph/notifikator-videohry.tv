@@ -27,6 +27,10 @@ V repozitári: **Settings → Secrets and variables → Actions → New reposito
 | `CLOUDFLARE_API_TOKEN` | Cloudflare API token so šablónou *Edit Cloudflare Workers* |
 | `CLOUDFLARE_ACCOUNT_ID` | Account ID z Cloudflare |
 | `GH_DISPATCH_TOKEN` | GitHub token (len tento repozitár, Actions: Read and write) – časovač v Cloudflare ním každých 10 min spúšťa kontrolu skladu |
+| `TURNSTILE_SITEKEY` | Cloudflare Turnstile – Site Key (captcha pri Nahlásiť chybu) |
+| `TURNSTILE_SECRET` | Cloudflare Turnstile – Secret Key |
+| `RESEND_API_KEY` | Resend API kľúč (odosielanie hlásení e-mailom) |
+| `REPORT_EMAIL` | kam prídu hlásenia chýb (e-mail účtu v Resend) |
 
 **Settings → Pages:** Source = *Deploy from a branch*, Branch = `main`, priečinok `/docs`.
 

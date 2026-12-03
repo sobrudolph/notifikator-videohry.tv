@@ -1,5 +1,5 @@
 /* Notifikátor videohry.tv – aplikácia */
-const VERZIA = "0.10"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
+const VERZIA = "0.11"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
 const $ = (id) => document.getElementById(id);
 const CFG = window.NOTIF_CONFIG || {};
 
@@ -91,10 +91,10 @@ async function pripravNotifikacie() {
   }
   const sub = await reg.pushManager.getSubscription();
   if (sub && Notification.permission === "granted") {
-    nastavStav("Zapnuté ✔ Keď niečo pribudne na sklade, príde notifikácia.", null, true);
+    nastavStav("Zapnuté ✔", null, true);
     zaregistruj(sub, false).catch(() => {}); // poistka, ak sa telefónu zmenila adresa
   } else {
-    nastavStav("Vypnuté – zapni a dostaneš upozornenie, keď niečo pribudne.", "Zapnúť");
+    nastavStav("Vypnuté – zapni si upozornenia na nový tovar.", "Zapnúť");
   }
 }
 
@@ -109,7 +109,7 @@ $("notif-zapnut").addEventListener("click", async () => {
       applicationServerKey: b64uNaBajty(CFG.vapidPublicKey),
     });
     await zaregistruj(sub, true);
-    nastavStav("Zapnuté ✔ Keď niečo pribudne na sklade, príde notifikácia.", null, true);
+    nastavStav("Zapnuté ✔", null, true);
   } catch (e) {
     nastavStav("Zapnutie zlyhalo: " + (e && e.message ? e.message : e), "Skúsiť znova");
   } finally {
@@ -238,6 +238,92 @@ function obnov() {
   nacitajKontrolu();
   if (reg) reg.update().catch(() => {});
 }
+
+/* ------------------------------------------------ nahlásiť chybu */
+// Captcha = Cloudflare Turnstile; e-mail posiela Worker (adresa príjemcu je len vo Workeri, nie tu).
+let nastaveniaChyby = null; // { turnstile: "site key" } z Workera
+let captchaId = null;
+let captchaToken = "";
+
+async function pripravNahlasenie() {
+  try {
+    const r = await fetch((await dajWorker()) + "/config", { cache: "no-store" });
+    const d = await r.json();
+    if (d.hlasenie && d.turnstile) { nastaveniaChyby = d; $("nahlasit").hidden = false; }
+  } catch {}
+}
+
+function nacitajTurnstile() {
+  if (window.turnstile) return Promise.resolve();
+  return new Promise((ok, chyba) => {
+    const sc = document.createElement("script");
+    sc.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    sc.async = true; sc.onload = ok; sc.onerror = () => chyba(new Error("Overenie sa nenačítalo."));
+    document.head.appendChild(sc);
+  });
+}
+
+function vysledokChyby(text, typ) {
+  const el = $("chyba-vysledok");
+  el.hidden = !text; el.textContent = text || ""; el.className = "vysledok" + (typ ? " " + typ : "");
+}
+
+async function otvorChybu() {
+  vysledokChyby("");
+  $("okno-chyba").hidden = false;
+  $("chyba-odoslat").disabled = true;
+  try {
+    await nacitajTurnstile();
+    captchaToken = "";
+    if (captchaId !== null) window.turnstile.reset(captchaId);
+    else captchaId = window.turnstile.render("#chyba-captcha", {
+      sitekey: nastaveniaChyby.turnstile, theme: "dark", language: "sk",
+      callback: (t) => { captchaToken = t; $("chyba-odoslat").disabled = false; },
+      "expired-callback": () => { captchaToken = ""; $("chyba-odoslat").disabled = true; },
+      "error-callback": () => { captchaToken = ""; $("chyba-odoslat").disabled = true; },
+    });
+  } catch (e) {
+    vysledokChyby(e.message || "Overenie sa nenačítalo.", "chyba");
+  }
+}
+
+function zavriChybu() { $("okno-chyba").hidden = true; }
+
+$("nahlasit").addEventListener("click", otvorChybu);
+$("chyba-zavriet").addEventListener("click", zavriChybu);
+$("chyba-zrusit").addEventListener("click", zavriChybu);
+$("chyba-text").addEventListener("input", () => { $("chyba-pocet").textContent = $("chyba-text").value.length; });
+
+$("form-chyba").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const text = $("chyba-text").value.trim();
+  if (text.length < 5) return vysledokChyby("Napíš prosím aspoň pár slov.", "chyba");
+  if (!captchaToken) return vysledokChyby("Počkaj na overenie, že nie si robot.", "chyba");
+  const btn = $("chyba-odoslat");
+  btn.disabled = true; btn.textContent = "Odosielam…";
+  try {
+    const r = await fetch((await dajWorker()) + "/report", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        text, kontakt: $("chyba-kontakt").value.trim(), token: captchaToken,
+        verzia: VERZIA, zariadenie: navigator.userAgent.slice(0, 200),
+        plocha: naPloche, notifikacie: ("Notification" in window) ? Notification.permission : "nie",
+      }),
+    });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || !d.ok) throw new Error(d.chyba || "Odoslanie zlyhalo.");
+    vysledokChyby(`Ďakujeme, hlásenie #${d.cislo} bolo odoslané.`, "ok");
+    $("chyba-text").value = ""; $("chyba-kontakt").value = ""; $("chyba-pocet").textContent = "0";
+    setTimeout(zavriChybu, 2500);
+  } catch (err) {
+    vysledokChyby(err.message || "Odoslanie zlyhalo.", "chyba");
+  } finally {
+    btn.textContent = "Odoslať";
+    captchaToken = "";
+    if (captchaId !== null && window.turnstile) window.turnstile.reset(captchaId); // token platí len raz
+  }
+});
+pripravNahlasenie();
 
 $("hladat").addEventListener("input", vykresli);
 $("obnovit").addEventListener("click", obnov);

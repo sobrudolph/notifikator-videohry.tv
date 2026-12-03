@@ -4,6 +4,8 @@
  *   POST /unsubscribe   { endpoint }       – verejné (z aplikácie)
  *   GET  /subs                              – len kontrola skladu (Authorization: Bearer ADMIN_TOKEN)
  *   POST /remove        { endpoints: [] }  – len kontrola skladu (zmaže neplatné telefóny)
+ *   GET  /config                            – verejné: či je zapnuté hlásenie chýb + Turnstile site key
+ *   POST /report        { text, token, … } – verejné: hlásenie chyby → e-mail (Resend), číslo #N
  * Časovač (každých 10 min, wrangler.toml [triggers]) spustí na GitHube „Kontrola skladu“
  * – GitHub vlastné plánovanie pre tento repozitár nespúšťal. Token: secret GH_DISPATCH_TOKEN.
  * Odkaz na eshop sem NEPATRÍ – Worker o ňom nevie.
@@ -84,6 +86,84 @@ async function spustiKontrolu(env) {
   if (r.status !== 204) console.log("Spustenie kontroly zlyhalo: HTTP " + r.status);
 }
 
+/* ------------------------------------------------ hlásenie chýb */
+const MAX_TEXT = 1000;
+const MAX_KONTAKT = 100;
+const LIMIT_ZA_HODINU = 5; // hlásení z jednej IP adresy
+
+function hlasenieZapnute(env) {
+  return !!(env.TURNSTILE_SITEKEY && env.TURNSTILE_SECRET && env.RESEND_API_KEY && env.REPORT_EMAIL);
+}
+
+async function overCaptchu(env, token, ip) {
+  const f = new FormData();
+  f.append("secret", env.TURNSTILE_SECRET);
+  f.append("response", token);
+  if (ip) f.append("remoteip", ip);
+  const r = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body: f });
+  const d = await r.json().catch(() => ({}));
+  return d.success === true;
+}
+
+function cisty(s, max) {
+  // bez riadiacich znakov (okrem nového riadku), orezané na max dĺžku
+  return String(s || "").replace(/[\u0000-\u0009\u000B-\u001F\u007F]/g, "").trim().slice(0, max);
+}
+
+async function hlasenie(req, env, h) {
+  if (!hlasenieZapnute(env)) return json({ ok: false, chyba: "Hlásenie chýb ešte nie je zapnuté." }, 503, h);
+  const d = await telo(req);
+  const text = cisty(d.text, MAX_TEXT);
+  const kontakt = cisty(d.kontakt, MAX_KONTAKT).replace(/\n/g, " ");
+  if (text.length < 5) return json({ ok: false, chyba: "Text je príliš krátky." }, 400, h);
+  if (typeof d.token !== "string" || !d.token) return json({ ok: false, chyba: "Chýba overenie." }, 400, h);
+
+  const ip = req.headers.get("CF-Connecting-IP") || "";
+  if (!(await overCaptchu(env, d.token, ip))) {
+    return json({ ok: false, chyba: "Overenie, že nie si robot, zlyhalo. Skús znova." }, 403, h);
+  }
+
+  // limit počtu hlásení z jednej IP (IP sa neukladá, len jej odtlačok)
+  const rlKluc = "rl:" + (await kluc("hlasenie:" + ip)).slice(0, 32);
+  const pocet = parseInt((await env.SUBS.get(rlKluc)) || "0", 10);
+  if (pocet >= LIMIT_ZA_HODINU) {
+    return json({ ok: false, chyba: "Príliš veľa hlásení naraz. Skús to o hodinu." }, 429, h);
+  }
+
+  const cislo = parseInt((await env.SUBS.get("meta:hlasenie-cislo")) || "0", 10) + 1;
+  const riadky = [
+    text,
+    "",
+    "—",
+    "Kontakt: " + (kontakt || "neuvedený"),
+    "Verzia aplikácie: " + cisty(d.verzia, 20),
+    "Z ikonky na ploche: " + (d.plocha === true ? "áno" : "nie"),
+    "Notifikácie: " + cisty(d.notifikacie, 20),
+    "Zariadenie: " + cisty(d.zariadenie, 200),
+    "Čas: " + new Date().toLocaleString("sk-SK", { timeZone: "Europe/Bratislava" }),
+  ];
+  const mail = {
+    from: env.REPORT_FROM || "Notifikátor videohry.tv <onboarding@resend.dev>",
+    to: [env.REPORT_EMAIL],
+    subject: "Chyba notifikácie #" + cislo,
+    text: riadky.join("\n"),
+  };
+  if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(kontakt)) mail.reply_to = kontakt;
+
+  const r = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { Authorization: "Bearer " + env.RESEND_API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify(mail),
+  });
+  if (!r.ok) {
+    console.log("Resend zlyhal: HTTP " + r.status + " " + (await r.text()).slice(0, 300));
+    return json({ ok: false, chyba: "Odoslanie zlyhalo. Skús to neskôr." }, 502, h);
+  }
+  await env.SUBS.put("meta:hlasenie-cislo", String(cislo));
+  await env.SUBS.put(rlKluc, String(pocet + 1), { expirationTtl: 3600 });
+  return json({ ok: true, cislo }, 200, h);
+}
+
 export default {
   async scheduled(event, env, ctx) {
     ctx.waitUntil(spustiKontrolu(env));
@@ -95,6 +175,13 @@ export default {
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: h });
 
     try {
+      if (url.pathname === "/config" && req.method === "GET") {
+        const zap = hlasenieZapnute(env);
+        return json({ ok: true, hlasenie: zap, turnstile: zap ? env.TURNSTILE_SITEKEY : null }, 200, h);
+      }
+
+      if (url.pathname === "/report" && req.method === "POST") return await hlasenie(req, env, h);
+
       if (url.pathname === "/subscribe" && req.method === "POST") {
         const d = await telo(req);
         const sub = platnaSubscription(d.subscription || d);

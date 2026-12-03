@@ -22,6 +22,10 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
       GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
+      TURNSTILE_SITEKEY: ${{ secrets.TURNSTILE_SITEKEY }}
+      TURNSTILE_SECRET: ${{ secrets.TURNSTILE_SECRET }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      REPORT_EMAIL: ${{ secrets.REPORT_EMAIL }}
       WRANGLER: npx --yes wrangler@4.20.0
     defaults:
       run:
@@ -76,6 +80,15 @@ jobs:
             printf '%s' "$GH_DISPATCH_TOKEN" | $WRANGLER secret put GH_DISPATCH_TOKEN >/dev/null
             echo "Token nastavený."
           fi
+
+      - name: Hlásenie chýb (captcha + e-mail)
+        run: |
+          chyba=0
+          for s in TURNSTILE_SITEKEY TURNSTILE_SECRET RESEND_API_KEY REPORT_EMAIL; do
+            if [ -z "${!s}" ]; then echo "::warning::Chýba secret $s – tlačidlo Nahlásiť chybu bude skryté."; chyba=1; continue; fi
+            printf '%s' "${!s}" | $WRANGLER secret put "$s" >/dev/null
+          done
+          [ "$chyba" = 0 ] && echo "Hlásenie chýb nastavené." || true
 
       - name: Uloženie adresy Workera pre aplikáciu
         working-directory: .

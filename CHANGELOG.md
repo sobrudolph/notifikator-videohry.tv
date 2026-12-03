@@ -1,5 +1,10 @@
 # Changelog – Notifikátor videohry.tv
 
+## v0.11 – 3.12.2026
+- Tmavý vzhľad (čierne pozadie), menšia hlavička a karta Notifikácie.
+- Tlačidlo „Nahlásiť chybu“: text do 1000 znakov, nepovinný kontakt, overenie Cloudflare Turnstile; príde e-mailom s predmetom „Chyba notifikácie #N“ (číslovanie vo Workeri), max 5 hlásení za hodinu z jednej IP.
+- Nové secrets: TURNSTILE_SITEKEY, TURNSTILE_SECRET, RESEND_API_KEY, REPORT_EMAIL (bez nich je tlačidlo skryté).
+
 ## v0.10 – 3.12.2026
 - Oprava čiernej obrazovky na iPhone po aktualizácii: aplikácia sa už sama neobnovuje počas otvárania.
 - Aplikácia sa otvára hneď z telefónu (nečaká na GitHub); nová verzia sa stiahne na pozadí a použije pri ďalšom otvorení, prípadne ťuknutím na lištu „Nová verzia…“.
