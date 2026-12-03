@@ -28,12 +28,13 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
-VERZIA = "0.07"
+VERZIA = "0.08"
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 STAV = DATA / "stav.json"
 NOVINKY = DATA / "novinky.json"
 MAX_NOVINIEK = 300          # koľko posledných pribudnutých položiek držať v aplikácii
+VYNECHAT = "(v)"            # položky s „(V)“ v názve: žiadna notifikácia ani zoznam
 MAX_V_NOTIFIKACII = 4       # koľko názvov vypísať priamo v notifikácii
 
 KOD_STLPCE = ["code", "kod", "kód", "skladove cislo", "skladové číslo", "skladove_cislo",
@@ -296,7 +297,10 @@ def main() -> int:
     except Exception as e:  # noqa: BLE001
         log(f"✖ {e}" if isinstance(e, RuntimeError) else f"✖ Export sa nedá prečítať ({type(e).__name__}).")
         return 1
-    log(f"Na sklade: {len(polozky)} položiek.")
+    vynechane = [k for k, n in polozky.items() if VYNECHAT in n.lower()]
+    for k in vynechane:
+        del polozky[k]
+    log(f"Na sklade: {len(polozky)} položiek (vynechané s „(V)“: {len(vynechane)}).")
     if not polozky:
         log("✖ Export je prázdny – stav nemením (inak by ďalšie spustenie hlásilo všetko ako nové).")
         return 1
@@ -331,7 +335,8 @@ def main() -> int:
     if nove:
         nove.sort(key=lambda k: polozky[k].lower())
         nov = nacitaj_json(NOVINKY, {"novinky": []})
-        zoznam = [{"kod": k, "nazov": polozky[k], "cas": teraz} for k in nove] + nov.get("novinky", [])
+        stare = [n for n in nov.get("novinky", []) if VYNECHAT not in str(n.get("nazov", "")).lower()]
+        zoznam = [{"kod": k, "nazov": polozky[k], "cas": teraz} for k in nove] + stare
         zapis_json(NOVINKY, {"aktualizovane": teraz, "novinky": zoznam[:MAX_NOVINIEK]})
 
         nadpis = f"Pribudlo na sklade: {len(nove)}" if len(nove) > 1 else "Pribudlo na sklade"

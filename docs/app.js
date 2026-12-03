@@ -1,5 +1,5 @@
 /* Notifikátor videohry.tv – aplikácia */
-const VERZIA = "0.04"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
+const VERZIA = "0.08"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
 const $ = (id) => document.getElementById(id);
 const CFG = window.NOTIF_CONFIG || {};
 
@@ -144,24 +144,50 @@ function esc(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
+// Odkaz na produkt cez vyhľadávanie na eshope (ako v module Kontrola chýb v názvoch hier)
+const ESHOP_HLADAT = "https://www.videohry.tv/vyhladavanie/?string=";
+const otvoreneDni = new Set(); // dni, ktoré si používateľ ručne rozbalil / zbalil
+const zbaleneDni = new Set();
+
 function vykresli() {
   const q = $("hladat").value.trim().toLowerCase();
-  const zoz = q ? novinky.filter((n) => (n.nazov + " " + n.kod).toLowerCase().includes(q)) : novinky;
+  const zoz = (q ? novinky.filter((n) => n.nazov.toLowerCase().includes(q)) : novinky)
+    .filter((n) => !/\(v\)/i.test(n.nazov)); // „(V)“ sa nezobrazuje nikdy
   if (!zoz.length) {
     $("zoznam").innerHTML = `<p class="tlmene">${q ? "Nič sa nenašlo." : "Zatiaľ nič nepribudlo. Keď niečo pribudne, príde notifikácia a zobrazí sa to tu."}</p>`;
     return;
   }
-  let html = "", den = "";
+  const dnes = fmtDen.format(new Date());
+  const dni = [];
   for (const n of zoz) {
     const d = new Date(n.cas);
     const dText = fmtDen.format(d);
-    if (dText !== den) { den = dText; html += `<div class="den">${esc(dText)}</div>`; }
-    const nova = naposledyVidene && n.cas > naposledyVidene;
-    html += `<div class="polozka${nova ? " nova" : ""}">${nova ? '<span class="bodka" title="Nové"></span>' : ""}` +
-      `<span class="nazov">${esc(n.nazov)}</span><span class="kod">${esc(n.kod)}</span>` +
-      `<span class="cas">${fmtCas.format(d)}</span></div>`;
+    if (!dni.length || dni[dni.length - 1].den !== dText) dni.push({ den: dText, polozky: [] });
+    dni[dni.length - 1].polozky.push({ n, d });
+  }
+  let html = "";
+  for (const { den, polozky } of dni) {
+    const otvoreny = q ? true : otvoreneDni.has(den) ? true : zbaleneDni.has(den) ? false : den === dnes;
+    html += `<details class="den-blok" data-den="${esc(den)}"${otvoreny ? " open" : ""}>` +
+      `<summary class="den">${esc(den === dnes ? "Dnes – " + den : den)} <span class="pocet">${polozky.length}</span></summary>`;
+    for (const { n, d } of polozky) {
+      const nova = naposledyVidene && n.cas > naposledyVidene;
+      html += `<a class="polozka${nova ? " nova" : ""}" href="${ESHOP_HLADAT}${encodeURIComponent(n.kod)}" target="_blank" rel="noopener">` +
+        `${nova ? '<span class="bodka" title="Nové"></span>' : ""}` +
+        `<span class="nazov">${esc(n.nazov)}</span><span class="cas">${fmtCas.format(d)}</span>` +
+        `<span class="sipka" aria-hidden="true">›</span></a>`;
+    }
+    html += `</details>`;
   }
   $("zoznam").innerHTML = html;
+  for (const el of $("zoznam").querySelectorAll("details")) {
+    el.addEventListener("toggle", () => {
+      if (q) return;
+      const den = el.dataset.den;
+      if (el.open) { otvoreneDni.add(den); zbaleneDni.delete(den); }
+      else { zbaleneDni.add(den); otvoreneDni.delete(den); }
+    });
+  }
 }
 
 async function nacitajNovinky() {

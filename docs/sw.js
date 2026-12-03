@@ -2,7 +2,7 @@
  * VERZIA musí byť rovnaká ako v app.js. Zmena tohto súboru = telefón stiahne novú verziu
  * a aplikácia (aj ikonka na ploche) sa sama obnoví.
  */
-const VERZIA = "0.04";
+const VERZIA = "0.08";
 const CACHE = "notifikator-" + VERZIA;
 const SUBORY = [
   "./", "index.html", "styles.css", "app.js", "config.js", "manifest.webmanifest",

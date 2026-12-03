@@ -1,5 +1,10 @@
 # Changelog – Notifikátor videohry.tv
 
+## v0.08 – 3.12.2026
+- Položky s „(V)“ v názve sa vynechajú – žiadna notifikácia ani v zozname.
+- Zoznam „Čo pribudlo“ bez skladového čísla; ťuknutím na položku sa otvorí na eshope (vyhľadávanie, ako v Kontrole chýb v názvoch hier).
+- Zoznam po dňoch: najnovšie hore, rozbalený len dnešný deň, ostatné dni sa dajú rozbaliť (s počtom položiek).
+
 ## v0.07 – 3.12.2026
 - Kontrolu skladu spúšťa každých 10 minút časovač v Cloudflare Workeri (plánovanie GitHubu nespúšťalo). Nový secret GH_DISPATCH_TOKEN.
 
