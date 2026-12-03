@@ -1,4 +1,10 @@
 {
- "aktualizovane": null,
- "novinky": []
+ "aktualizovane": "2026-12-03T13:21:07+00:00",
+ "novinky": [
+  {
+   "kod": "HD99999",
+   "nazov": "TEST123",
+   "cas": "2026-12-03T13:21:07+00:00"
+  }
+ ]
 }
