@@ -26,6 +26,7 @@ V repozitári: **Settings → Secrets and variables → Actions → New reposito
 | `VAPID_PRIVATE_KEY` | tajný kľúč notifikácií (zo súboru `_TAJNE_NEZVEREJNOVAT/VAPID_PRIVATE_KEY.txt`) |
 | `CLOUDFLARE_API_TOKEN` | Cloudflare API token so šablónou *Edit Cloudflare Workers* |
 | `CLOUDFLARE_ACCOUNT_ID` | Account ID z Cloudflare |
+| `GH_DISPATCH_TOKEN` | GitHub token (len tento repozitár, Actions: Read and write) – časovač v Cloudflare ním každých 10 min spúšťa kontrolu skladu |
 
 **Settings → Pages:** Source = *Deploy from a branch*, Branch = `main`, priečinok `/docs`.
 

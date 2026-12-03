@@ -8,6 +8,12 @@ workers_dev = true
 
 [vars]
 ALLOWED_ORIGIN = "https://sobrudolph.github.io"
+GH_REPO = "sobrudolph/notifikator-videohry.tv"
+GH_WORKFLOW = "kontrola.yml"
+
+# Časovač: každých 10 minút spustí kontrolu skladu na GitHube
+[triggers]
+crons = ["*/10 * * * *"]
 
 [[kv_namespaces]]
 binding = "SUBS"

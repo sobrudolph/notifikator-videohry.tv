@@ -1,5 +1,8 @@
 # Changelog – Notifikátor videohry.tv
 
+## v0.07 – 3.12.2026
+- Kontrolu skladu spúšťa každých 10 minút časovač v Cloudflare Workeri (plánovanie GitHubu nespúšťalo). Nový secret GH_DISPATCH_TOKEN.
+
 ## v0.06 – 3.12.2026
 - Plán kontroly znova zaregistrovaný (automatické kontroly sa nespúšťali); čas posunutý na x:04, x:14 … mimo preťaženej celej hodiny.
 

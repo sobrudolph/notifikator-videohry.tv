@@ -4,6 +4,8 @@
  *   POST /unsubscribe   { endpoint }       – verejné (z aplikácie)
  *   GET  /subs                              – len kontrola skladu (Authorization: Bearer ADMIN_TOKEN)
  *   POST /remove        { endpoints: [] }  – len kontrola skladu (zmaže neplatné telefóny)
+ * Časovač (každých 10 min, wrangler.toml [triggers]) spustí na GitHube „Kontrola skladu“
+ * – GitHub vlastné plánovanie pre tento repozitár nespúšťal. Token: secret GH_DISPATCH_TOKEN.
  * Odkaz na eshop sem NEPATRÍ – Worker o ňom nevie.
  */
 const POVOLENE_PUSH_SERVERY = [
@@ -63,7 +65,30 @@ async function telo(req) {
   return JSON.parse(text);
 }
 
+async function spustiKontrolu(env) {
+  if (!env.GH_DISPATCH_TOKEN) { console.log("Chýba GH_DISPATCH_TOKEN – kontrola sa nespustí."); return; }
+  const r = await fetch(
+    `https://api.github.com/repos/${env.GH_REPO}/actions/workflows/${env.GH_WORKFLOW}/dispatches`,
+    {
+      method: "POST",
+      headers: {
+        Authorization: "Bearer " + env.GH_DISPATCH_TOKEN,
+        Accept: "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "notifikator-videohry-tv-worker",
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ ref: "main" }),
+    },
+  );
+  if (r.status !== 204) console.log("Spustenie kontroly zlyhalo: HTTP " + r.status);
+}
+
 export default {
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(spustiKontrolu(env));
+  },
+
   async fetch(req, env) {
     const url = new URL(req.url);
     const h = cors(env, req);

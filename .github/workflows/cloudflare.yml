@@ -21,6 +21,7 @@ jobs:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+      GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
       WRANGLER: npx --yes wrangler@4.20.0
     defaults:
       run:
@@ -66,6 +67,15 @@ jobs:
           echo "::add-mask::$TOKEN"
           printf '%s' "$TOKEN" | $WRANGLER secret put ADMIN_TOKEN >/dev/null
           echo "Kľúč nastavený."
+
+      - name: Token pre časovač kontroly skladu
+        run: |
+          if [ -z "$GH_DISPATCH_TOKEN" ]; then
+            echo "::warning::Chýba secret GH_DISPATCH_TOKEN – časovač kontroly skladu nebude fungovať."
+          else
+            printf '%s' "$GH_DISPATCH_TOKEN" | $WRANGLER secret put GH_DISPATCH_TOKEN >/dev/null
+            echo "Token nastavený."
+          fi
 
       - name: Uloženie adresy Workera pre aplikáciu
         working-directory: .
