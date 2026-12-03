@@ -1,5 +1,8 @@
 # Changelog – Notifikátor videohry.tv
 
+## v0.12 – 3.12.2026
+- Odstránené tlačidlo 🔄 pri „Čo pribudlo“ (zoznam sa obnovuje sám pri otvorení aplikácie).
+
 ## v0.11 – 3.12.2026
 - Tmavý vzhľad (čierne pozadie), menšia hlavička a karta Notifikácie.
 - Tlačidlo „Nahlásiť chybu“: text do 1000 znakov, nepovinný kontakt, overenie Cloudflare Turnstile; príde e-mailom s predmetom „Chyba notifikácie #N“ (číslovanie vo Workeri), max 5 hlásení za hodinu z jednej IP.

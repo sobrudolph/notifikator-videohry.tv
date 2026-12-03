@@ -1,5 +1,5 @@
 /* Notifikátor videohry.tv – aplikácia */
-const VERZIA = "0.11"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
+const VERZIA = "0.12"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
 const $ = (id) => document.getElementById(id);
 const CFG = window.NOTIF_CONFIG || {};
 
@@ -207,7 +207,7 @@ async function nacitajNovinky() {
     if (novinky[0]) { try { localStorage.setItem(ULOZ_KLUC, novinky[0].cas); } catch {} }
     if (navigator.clearAppBadge) navigator.clearAppBadge().catch(() => {});
   } catch {
-    $("zoznam").innerHTML = '<p class="tlmene">Zoznam sa nepodarilo načítať. Skús 🔄.</p>';
+    $("zoznam").innerHTML = '<p class="tlmene">Zoznam sa nepodarilo načítať. Zatvor a znova otvor aplikáciu.</p>';
   }
 }
 
@@ -326,7 +326,6 @@ $("form-chyba").addEventListener("submit", async (e) => {
 pripravNahlasenie();
 
 $("hladat").addEventListener("input", vykresli);
-$("obnovit").addEventListener("click", obnov);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) obnov(); });
 navigator.serviceWorker?.addEventListener("message", (e) => { if (e.data === "novinky") obnov(); });
 obnov();
