@@ -21,7 +21,7 @@ body {
 .lista {
   position: sticky; top: 0; z-index: 10;
   background: var(--cervena); color: #fff; text-align: center;
-  padding: 10px 16px; font-weight: 600;
+  padding: 10px 16px; font-weight: 600; cursor: pointer;
 }
 .hlavicka { text-align: center; padding: 20px 16px 6px; }
 .logo { width: 150px; height: auto; display: block; margin: 0 auto 6px; }

@@ -1,5 +1,5 @@
 /* Notifikátor videohry.tv – aplikácia */
-const VERZIA = "0.09"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
+const VERZIA = "0.10"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
 const $ = (id) => document.getElementById(id);
 const CFG = window.NOTIF_CONFIG || {};
 
@@ -16,14 +16,14 @@ $("verzia").textContent = "v" + VERZIA;
 /* ------------------------------------------------ aktualizácie aplikácie */
 let reg = null;
 if ("serviceWorker" in navigator) {
-  let obnovujem = false;
+  // Nová verzia: stránku NEobnovujeme sama (na iPhone z plochy to robilo čiernu obrazovku).
+  // Ukáže sa lišta – ťuknutím sa načíta hneď, inak sa použije pri ďalšom otvorení.
   const malKontrolora = !!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener("controllerchange", () => {
-    if (!malKontrolora || obnovujem) return; // prvá inštalácia → netreba obnovovať
-    obnovujem = true;
+    if (!malKontrolora) return; // prvá inštalácia → netreba nič
     $("aktualizacia").hidden = false;
-    location.reload();
   });
+  $("aktualizacia").addEventListener("click", () => location.reload());
   navigator.serviceWorker.register("sw.js").then((r) => {
     reg = r;
     pripravNotifikacie();

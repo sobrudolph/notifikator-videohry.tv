@@ -1,5 +1,9 @@
 # Changelog – Notifikátor videohry.tv
 
+## v0.10 – 3.12.2026
+- Oprava čiernej obrazovky na iPhone po aktualizácii: aplikácia sa už sama neobnovuje počas otvárania.
+- Aplikácia sa otvára hneď z telefónu (nečaká na GitHub); nová verzia sa stiahne na pozadí a použije pri ďalšom otvorení, prípadne ťuknutím na lištu „Nová verzia…“.
+
 ## v0.09 – 3.12.2026
 - Položka, ktorá už nie je v exporte eshopu, má v zozname červené „vypredané“ a nedá sa na ňu kliknúť (keď sa vráti, odkaz sa obnoví).
 
