@@ -28,7 +28,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
-VERZIA = "0.08"
+VERZIA = "0.09"
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 STAV = DATA / "stav.json"
@@ -326,19 +326,32 @@ def main() -> int:
     zmizlo = len(predtym - set(aktualne))
     log(f"Pribudlo: {len(nove)}, ubudlo: {zmizlo}.")
 
-    if not nove and not zmizlo:
-        return 0
-
-    zapis_json(STAV, {"verzia": 1, "aktualizovane": teraz, "polozky": sorted(aktualne)})
-    nastav_vystup("zmena", "true")
-
+    nov = nacitaj_json(NOVINKY, {"novinky": []})
+    zoznam = [n for n in nov.get("novinky", []) if VYNECHAT not in str(n.get("nazov", "")).lower()]
     if nove:
         nove.sort(key=lambda k: polozky[k].lower())
-        nov = nacitaj_json(NOVINKY, {"novinky": []})
-        stare = [n for n in nov.get("novinky", []) if VYNECHAT not in str(n.get("nazov", "")).lower()]
-        zoznam = [{"kod": k, "nazov": polozky[k], "cas": teraz} for k in nove] + stare
-        zapis_json(NOVINKY, {"aktualizovane": teraz, "novinky": zoznam[:MAX_NOVINIEK]})
+        nove_kody = set(nove)  # vrátený tovar: staršia položka zo zoznamu preč, ostane len najnovšia
+        zoznam = [{"kod": k, "nazov": polozky[k], "cas": teraz} for k in nove] + \
+                 [n for n in zoznam if n.get("kod") not in nove_kody]
+    # Vypredané = už nie je v exporte (v aplikácii červené „vypredané“, nedá sa kliknúť)
+    zmena_zoznamu = bool(nove) or len(zoznam) != len(nov.get("novinky", []))
+    for n in zoznam:
+        vypredane = n.get("kod") not in polozky
+        if bool(n.get("vypredane")) != vypredane:
+            zmena_zoznamu = True
+        if vypredane:
+            n["vypredane"] = True
+        else:
+            n.pop("vypredane", None)
 
+    if nove or zmizlo:
+        zapis_json(STAV, {"verzia": 1, "aktualizovane": teraz, "polozky": sorted(aktualne)})
+        nastav_vystup("zmena", "true")
+    if zmena_zoznamu:
+        zapis_json(NOVINKY, {"aktualizovane": teraz, "novinky": zoznam[:MAX_NOVINIEK]})
+        nastav_vystup("zmena", "true")
+
+    if nove:
         nadpis = f"Pribudlo na sklade: {len(nove)}" if len(nove) > 1 else "Pribudlo na sklade"
         mena = [polozky[k] for k in nove[:MAX_V_NOTIFIKACII]]
         text = "\n".join(mena)

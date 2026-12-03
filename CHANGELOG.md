@@ -1,5 +1,8 @@
 # Changelog – Notifikátor videohry.tv
 
+## v0.09 – 3.12.2026
+- Položka, ktorá už nie je v exporte eshopu, má v zozname červené „vypredané“ a nedá sa na ňu kliknúť (keď sa vráti, odkaz sa obnoví).
+
 ## v0.08 – 3.12.2026
 - Položky s „(V)“ v názve sa vynechajú – žiadna notifikácia ani v zozname.
 - Zoznam „Čo pribudlo“ bez skladového čísla; ťuknutím na položku sa otvorí na eshope (vyhľadávanie, ako v Kontrole chýb v názvoch hier).

@@ -77,6 +77,10 @@ input[type=search] {
            border-top: 1px solid var(--ciara); border-radius: 6px;
            color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
 .polozka:hover, .polozka:active { background: #f6f3f2; }
+.polozka.vypredane { cursor: default; }
+.polozka.vypredane:hover, .polozka.vypredane:active { background: none; }
+.polozka.vypredane .nazov { color: var(--tlmene); }
+.vypredane-text { color: var(--cervena); font-size: 12px; font-weight: 600; white-space: nowrap; }
 .polozka .sipka { color: var(--tlmene); font-size: 18px; line-height: 1; align-self: center; }
 .polozka.nova { background: var(--nove); }
 .polozka .nazov { flex: 1; min-width: 0; overflow-wrap: anywhere; }

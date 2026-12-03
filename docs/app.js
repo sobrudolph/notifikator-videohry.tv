@@ -1,5 +1,5 @@
 /* Notifikátor videohry.tv – aplikácia */
-const VERZIA = "0.08"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
+const VERZIA = "0.09"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
 const $ = (id) => document.getElementById(id);
 const CFG = window.NOTIF_CONFIG || {};
 
@@ -172,10 +172,16 @@ function vykresli() {
       `<summary class="den">${esc(den === dnes ? "Dnes – " + den : den)} <span class="pocet">${polozky.length}</span></summary>`;
     for (const { n, d } of polozky) {
       const nova = naposledyVidene && n.cas > naposledyVidene;
-      html += `<a class="polozka${nova ? " nova" : ""}" href="${ESHOP_HLADAT}${encodeURIComponent(n.kod)}" target="_blank" rel="noopener">` +
-        `${nova ? '<span class="bodka" title="Nové"></span>' : ""}` +
-        `<span class="nazov">${esc(n.nazov)}</span><span class="cas">${fmtCas.format(d)}</span>` +
-        `<span class="sipka" aria-hidden="true">›</span></a>`;
+      const bodka = nova ? '<span class="bodka" title="Nové"></span>' : "";
+      if (n.vypredane) {
+        // už nie je na eshope → nedá sa kliknúť
+        html += `<div class="polozka vypredane">${bodka}<span class="nazov">${esc(n.nazov)}` +
+          ` <span class="vypredane-text">vypredané</span></span><span class="cas">${fmtCas.format(d)}</span></div>`;
+      } else {
+        html += `<a class="polozka${nova ? " nova" : ""}" href="${ESHOP_HLADAT}${encodeURIComponent(n.kod)}" target="_blank" rel="noopener">` +
+          `${bodka}<span class="nazov">${esc(n.nazov)}</span><span class="cas">${fmtCas.format(d)}</span>` +
+          `<span class="sipka" aria-hidden="true">›</span></a>`;
+      }
     }
     html += `</details>`;
   }
