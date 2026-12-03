@@ -1,5 +1,8 @@
 # Changelog – Notifikátor videohry.tv
 
+## v0.06 – 3.12.2026
+- Plán kontroly znova zaregistrovaný (automatické kontroly sa nespúšťali); čas posunutý na x:04, x:14 … mimo preťaženej celej hodiny.
+
 ## v0.05 – 2.12.2026
 - Sťahovanie exportu sa predstaví ako prehliadač (na žiadosť; eshop vracal HTTP 403).
 

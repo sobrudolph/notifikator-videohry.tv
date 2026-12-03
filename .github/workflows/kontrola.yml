@@ -2,7 +2,7 @@ name: Kontrola skladu
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # každých 10 minút (GitHub to môže o pár minút oneskoriť)
+    - cron: "4-59/10 * * * *"   # každých 10 minút (x:04, x:14 …; mimo celej hodiny, keď je GitHub preťažený)
   workflow_dispatch:
     inputs:
       test:
