@@ -1,6 +1,6 @@
 {
  "verzia": 1,
- "aktualizovane": "2026-12-04T10:31:10+00:00",
+ "aktualizovane": "2026-12-04T10:51:08+00:00",
  "polozky": [
   "00257d45a32ded4dd189c6bf",
   "002f520caf71b4717b92d66b",
@@ -84,6 +84,7 @@
   "0ac368d436995864a5e8d4c6",
   "0ad71414bd9e62cc244ab5fd",
   "0af34e6d301848a245847b1f",
+  "0b10db5f18fb58ad9e1c7a26",
   "0b3c34d357092836e12f190a",
   "0b45eb7c299d13016ec20e72",
   "0b9c07b4b60c2d58b818aaee",
@@ -1860,6 +1861,7 @@
   "ff3f8ec034370bf581f7637a",
   "ff4a73dca8ea358d94a7158e",
   "ff64373f862144b3910d6a38",
+  "ff86cb95be9f101ebc6ae351",
   "ffd3acc8ef409be245cabbff"
  ]
 }
