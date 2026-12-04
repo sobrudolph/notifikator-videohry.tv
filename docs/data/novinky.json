@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-04T16:41:12+00:00",
+ "aktualizovane": "2026-12-04T17:01:12+00:00",
  "novinky": [
   {
    "kod": "HD25178",
@@ -104,7 +104,8 @@
   {
    "kod": "H26108",
    "nazov": "DISNEY´S STORY STUDIO,MULAN (PS1)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25493",
@@ -389,7 +390,8 @@
   {
    "kod": "H26098",
    "nazov": "THE JUNGLE BOOK - GROOVE PARTY (PS1)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26042",
