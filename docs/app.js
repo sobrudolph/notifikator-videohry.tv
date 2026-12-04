@@ -1,5 +1,5 @@
 /* Notifikátor videohry.tv – aplikácia */
-const VERZIA = "0.12"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
+const VERZIA = "0.13"; // pri každej zmene zvýšiť aj v sw.js (tým sa aplikácia na ploche sama aktualizuje)
 const $ = (id) => document.getElementById(id);
 const CFG = window.NOTIF_CONFIG || {};
 

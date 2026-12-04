@@ -28,7 +28,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
-VERZIA = "0.12"
+VERZIA = "0.13"
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 STAV = DATA / "stav.json"
@@ -36,6 +36,10 @@ NOVINKY = DATA / "novinky.json"
 MAX_NOVINIEK = 300          # koľko posledných pribudnutých položiek držať v aplikácii
 VYNECHAT = "(v)"            # položky s „(V)“ v názve: žiadna notifikácia ani zoznam
 MAX_V_NOTIFIKACII = 4       # koľko názvov vypísať priamo v notifikácii
+VYPADOK = DATA / "vypadok.json"   # od kedy eshop odmieta stiahnutie (len čas, bez odkazu)
+POKUSY = 3                  # koľkokrát skúsiť stiahnuť export
+PAUZA_S = 25                # pauza medzi pokusmi (s)
+CHYBA_PO_MIN = 60           # až keď eshop odmieta dlhšie ako toto, beh skončí chybou
 
 KOD_STLPCE = ["code", "kod", "kód", "skladove cislo", "skladové číslo", "skladove_cislo",
               "sku", "product code", "productcode", "katalogove cislo", "catalognumber"]
@@ -73,7 +77,11 @@ def cislo(s) -> float | None:
 
 
 # ---------------------------------------------------------------- stiahnutie
-def stiahni(url: str) -> bytes:
+class DocasnaChyba(RuntimeError):
+    """Eshop dočasne odmietol stiahnutie (403/429/5xx, výpadok spojenia) – o 10 min to zvyčajne prejde."""
+
+
+def stiahni_raz(url: str) -> bytes:
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
                       "Chrome/131.0 Safari/537.36",
@@ -84,9 +92,23 @@ def stiahni(url: str) -> bytes:
         with urllib.request.urlopen(req, timeout=60) as r:
             return r.read()
     except urllib.error.HTTPError as e:  # len číslo chyby, nie odkaz
-        raise RuntimeError(f"Stiahnutie exportu zlyhalo (HTTP {e.code}).") from None
+        trieda = DocasnaChyba if e.code in (403, 408, 425, 429) or e.code >= 500 else RuntimeError
+        raise trieda(f"Stiahnutie exportu zlyhalo (HTTP {e.code}).") from None
     except Exception as e:  # noqa: BLE001 – správu chyby NEvypisujeme, môže obsahovať odkaz
-        raise RuntimeError(f"Stiahnutie exportu zlyhalo ({type(e).__name__}).") from None
+        raise DocasnaChyba(f"Stiahnutie exportu zlyhalo ({type(e).__name__}).") from None
+
+
+def stiahni(url: str) -> bytes:
+    """Pri dočasnej chybe skúsi znova (spolu POKUSY-krát, s pauzou PAUZA_S)."""
+    for pokus in range(1, POKUSY + 1):
+        try:
+            return stiahni_raz(url)
+        except DocasnaChyba as e:
+            if pokus == POKUSY:
+                raise
+            print(f"{e} Pokus {pokus}/{POKUSY}, skúšam znova o {PAUZA_S} s.", flush=True)
+            time.sleep(PAUZA_S)
+    raise DocasnaChyba("Stiahnutie exportu zlyhalo.")
 
 
 def dekoduj(raw: bytes) -> str:
@@ -272,6 +294,26 @@ def nastav_vystup(meno: str, hodnota: str) -> None:
             f.write(f"{meno}={hodnota}\n")
 
 
+def docasny_vypadok(sprava: str) -> int:
+    """Eshop dočasne odmieta: len upozornenie; chybou skončí až keď to trvá dlhšie ako CHYBA_PO_MIN."""
+    teraz = datetime.now(timezone.utc)
+    od = None
+    try:
+        od = datetime.fromisoformat(nacitaj_json(VYPADOK, {}).get("od", ""))
+    except (ValueError, TypeError, AttributeError):
+        od = None
+    if od is None:
+        od = teraz
+        zapis_json(VYPADOK, {"od": teraz.isoformat(timespec="seconds")})
+        nastav_vystup("zmena", "true")
+    minut = int((teraz - od).total_seconds() // 60)
+    if minut >= CHYBA_PO_MIN:
+        log(f"✖ {sprava} Eshop odmieta už {minut} min (aj po {POKUSY} pokusoch).")
+        return 1
+    log(f"⚠ {sprava} Aj po {POKUSY} pokusoch – skúsim pri ďalšej kontrole (výpadok trvá {minut} min).")
+    return 0
+
+
 def main() -> int:
     try:
         sys.stdout.reconfigure(encoding="utf-8")
@@ -294,9 +336,15 @@ def main() -> int:
 
     try:
         polozky = parsuj(stiahni(url))
+    except DocasnaChyba as e:
+        return docasny_vypadok(str(e))
     except Exception as e:  # noqa: BLE001
         log(f"✖ {e}" if isinstance(e, RuntimeError) else f"✖ Export sa nedá prečítať ({type(e).__name__}).")
         return 1
+    if VYPADOK.exists():  # eshop znova odpovedá – záznam o výpadku preč
+        VYPADOK.unlink()
+        nastav_vystup("zmena", "true")
+        log("Eshop znova odpovedá – výpadok skončil.")
     vynechane = [k for k, n in polozky.items() if VYNECHAT in n.lower()]
     for k in vynechane:
         del polozky[k]

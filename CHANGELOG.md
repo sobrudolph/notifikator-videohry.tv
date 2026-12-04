@@ -1,5 +1,9 @@
 # Changelog – Notifikátor videohry.tv
 
+## v0.13 – 4.12.2026
+- Keď eshop dočasne odmietne stiahnutie exportu (napr. HTTP 403 v noci), kontrola počká 25 s a skúsi to znova (spolu 3 pokusy).
+- Ak ani potom neuspeje, beh skončí len upozornením (nie chybou) a skúsi sa o 10 minút; chybou skončí až keď eshop odmieta dlhšie ako hodinu (čas začiatku výpadku v docs/data/vypadok.json, po obnovení sa zmaže).
+
 ## v0.12 – 3.12.2026
 - Odstránené tlačidlo 🔄 pri „Čo pribudlo“ (zoznam sa obnovuje sám pri otvorení aplikácie).
 
