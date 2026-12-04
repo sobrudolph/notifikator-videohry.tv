@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-04T00:51:08+00:00",
+ "aktualizovane": "2026-12-04T10:21:08+00:00",
  "novinky": [
   {
    "kod": "P3332",
@@ -393,7 +393,8 @@
   {
    "kod": "HD25489",
    "nazov": "THE SIMPSONS HIT & RUN (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26097",
