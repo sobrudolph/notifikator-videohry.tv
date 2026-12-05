@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-05T11:21:07+00:00",
+ "aktualizovane": "2026-12-05T14:41:08+00:00",
  "novinky": [
   {
    "kod": "K2762",
@@ -111,7 +111,8 @@
   {
    "kod": "HD24951",
    "nazov": "THE LOST WORLD: JURASSIC PARK (PLATINUM) (PS1)",
-   "cas": "2026-12-04T17:31:13+00:00"
+   "cas": "2026-12-04T17:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25511",
