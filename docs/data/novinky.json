@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-05T09:11:10+00:00",
+ "aktualizovane": "2026-12-05T11:21:07+00:00",
  "novinky": [
   {
    "kod": "K2762",
@@ -208,7 +208,8 @@
   {
    "kod": "H26075",
    "nazov": "BRITNEY´S DANCE BEAT (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26052",
@@ -338,7 +339,8 @@
   {
    "kod": "HD25504",
    "nazov": "KNOCKOUT KINGS 2002 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25490",
@@ -353,7 +355,8 @@
   {
    "kod": "HD25577",
    "nazov": "MODERNGROOVE MINISTRY OF SOUND EDITION (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25578",
