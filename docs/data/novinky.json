@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-05T18:21:09+00:00",
+ "aktualizovane": "2026-12-05T19:31:08+00:00",
  "novinky": [
   {
    "kod": "K2662",
@@ -159,7 +159,8 @@
   {
    "kod": "HD25178",
    "nazov": "FAR CRY 6 (NOVÁ) (XONE)",
-   "cas": "2026-12-04T16:41:12+00:00"
+   "cas": "2026-12-04T16:41:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3238",
@@ -540,7 +541,8 @@
   {
    "kod": "HD25637",
    "nazov": "THE ADVENTURES OF TINTIN - THE SECRET OF THE UNICORN (WII)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26099",
