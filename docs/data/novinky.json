@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-05T15:31:07+00:00",
+ "aktualizovane": "2026-12-05T16:21:06+00:00",
  "novinky": [
   {
    "kod": "K2762",
@@ -159,7 +159,8 @@
   {
    "kod": "HD22935",
    "nazov": "SSX (PLATINUM) (PS2)",
-   "cas": "2026-12-04T10:51:08+00:00"
+   "cas": "2026-12-04T10:51:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3332",
@@ -311,7 +312,8 @@
   {
    "kod": "HD25471",
    "nazov": "HALO 3 ODST (X360)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25525",
@@ -326,7 +328,8 @@
   {
    "kod": "H25294",
    "nazov": "JAMES BOND 007 IN AGENT UNDER FIRE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25634",
