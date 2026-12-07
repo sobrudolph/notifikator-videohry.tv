@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-06T20:21:11+00:00",
+ "aktualizovane": "2026-12-07T12:21:46+00:00",
  "novinky": [
   {
    "kod": "HD23353",
@@ -492,7 +492,8 @@
   {
    "kod": "H26088",
    "nazov": "SPYHUNTER NOWHERE TO RUN (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25553",
@@ -548,7 +549,8 @@
   {
    "kod": "H26099",
    "nazov": "THE CHRONICLES OF NARNIA THE LION, THE WITCH AND THE WARDROBE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25494",
@@ -595,7 +597,8 @@
   {
    "kod": "H26097",
    "nazov": "THE SPIDERWICK CHRONICLES (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26092",
@@ -645,7 +648,8 @@
   {
    "kod": "HD25496",
    "nazov": "X-MEN 2: WOLVERINE'S REVENGE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2449",
