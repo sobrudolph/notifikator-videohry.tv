@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-08T07:11:07+00:00",
+ "aktualizovane": "2026-12-08T08:21:09+00:00",
  "novinky": [
   {
    "kod": "HD24833",
@@ -69,7 +69,8 @@
   {
    "kod": "N0708",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-04T17:41:11+00:00"
+   "cas": "2026-12-04T17:41:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3334",
