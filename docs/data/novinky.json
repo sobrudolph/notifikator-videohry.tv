@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-08T08:21:09+00:00",
+ "aktualizovane": "2026-12-08T12:41:12+00:00",
  "novinky": [
   {
    "kod": "HD24833",
@@ -213,7 +213,8 @@
   {
    "kod": "PD1059",
    "nazov": "NINTENDO WII NUNCHUCK NEORIGINÁL",
-   "cas": "2026-12-03T20:11:11+00:00"
+   "cas": "2026-12-03T20:11:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3326",
