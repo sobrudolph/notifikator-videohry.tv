@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-09T13:11:11+00:00",
+ "aktualizovane": "2026-12-09T14:41:09+00:00",
  "novinky": [
   {
    "kod": "HD25252",
@@ -924,7 +924,8 @@
   {
    "kod": "HD25492",
    "nazov": "SOULCALIBUR 2 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26117",
@@ -945,7 +946,8 @@
   {
    "kod": "HD25502",
    "nazov": "STAR TREK: SHATTERED UNIVERSE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25562",
@@ -965,7 +967,8 @@
   {
    "kod": "H26100",
    "nazov": "STUNTMAN (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25474",
