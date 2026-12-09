@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-09T09:11:09+00:00",
+ "aktualizovane": "2026-12-09T09:21:11+00:00",
  "novinky": [
+  {
+   "kod": "N0709",
+   "nazov": "SONY PLAYSTATION 3 FAT NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-09T09:21:11+00:00"
+  },
+  {
+   "kod": "P3307",
+   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ",
+   "cas": "2026-12-09T09:21:11+00:00"
+  },
   {
    "kod": "KD0714",
    "nazov": "NINTENDO WII V ORIGINÁLNOM BALENÍ",
@@ -9,7 +19,8 @@
   {
    "kod": "K2778",
    "nazov": "RETRO ARCADE MACHINE V ORIGINÁLNOM BALENÍ",
-   "cas": "2026-12-09T09:11:09+00:00"
+   "cas": "2026-12-09T09:11:09+00:00",
+   "vypredane": true
   },
   {
    "kod": "N0712",
