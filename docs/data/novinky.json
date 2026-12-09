@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-09T14:41:09+00:00",
+ "aktualizovane": "2026-12-09T15:11:09+00:00",
  "novinky": [
   {
    "kod": "HD25252",
@@ -542,7 +542,8 @@
   {
    "kod": "HD25304",
    "nazov": "GRAND THEFT AUTO 5 (PS3)",
-   "cas": "2026-12-04T17:31:13+00:00"
+   "cas": "2026-12-04T17:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25384",
