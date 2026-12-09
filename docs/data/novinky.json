@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-09T10:21:09+00:00",
+ "aktualizovane": "2026-12-09T10:41:13+00:00",
  "novinky": [
   {
    "kod": "K2756",
@@ -100,12 +100,14 @@
   {
    "kod": "P3308",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
-   "cas": "2026-12-09T09:11:09+00:00"
+   "cas": "2026-12-09T09:11:09+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2767",
    "nazov": "SONY PLAYSTATION 4 SLIM 1TB BEZ OVLÁDAČA",
-   "cas": "2026-12-09T09:11:09+00:00"
+   "cas": "2026-12-09T09:11:09+00:00",
+   "vypredane": true
   },
   {
    "kod": "N0711",
