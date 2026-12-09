@@ -1,6 +1,26 @@
 {
- "aktualizovane": "2026-12-08T20:11:07+00:00",
+ "aktualizovane": "2026-12-09T08:11:12+00:00",
  "novinky": [
+  {
+   "kod": "HD25261",
+   "nazov": "GEARS OF WAR (X360)",
+   "cas": "2026-12-09T08:11:12+00:00"
+  },
+  {
+   "kod": "HD25274",
+   "nazov": "GEARS OF WAR 2 (X360)",
+   "cas": "2026-12-09T08:11:12+00:00"
+  },
+  {
+   "kod": "HD25458",
+   "nazov": "GEARS OF WAR 3 (X360)",
+   "cas": "2026-12-09T08:11:12+00:00"
+  },
+  {
+   "kod": "K2662",
+   "nazov": "XBOX 360 S 250GB + 2 HRY",
+   "cas": "2026-12-09T08:11:12+00:00"
+  },
   {
    "kod": "HD23612",
    "nazov": "ROBERT LUDLUM'S THE BOURNE CONSPIRACY (PS3)",
@@ -27,12 +47,6 @@
    "kod": "HD23353",
    "nazov": "GRAND THEFT AUTO SAN ANDREAS (POŠKODENÝ COVER) (PS2)",
    "cas": "2026-12-06T10:01:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2662",
-   "nazov": "XBOX 360 S 250GB + 2 HRY",
-   "cas": "2026-12-05T18:21:09+00:00",
    "vypredane": true
   },
   {
@@ -110,12 +124,6 @@
    "kod": "H25659",
    "nazov": "FIFA 14 (PS3)",
    "cas": "2026-12-04T17:31:13+00:00"
-  },
-  {
-   "kod": "HD25274",
-   "nazov": "GEARS OF WAR 2 (X360)",
-   "cas": "2026-12-04T17:31:13+00:00",
-   "vypredane": true
   },
   {
    "kod": "H26062",
