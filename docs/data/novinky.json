@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-09T15:11:09+00:00",
+ "aktualizovane": "2026-12-09T17:41:17+00:00",
  "novinky": [
   {
    "kod": "HD25252",
@@ -649,7 +649,8 @@
   {
    "kod": "P3201",
    "nazov": "SONY PLAYSTATION 2 OVLÁDAČ",
-   "cas": "2026-12-03T20:11:11+00:00"
+   "cas": "2026-12-03T20:11:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2749",
