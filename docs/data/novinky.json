@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-10T18:41:10+00:00",
+ "aktualizovane": "2026-12-10T20:01:09+00:00",
  "novinky": [
   {
    "kod": "H25767",
@@ -868,7 +868,8 @@
   {
    "kod": "HD25484",
    "nazov": "NEED FOR SPEED MOST WANTED (PS2)",
-   "cas": "2026-12-09T08:51:11+00:00"
+   "cas": "2026-12-09T08:51:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26196",
