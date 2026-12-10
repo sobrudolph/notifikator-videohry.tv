@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-10T18:31:15+00:00",
+ "aktualizovane": "2026-12-10T18:41:10+00:00",
  "novinky": [
   {
    "kod": "H25767",
@@ -89,7 +89,8 @@
   {
    "kod": "P3337",
    "nazov": "SONY PLAYSTATION 1 PAMÄŤOVÁ KARTA",
-   "cas": "2026-12-10T12:01:16+00:00"
+   "cas": "2026-12-10T12:01:16+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3281",
@@ -120,7 +121,8 @@
   {
    "kod": "K2758",
    "nazov": "SONY PS ONE",
-   "cas": "2026-12-10T12:01:16+00:00"
+   "cas": "2026-12-10T12:01:16+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3336",
