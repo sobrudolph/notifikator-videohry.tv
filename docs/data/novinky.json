@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-10T12:41:09+00:00",
+ "aktualizovane": "2026-12-10T12:51:09+00:00",
  "novinky": [
+  {
+   "kod": "H25652",
+   "nazov": "NEED FOR SPEED THE RUN (ESSENTIALS) (PS3)",
+   "cas": "2026-12-10T12:51:09+00:00"
+  },
   {
    "kod": "KD0713",
    "nazov": "SEGA DREAMCAST + PAMÄŤOVÁ KARTA",
@@ -29,7 +34,8 @@
   {
    "kod": "P3303",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
-   "cas": "2026-12-10T12:01:16+00:00"
+   "cas": "2026-12-10T12:01:16+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3342",
@@ -1551,12 +1557,6 @@
    "kod": "KD0695",
    "nazov": "SONY PSP - 2003",
    "cas": "2026-12-03T13:31:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD99999",
-   "nazov": "TEST123",
-   "cas": "2026-12-03T13:21:07+00:00",
    "vypredane": true
   }
  ]
