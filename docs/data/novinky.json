@@ -1,6 +1,26 @@
 {
- "aktualizovane": "2026-12-10T13:41:07+00:00",
+ "aktualizovane": "2026-12-10T13:51:08+00:00",
  "novinky": [
+  {
+   "kod": "H25767",
+   "nazov": "BIOSHOCK INFINITE (PS3)",
+   "cas": "2026-12-10T13:51:08+00:00"
+  },
+  {
+   "kod": "HD23261",
+   "nazov": "MIRROR'S EDGE (PS3)",
+   "cas": "2026-12-10T13:51:08+00:00"
+  },
+  {
+   "kod": "K2719",
+   "nazov": "SONY PLAYSTATION 3 SLIM 160GB + HRA",
+   "cas": "2026-12-10T13:51:08+00:00"
+  },
+  {
+   "kod": "HD24690",
+   "nazov": "UFC UNDISPUTED 2010 (PS3)",
+   "cas": "2026-12-10T13:51:08+00:00"
+  },
   {
    "kod": "HD23644",
    "nazov": "BATTLEFIELD 3 (X360)",
@@ -1532,28 +1552,6 @@
   {
    "kod": "H26080",
    "nazov": "THE OPERATIVE: NO ONE LIVES FOREVER (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25489",
-   "nazov": "THE SIMPSONS HIT & RUN (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26097",
-   "nazov": "THE SPIDERWICK CHRONICLES (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26092",
-   "nazov": "THE TERMINATOR: DAWN OF FATE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26091",
-   "nazov": "THE URBZ: SIMS IN THE CITY (PS2)",
    "cas": "2026-12-03T20:01:08+00:00"
   }
  ]
