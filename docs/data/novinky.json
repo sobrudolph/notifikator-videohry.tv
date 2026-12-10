@@ -1,6 +1,61 @@
 {
- "aktualizovane": "2026-12-10T12:51:09+00:00",
+ "aktualizovane": "2026-12-10T13:41:07+00:00",
  "novinky": [
+  {
+   "kod": "HD23644",
+   "nazov": "BATTLEFIELD 3 (X360)",
+   "cas": "2026-12-10T13:41:07+00:00"
+  },
+  {
+   "kod": "HD24429",
+   "nazov": "BIOSHOCK 2 (X360)",
+   "cas": "2026-12-10T13:41:07+00:00"
+  },
+  {
+   "kod": "H24543",
+   "nazov": "BIOSHOCK INFINITE (EN) (X360)",
+   "cas": "2026-12-10T13:41:07+00:00"
+  },
+  {
+   "kod": "H24446",
+   "nazov": "CALL OF DUTY BLACK OPS 3 (EN) (X360)",
+   "cas": "2026-12-10T13:41:07+00:00"
+  },
+  {
+   "kod": "H25410",
+   "nazov": "FAR CRY 4 (CLASSICS) (X360)",
+   "cas": "2026-12-10T13:41:07+00:00"
+  },
+  {
+   "kod": "H24372",
+   "nazov": "GRAND THEFT AUTO 5 (PS3)",
+   "cas": "2026-12-10T13:41:07+00:00"
+  },
+  {
+   "kod": "H23979",
+   "nazov": "GRAND THEFT AUTO 5 (PS4)",
+   "cas": "2026-12-10T13:41:07+00:00"
+  },
+  {
+   "kod": "HD25067",
+   "nazov": "RESIDENT EVIL 4 (PLATINUM) (PS2)",
+   "cas": "2026-12-10T13:41:07+00:00"
+  },
+  {
+   "kod": "HD24849",
+   "nazov": "SNOWBOARD RACER 2 (PS2)",
+   "cas": "2026-12-10T13:41:07+00:00"
+  },
+  {
+   "kod": "KD0702",
+   "nazov": "SONY PLAYSTATION 2 SLIM + 2 HRY",
+   "cas": "2026-12-10T13:41:07+00:00"
+  },
+  {
+   "kod": "HD23638",
+   "nazov": "TITANFALL (X360)",
+   "cas": "2026-12-10T13:41:07+00:00"
+  },
   {
    "kod": "H25652",
    "nazov": "NEED FOR SPEED THE RUN (ESSENTIALS) (PS3)",
@@ -1500,64 +1555,6 @@
    "kod": "H26091",
    "nazov": "THE URBZ: SIMS IN THE CITY (PS2)",
    "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25482",
-   "nazov": "TOM CLANCY'S GHOST RECON 2 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25481",
-   "nazov": "TOM CLANCY'S SPLINTER CELL PANDORA TOMORROW (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26094",
-   "nazov": "TRANSFORMERS THE GAME (PS3)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25565",
-   "nazov": "WARHAMMER 40.000: FIRE WARRIOR (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26116",
-   "nazov": "WII PLAY (WII)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26083",
-   "nazov": "WORLD SUPER POLICE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25550",
-   "nazov": "WRC 2 EXTREME (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25496",
-   "nazov": "X-MEN 2: WOLVERINE'S REVENGE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2449",
-   "nazov": "ELEKTRONIKA CHOBOTNICA LCD HRA",
-   "cas": "2026-12-03T14:31:17+00:00"
-  },
-  {
-   "kod": "KD0623",
-   "nazov": "NINTENDO DS LITE",
-   "cas": "2026-12-03T13:31:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "KD0695",
-   "nazov": "SONY PSP - 2003",
-   "cas": "2026-12-03T13:31:11+00:00",
-   "vypredane": true
   }
  ]
 }
