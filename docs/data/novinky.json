@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-10T16:21:11+00:00",
+ "aktualizovane": "2026-12-10T18:31:15+00:00",
  "novinky": [
   {
    "kod": "H25767",
@@ -165,7 +165,8 @@
   {
    "kod": "HD25669",
    "nazov": "AVATAR: THE LEGEND OF AANG (WII)",
-   "cas": "2026-12-10T11:21:11+00:00"
+   "cas": "2026-12-10T11:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25645",
