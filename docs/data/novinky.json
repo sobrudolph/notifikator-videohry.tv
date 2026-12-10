@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-10T12:01:16+00:00",
+ "aktualizovane": "2026-12-10T12:41:09+00:00",
  "novinky": [
   {
    "kod": "KD0713",
@@ -475,7 +475,8 @@
   {
    "kod": "N0708",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-09T09:41:10+00:00"
+   "cas": "2026-12-09T09:41:10+00:00",
+   "vypredane": true
   },
   {
    "kod": "N0710",
@@ -1543,7 +1544,8 @@
   {
    "kod": "KD0623",
    "nazov": "NINTENDO DS LITE",
-   "cas": "2026-12-03T13:31:11+00:00"
+   "cas": "2026-12-03T13:31:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "KD0695",
