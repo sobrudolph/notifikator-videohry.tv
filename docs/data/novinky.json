@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-10T20:21:12+00:00",
+ "aktualizovane": "2026-12-10T22:21:08+00:00",
  "novinky": [
   {
    "kod": "H25767",
@@ -525,7 +525,8 @@
   {
    "kod": "K2756",
    "nazov": "SONY PLAYSTATION 3 SLIM 320GB + HRA",
-   "cas": "2026-12-09T09:41:10+00:00"
+   "cas": "2026-12-09T09:41:10+00:00",
+   "vypredane": true
   },
   {
    "kod": "N0713",
