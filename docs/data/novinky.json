@@ -1,6 +1,371 @@
 {
- "aktualizovane": "2026-12-10T09:31:11+00:00",
+ "aktualizovane": "2026-12-10T11:21:11+00:00",
  "novinky": [
+  {
+   "kod": "HD25575",
+   "nazov": "ALIAS (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25643",
+   "nazov": "ALL STAR KARATE (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26019",
+   "nazov": "ASSASSIN'S CREED 3 (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25669",
+   "nazov": "AVATAR: THE LEGEND OF AANG (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25645",
+   "nazov": "BIG BRAIN ACADEMY FOR WII (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25667",
+   "nazov": "BULLY SCHOLARSHIP EDITION (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25566",
+   "nazov": "BURNOUT (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25567",
+   "nazov": "BURNOUT 2: POINT OF IMPACT (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25743",
+   "nazov": "BURNOUT PARADISE (X360)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25654",
+   "nazov": "CASPER'S SCARE SCHOOL SPOOKY SPORTS DAY (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25642",
+   "nazov": "DANCE ON BROADWAY (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26130",
+   "nazov": "DESTINY (PS4)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25636",
+   "nazov": "DISNEY PIXAR WALL-E (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25641",
+   "nazov": "DONKEY KONG COUNTRY RETURNS (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25651",
+   "nazov": "EA SPORTS ACTIVE 2 (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26227",
+   "nazov": "FIFA 12 CZ (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25655",
+   "nazov": "GOLDEN BALLS (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25580",
+   "nazov": "GRAN TURISMO 3 A-SPEC (PLATINUM) (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25546",
+   "nazov": "GRAND THEFT AUTO 3 (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD24394",
+   "nazov": "GRAND THEFT AUTO 4 (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26223",
+   "nazov": "GRAND THEFT AUTO 5 (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25666",
+   "nazov": "JAMES CAMERON'S AVATAR: THE GAME (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26221",
+   "nazov": "KESSEN 3 (DE) (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26215",
+   "nazov": "KMOTR 2 (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26211",
+   "nazov": "KOTODAMA THE 7 MYSTERIES OF FUJISAWA (PS4)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25664",
+   "nazov": "LEGO STAR WARS THE COMPLETE SAGA (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25665",
+   "nazov": "LINK'S CROSSBOW TRAINING (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25539",
+   "nazov": "MERCENARIES 2 WORLD IN FLAMES (POŠKODENÝ COVER) (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25668",
+   "nazov": "MINI NINJAS (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25726",
+   "nazov": "MONSTER HOUSE (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25649",
+   "nazov": "NAT GEO QUIZ! WILD LIFE (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25648",
+   "nazov": "NEED FOR SPEED PROSTREET (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26232",
+   "nazov": "NEED FOR SPEED RIVALS (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26219",
+   "nazov": "NEED FOR SPEED UNDERCOVER CZ (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25552",
+   "nazov": "NEED FOR SPEED UNDERGROUND (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25571",
+   "nazov": "ONIMUSHA 2 (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25670",
+   "nazov": "PRINCE OF PERSIA WARRIOR WITHIN (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25561",
+   "nazov": "PRISONER OF WAR (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26222",
+   "nazov": "PRO EVOLUTION SOCCER 2013 (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25646",
+   "nazov": "RED STEEL (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25702",
+   "nazov": "SINGSTAR POP HITS (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25640",
+   "nazov": "SONIC AND THE SECRET RINGS (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25661",
+   "nazov": "SONIC UNLEASHED (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25698",
+   "nazov": "SPONGEBOB SQUAREPANTS - THE MOVIE (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26226",
+   "nazov": "SSX (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25663",
+   "nazov": "SUPER MARIO GALAXY (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25660",
+   "nazov": "SUPER MARIO GALAXY 2 (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26216",
+   "nazov": "TENCHU: WRATH OF HEAVEN (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26228",
+   "nazov": "TEST DRIVE UNLIMITED 2 (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25652",
+   "nazov": "THE BIGGEST LOSER (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25542",
+   "nazov": "THE LORD OF THE RINGS THE RETURN OF THE KING (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26225",
+   "nazov": "THE SIMS 3 (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25638",
+   "nazov": "THE X FACTOR (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25674",
+   "nazov": "TIME CRISIS 2 (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26217",
+   "nazov": "TOM CLANCY'S SPLINTER CELL PANDORA TOMORROW (PLATINUM) (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25657",
+   "nazov": "TRANSFORMERS: DARK OF THE MOON - STEALTH FORCE EDITION (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25635",
+   "nazov": "TRAUMA CENTER: NEW BLOOD (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25506",
+   "nazov": "TRUE CRIME STREETS OF LA (PLATINUM) (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25658",
+   "nazov": "TRUTH OR LIES (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26231",
+   "nazov": "UFC UNDISPUTED 2010 (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26224",
+   "nazov": "UNCHARTED: DRAKE'S FORTUNE (PLATINUM) (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26129",
+   "nazov": "UNTIL DAWN (PS4)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25694",
+   "nazov": "V-RALLY 3 (PLATINUM) (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25719",
+   "nazov": "V-RALLY 3 (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26021",
+   "nazov": "VIKING: BATTLE FOR ASGARD (PS3)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25541",
+   "nazov": "WALLACE & GROMIT IN PROJECT ZOO (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25653",
+   "nazov": "WE SING ROBBIE WILLIAMS (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25639",
+   "nazov": "WII FIT PLUS (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25662",
+   "nazov": "WII SPORTS RESORT (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "H26212",
+   "nazov": "WORMS W.M.D (PS4)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25659",
+   "nazov": "WWE SMACKDOWN VS RAW 2009 (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25681",
+   "nazov": "WWII: TANK BATTLES (PS2)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
+  {
+   "kod": "HD25644",
+   "nazov": "ZUMBA FITNESS (WII)",
+   "cas": "2026-12-10T11:21:11+00:00"
+  },
   {
    "kod": "HD25252",
    "nazov": "GRAND THEFT AUTO 5 (X360)",
