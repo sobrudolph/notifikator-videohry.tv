@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-10T11:31:07+00:00",
+ "aktualizovane": "2026-12-10T11:51:08+00:00",
  "novinky": [
+  {
+   "kod": "P3345",
+   "nazov": "SONY PLAYSTATION 1 NAPÁJACÍ KÁBEL  + AV KÁBEL",
+   "cas": "2026-12-10T11:51:08+00:00"
+  },
+  {
+   "kod": "PD1045",
+   "nazov": "SONY PLAYSTATION 1 OVLÁDAČ",
+   "cas": "2026-12-10T11:51:08+00:00"
+  },
   {
    "kod": "HD25575",
    "nazov": "ALIAS (PS2)",
@@ -896,7 +906,8 @@
   {
    "kod": "H25659",
    "nazov": "FIFA 14 (PS3)",
-   "cas": "2026-12-04T17:31:13+00:00"
+   "cas": "2026-12-04T17:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26062",
@@ -906,7 +917,8 @@
   {
    "kod": "H25682",
    "nazov": "GRAND THEFT AUTO 5 (PS3)",
-   "cas": "2026-12-04T17:31:13+00:00"
+   "cas": "2026-12-04T17:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25304",
