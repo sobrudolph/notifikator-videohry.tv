@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-10T20:01:09+00:00",
+ "aktualizovane": "2026-12-10T20:21:12+00:00",
  "novinky": [
   {
    "kod": "H25767",
@@ -956,7 +956,8 @@
   {
    "kod": "HD23612",
    "nazov": "ROBERT LUDLUM'S THE BOURNE CONSPIRACY (PS3)",
-   "cas": "2026-12-08T15:21:11+00:00"
+   "cas": "2026-12-08T15:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD24833",
