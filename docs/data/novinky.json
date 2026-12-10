@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-10T04:31:09+00:00",
+ "aktualizovane": "2026-12-10T09:31:11+00:00",
  "novinky": [
   {
    "kod": "HD25252",
@@ -70,7 +70,8 @@
   {
    "kod": "N0709",
    "nazov": "SONY PLAYSTATION 3 FAT NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-09T09:21:11+00:00"
+   "cas": "2026-12-09T09:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3307",
@@ -91,7 +92,8 @@
   {
    "kod": "N0712",
    "nazov": "SONY PLAYSTATION 1 FAT NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-09T09:11:09+00:00"
+   "cas": "2026-12-09T09:11:09+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3344",
