@@ -1,6 +1,651 @@
 {
- "aktualizovane": "2026-12-11T10:31:10+00:00",
+ "aktualizovane": "2026-12-11T10:51:06+00:00",
  "novinky": [
+  {
+   "kod": "HD25616",
+   "nazov": "007 QUANTUM OF SOLACE (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26139",
+   "nazov": "ASSASSIN´S CREED 2 GAME OF THE YEAR EDITION (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25604",
+   "nazov": "BATMAN ARKHAM ASYLUM (CLASSICS) (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25622",
+   "nazov": "BORDERLANDS 2 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26175",
+   "nazov": "CALL OF DUTY BLACK OPS 3 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25618",
+   "nazov": "CALL OF DUTY MODERN WARFARE 2 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25718",
+   "nazov": "CENTRE COURT: HARDHITTER (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25682",
+   "nazov": "COMMANDOS STRIKE FORCE (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26147",
+   "nazov": "CRASH BANDICOOT N SANE TRILOGY (XONE)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H25136",
+   "nazov": "CRASH BANDICOOT THE WRATH OF CORTEX (PLATINUM) (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26141",
+   "nazov": "CRASH MIND OVER MUTANT (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25693",
+   "nazov": "EVOLUTION GT (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26172",
+   "nazov": "F1 RACE STARS (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26177",
+   "nazov": "FABLE THE JOURNEY (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25603",
+   "nazov": "FALLOUT 3 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26134",
+   "nazov": "FAR CRY 3 (CLASSICS)  (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25744",
+   "nazov": "FIFA 07 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26160",
+   "nazov": "FIFA 10 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25736",
+   "nazov": "FIFA 10 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26137",
+   "nazov": "FIFA 12 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25729",
+   "nazov": "FIFA 12 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25742",
+   "nazov": "FIFA 13 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25615",
+   "nazov": "FIFA 15 ULTIMATE TEAM EDITION (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26164",
+   "nazov": "FIFA 19 LEGACY EDITION (EN) (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25716",
+   "nazov": "FIFA FOOTBALL 2005 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25612",
+   "nazov": "FORZA 2 MOTORSPORT (CLASSICS) (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26158",
+   "nazov": "FORZA HORIZON (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25613",
+   "nazov": "FORZA MOTORSPORT 3 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26142",
+   "nazov": "GAME PARTY IN MOTION (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25605",
+   "nazov": "GEARS OF WAR 3 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25721",
+   "nazov": "GRAND THEFT AUTO 3 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26170",
+   "nazov": "GRAND THEFT AUTO 4 (CLASSICS) (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H25834",
+   "nazov": "GRAND THEFT AUTO 5 (PS3)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25623",
+   "nazov": "GRAND THEFT AUTO 5 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25534",
+   "nazov": "GRAND THEFT AUTO VICE CITY (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25696",
+   "nazov": "GUMBALL 3000 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26168",
+   "nazov": "HALO 3 (CLASSICS) (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25599",
+   "nazov": "HALO 3 ODST (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25606",
+   "nazov": "HALO COMBAT EVOLVED (XBOX)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25671",
+   "nazov": "HAPPY FEET (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25633",
+   "nazov": "HARRY POTTER FOR KINECT (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26163",
+   "nazov": "HARRY POTTER FOR KINECT (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26203",
+   "nazov": "HELLO NEIGHBOR (XONE)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26166",
+   "nazov": "HITMAN ABSOLUTION (EN) (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25617",
+   "nazov": "HITMAN ABSOLUTION (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26146",
+   "nazov": "HITMAN ABSOLUTION (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26245",
+   "nazov": "HORIZON ZERO DAWN COMPLETE EDITION (POŠKODENÝ COVER) (PS4)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26249",
+   "nazov": "HORIZON ZERO DAWN COMPLETE EDITION (PS4)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25708",
+   "nazov": "ICE AGE 2 THE MELTDOWN (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25688",
+   "nazov": "JAMES BOND 007 AGENT UNDER FIRE (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25728",
+   "nazov": "JAMES BOND 007 IN... AGENT UNDER FIRE (PLATINUM) (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25607",
+   "nazov": "JUST DANCE 3 (REPRINT) (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26132",
+   "nazov": "KINECT JOY RIDE (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25738",
+   "nazov": "KINECT JOY RIDE (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25609",
+   "nazov": "KINECT SPORTS SEASON TWO (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26178",
+   "nazov": "KINECT STAR WARS (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25614",
+   "nazov": "KINECTIMALS (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25687",
+   "nazov": "KINGDOM HEARTS 2 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26176",
+   "nazov": "KUNG-FU HIGH IMPACT (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25732",
+   "nazov": "LEGO BATMAN 2 DC SUPER HEROES (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25733",
+   "nazov": "LEGO BATMAN 3 BEYOND GOTHAM (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26180",
+   "nazov": "LEGO INDIANA JONES THE ORIGINAL ADVENTURES / KUNG FU PANDA (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25734",
+   "nazov": "LEGO MARVEL SUPER HEROES (NTSC) (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26159",
+   "nazov": "LEGO MARVEL SUPER HEROES (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25600",
+   "nazov": "LIPS (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25740",
+   "nazov": "LIPS NUMBER ONE HITS (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26145",
+   "nazov": "LONDON 2012 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26201",
+   "nazov": "MAFIA 3 (XONE)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26161",
+   "nazov": "MEDAL OF HONOR (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25551",
+   "nazov": "MIDNIGHT CLUB 2 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26250",
+   "nazov": "MINECRAFT (PS4)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26208",
+   "nazov": "MINECRAFT (XONE)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26209",
+   "nazov": "MINECRAFT (XONE)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25559",
+   "nazov": "MOTOGP 2 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26171",
+   "nazov": "NEED FOR SPEED HOT PURSUIT (CLASSICS) (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26140",
+   "nazov": "NEED FOR SPEED HOT PURSUIT (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25724",
+   "nazov": "NEED FOR SPEED MOST WANTED (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25387",
+   "nazov": "NEED FOR SPEED SHIFT (PS3)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H24985",
+   "nazov": "NEED FOR SPEED THE RUN (PS3)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26165",
+   "nazov": "NHL LEGACY EDITION CZ (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26167",
+   "nazov": "ONCE UPON A MONSTER (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25676",
+   "nazov": "ONIMUSHA 2 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25624",
+   "nazov": "PAYDAY 2 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25735",
+   "nazov": "PETER JACKSON'S KING KONG THE OFFICIAL GAME OF THE MOVIE (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25711",
+   "nazov": "PRIMAL (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26155",
+   "nazov": "PRO EVOLUTION SOCCER 4 (XBOX)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25673",
+   "nazov": "PRO EVOLUTION SOCCER 5 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25620",
+   "nazov": "PURE FOOTBALL (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26138",
+   "nazov": "RABBIDS INVASION (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25630",
+   "nazov": "RAGE ANARCHY EDITION (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25554",
+   "nazov": "RALLY CHAMPIONSHIP (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25675",
+   "nazov": "RAYMAN 3 HOODLUM HAVOC (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25690",
+   "nazov": "RED FACTION (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25621",
+   "nazov": "RED FACTION ARMAGEDDON (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26246",
+   "nazov": "RIDE 3 (PS4)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25540",
+   "nazov": "SCOOBY-DOO! NIGHT OF 100 FRIGHTS (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25545",
+   "nazov": "SEGA SUPERSTARS (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26251",
+   "nazov": "SNIPER ELITE 3 ULTIMATE EDITION (PS4)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25608",
+   "nazov": "SNIPER GHOST WARRIOR (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25746",
+   "nazov": "SONIC & ALL-STARS RACING TRANSFORMED (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25631",
+   "nazov": "SONIC FREE RIDERS (POŠKODENÝ COVER) (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25714",
+   "nazov": "SOULCALIBUR 2 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25710",
+   "nazov": "SPACE INVADERS: INVASION DAY (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25697",
+   "nazov": "SPIDER-MAN 3 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25704",
+   "nazov": "SPYRO: ENTER THE DRAGONFLY (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25692",
+   "nazov": "SPYTOY (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25705",
+   "nazov": "SSX ON TOUR (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25706",
+   "nazov": "STREET DANCE (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25701",
+   "nazov": "SUMMONER 2 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26210",
+   "nazov": "SUPER LUCKY´S TALE (XONE)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25695",
+   "nazov": "THE DA VINCI CODE (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25707",
+   "nazov": "THE DA VINCI CODE (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25717",
+   "nazov": "THE GREAT BRITISH FOOTBALL QUIZ (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26179",
+   "nazov": "THE GUNSTRINGER (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25699",
+   "nazov": "THE HULK (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25475",
+   "nazov": "THIS IS FOOTBALL 2004 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25683",
+   "nazov": "TIMESPLITTERS 2 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25560",
+   "nazov": "TOM CLANCY'S SPLINTER CELL PANDORA TOMORROW (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25629",
+   "nazov": "TOMB RAIDER (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26156",
+   "nazov": "TONY HAWK´S AMERICAN WASTELAND (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25619",
+   "nazov": "TROPICO 3 (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25745",
+   "nazov": "UDRAW PICTIONARY ULTIMATE EDITION (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25555",
+   "nazov": "V-RALLY 3 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25689",
+   "nazov": "VIRTUA FIGHTER 4 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25731",
+   "nazov": "VIVA PINATA TROUBLE IN PARADISE (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26174",
+   "nazov": "WATCH DOGS (EN) (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "H26144",
+   "nazov": "WRC FIA WORLD RALLY CHAMPIONSHIP (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25703",
+   "nazov": "WWE SMACKDOWN! VS. RAW 2006 (PS2)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
+  {
+   "kod": "HD25730",
+   "nazov": "XBOX LIVE ARCADE COMPILATION DISC (X360)",
+   "cas": "2026-12-11T10:51:06+00:00"
+  },
   {
    "kod": "K2702",
    "nazov": "SONY PLAYSTATION 3 SLIM 320GB + HRA",
@@ -478,7 +1123,8 @@
   {
    "kod": "HD25719",
    "nazov": "V-RALLY 3 (PS2)",
-   "cas": "2026-12-10T11:21:11+00:00"
+   "cas": "2026-12-10T11:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26021",
@@ -875,699 +1521,6 @@
    "kod": "H25666",
    "nazov": "MINECRAFT (X360)",
    "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "HD25484",
-   "nazov": "NEED FOR SPEED MOST WANTED (PS2)",
-   "cas": "2026-12-09T08:51:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26196",
-   "nazov": "PATAPON (ESSENTIALS) (PSP)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "HD25585",
-   "nazov": "PREY (X360)",
-   "cas": "2026-12-09T08:51:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25329",
-   "nazov": "PROJECT GOTHAM RACING 3 (X360)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "HD25584",
-   "nazov": "RED FACTION ARMAGEDDON (X360)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26184",
-   "nazov": "RESISTANCE BURNING SKIES (VITA)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26194",
-   "nazov": "SOULCALIBUR BROKEN DESTINY (PSP)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26026",
-   "nazov": "SPORTS CHAMPIONS (PS3)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "HD24407",
-   "nazov": "STAR WARS: EPISODE 1 THE PHANTOM MENACE (PS1)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26061",
-   "nazov": "THE LAST OF US (PS3)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26207",
-   "nazov": "WATCH DOGS 2 CZ (XONE)",
-   "cas": "2026-12-09T08:51:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26185",
-   "nazov": "WRC 4 (VITA)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "HD25602",
-   "nazov": "WWE 2K15 (X360)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "HD25261",
-   "nazov": "GEARS OF WAR (X360)",
-   "cas": "2026-12-09T08:11:12+00:00"
-  },
-  {
-   "kod": "HD25274",
-   "nazov": "GEARS OF WAR 2 (X360)",
-   "cas": "2026-12-09T08:11:12+00:00"
-  },
-  {
-   "kod": "HD25458",
-   "nazov": "GEARS OF WAR 3 (X360)",
-   "cas": "2026-12-09T08:11:12+00:00"
-  },
-  {
-   "kod": "K2662",
-   "nazov": "XBOX 360 S 250GB + 2 HRY",
-   "cas": "2026-12-09T08:11:12+00:00"
-  },
-  {
-   "kod": "HD23612",
-   "nazov": "ROBERT LUDLUM'S THE BOURNE CONSPIRACY (PS3)",
-   "cas": "2026-12-08T15:21:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD24833",
-   "nazov": "CALL OF DUTY GHOSTS (PS3)",
-   "cas": "2026-12-07T13:21:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3240",
-   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ NEORIGINÁL",
-   "cas": "2026-12-07T13:21:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD23657",
-   "nazov": "THE ELDER SCROLLS V SKYRIM (PS3)",
-   "cas": "2026-12-07T13:21:11+00:00"
-  },
-  {
-   "kod": "HD23353",
-   "nazov": "GRAND THEFT AUTO SAN ANDREAS (POŠKODENÝ COVER) (PS2)",
-   "cas": "2026-12-06T10:01:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H24890",
-   "nazov": "FIFA 15 CZ (X360)",
-   "cas": "2026-12-05T18:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD24817",
-   "nazov": "BATTLEFIELD 4 (PS3)",
-   "cas": "2026-12-05T17:51:09+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H25326",
-   "nazov": "VIKING: BATTLE FOR ASGARD (PS3)",
-   "cas": "2026-12-05T17:51:09+00:00"
-  },
-  {
-   "kod": "K2762",
-   "nazov": "NINTENDO WII + SOFTMODE + SD KARTA + HRY",
-   "cas": "2026-12-04T17:41:11+00:00"
-  },
-  {
-   "kod": "K2761",
-   "nazov": "SONY PLAYSTATION 2 FAT BEZ OVLÁDAČA",
-   "cas": "2026-12-04T17:41:11+00:00"
-  },
-  {
-   "kod": "K2760",
-   "nazov": "SONY PLAYSTATION 2 SLIM BEZ OVLÁDAČA",
-   "cas": "2026-12-04T17:41:11+00:00"
-  },
-  {
-   "kod": "P3325",
-   "nazov": "SONY PLAYSTATION 2 VOLANT",
-   "cas": "2026-12-04T17:41:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3334",
-   "nazov": "XBOX 360 KINECT",
-   "cas": "2026-12-04T17:41:11+00:00"
-  },
-  {
-   "kod": "HD25456",
-   "nazov": "CALL OF DUTY MODERN WARFARE 3 (X360)",
-   "cas": "2026-12-04T17:31:13+00:00"
-  },
-  {
-   "kod": "H25976",
-   "nazov": "CRASH BANDICOOT 2 CORTEX STRIKES BACK (PLATINUM) (BEZ ZADNÉHO COVERU) (PS1)",
-   "cas": "2026-12-04T17:31:13+00:00"
-  },
-  {
-   "kod": "H25646",
-   "nazov": "FIFA 13 (PS3)",
-   "cas": "2026-12-04T17:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25378",
-   "nazov": "FIFA 13 (PS3)",
-   "cas": "2026-12-04T17:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H25659",
-   "nazov": "FIFA 14 (PS3)",
-   "cas": "2026-12-04T17:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26062",
-   "nazov": "GRAN TURISMO 6 (PS3)",
-   "cas": "2026-12-04T17:31:13+00:00"
-  },
-  {
-   "kod": "H25682",
-   "nazov": "GRAND THEFT AUTO 5 (PS3)",
-   "cas": "2026-12-04T17:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25304",
-   "nazov": "GRAND THEFT AUTO 5 (PS3)",
-   "cas": "2026-12-04T17:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25384",
-   "nazov": "GRAND THEFT AUTO 5 (PS3)",
-   "cas": "2026-12-04T17:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26120",
-   "nazov": "GRAND THEFT AUTO 5 (PS4)",
-   "cas": "2026-12-04T17:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25499",
-   "nazov": "HARRY POTTER AND THE GOBLET OF FIRE (PS2)",
-   "cas": "2026-12-04T17:31:13+00:00"
-  },
-  {
-   "kod": "H25999",
-   "nazov": "NEED FOR SPEED SHIFT (ESSENTIALS) (PSP)",
-   "cas": "2026-12-04T17:31:13+00:00"
-  },
-  {
-   "kod": "HD25299",
-   "nazov": "PRO EVOLUTION SOCCER (PS2)",
-   "cas": "2026-12-04T17:31:13+00:00"
-  },
-  {
-   "kod": "HD25300",
-   "nazov": "STUNTMAN (PS2)",
-   "cas": "2026-12-04T17:31:13+00:00"
-  },
-  {
-   "kod": "HD24951",
-   "nazov": "THE LOST WORLD: JURASSIC PARK (PLATINUM) (PS1)",
-   "cas": "2026-12-04T17:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25511",
-   "nazov": "THE LOST WORLD: JURASSIC PARK (PLATINUM) (PS1)",
-   "cas": "2026-12-04T17:31:13+00:00"
-  },
-  {
-   "kod": "H24163",
-   "nazov": "TOMB RAIDER 2 (PLATINUM) (PS1)",
-   "cas": "2026-12-04T17:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H25598",
-   "nazov": "UNCHARTED: THE LOST LEGACY (PS4)",
-   "cas": "2026-12-04T17:31:13+00:00"
-  },
-  {
-   "kod": "HD25316",
-   "nazov": "WRC 2 EXTREME (PS2)",
-   "cas": "2026-12-04T17:31:13+00:00"
-  },
-  {
-   "kod": "HD25178",
-   "nazov": "FAR CRY 6 (NOVÁ) (XONE)",
-   "cas": "2026-12-04T16:41:12+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3238",
-   "nazov": "HDMI KÁBEL 2M (NOVÉ)",
-   "cas": "2026-12-04T16:41:12+00:00"
-  },
-  {
-   "kod": "P3251",
-   "nazov": "XBOX SERIES OVLÁDAČ",
-   "cas": "2026-12-04T16:41:12+00:00"
-  },
-  {
-   "kod": "HD22935",
-   "nazov": "SSX (PLATINUM) (PS2)",
-   "cas": "2026-12-04T10:51:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3332",
-   "nazov": "NINTENDO WII NUNCHUCK",
-   "cas": "2026-12-03T20:11:11+00:00"
-  },
-  {
-   "kod": "PD1059",
-   "nazov": "NINTENDO WII NUNCHUCK NEORIGINÁL",
-   "cas": "2026-12-03T20:11:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3326",
-   "nazov": "SONY PLAYSTATIOB 2 OVLÁDAČ NEORIGINÁL",
-   "cas": "2026-12-03T20:11:11+00:00"
-  },
-  {
-   "kod": "P3327",
-   "nazov": "SONY PLAYSTATIOB 2 OVLÁDAČ NEORIGINÁL",
-   "cas": "2026-12-03T20:11:11+00:00"
-  },
-  {
-   "kod": "P3201",
-   "nazov": "SONY PLAYSTATION 2 OVLÁDAČ",
-   "cas": "2026-12-03T20:11:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2749",
-   "nazov": "SONY PSP STREET",
-   "cas": "2026-12-03T20:11:11+00:00"
-  },
-  {
-   "kod": "PD1057",
-   "nazov": "XBOX 360 KINECT",
-   "cas": "2026-12-03T20:11:11+00:00"
-  },
-  {
-   "kod": "H24774",
-   "nazov": "ASSASSIN'S CREED REVELATIONS (PS3)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26057",
-   "nazov": "ASSASSIN´S CREED 4 BLACK FLAG (PS3)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26075",
-   "nazov": "BRITNEY´S DANCE BEAT (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26052",
-   "nazov": "CALL OF DUTY WORLD AT WAR (PS3)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25564",
-   "nazov": "COLIN MCRAE RALLY 3 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25656",
-   "nazov": "DANCING ON ICE (WII)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26111",
-   "nazov": "DISNEY PIXAR CARS (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26110",
-   "nazov": "DISNEY PIXAR CARS MATER-NATIONAL CHAMPIONSHIP (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26108",
-   "nazov": "DISNEY´S STORY STUDIO,MULAN (PS1)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25493",
-   "nazov": "ENTER THE MATRIX (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25579",
-   "nazov": "ESPN NFL FOOTBALL (NOVÁ) (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26086",
-   "nazov": "FIFA 09 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26066",
-   "nazov": "FIFA 16 (PS3)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26055",
-   "nazov": "FIFA 99 (PS1)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26107",
-   "nazov": "FLATOUT (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25557",
-   "nazov": "FREEDOM FIGHTERS (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26106",
-   "nazov": "GRAN TURISMO 4 (PLATINUM) (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25500",
-   "nazov": "GRAND THEFT AUTO 3 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H25039",
-   "nazov": "GRAND THEFT AUTO 5 (PS3)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25513",
-   "nazov": "GRAND THEFT AUTO 5 (PS4)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26078",
-   "nazov": "GT-R 400 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25471",
-   "nazov": "HALO 3 ODST (X360)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25525",
-   "nazov": "HARRY POTTER AND THE PRISONER OF AZKABAN (PLATINUM) (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25543",
-   "nazov": "HARRY POTTER: QUIDDITCH WORLD CUP (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H25294",
-   "nazov": "JAMES BOND 007 IN AGENT UNDER FIRE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25634",
-   "nazov": "KINECT JOY RIDE (NOVÁ) (X360)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25478",
-   "nazov": "KNIGHT RIDER (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25504",
-   "nazov": "KNOCKOUT KINGS 2002 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25490",
-   "nazov": "MAX PAYNE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26089",
-   "nazov": "MEDAL OF HONOR FRONTLINE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25577",
-   "nazov": "MODERNGROOVE MINISTRY OF SOUND EDITION (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25578",
-   "nazov": "MUSIC 3000 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26081",
-   "nazov": "NEED FOR SPEED PROSTREET CZ (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25486",
-   "nazov": "NEED FOR SPEED UNDERGROUND 2 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26063",
-   "nazov": "NHL 14 CZ (PS3)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "PD1058",
-   "nazov": "NINTENDO WII HDMI PREVODNÍK",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25483",
-   "nazov": "PERFECT ACE-PRO TOURNAMENT TENNIS (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26102",
-   "nazov": "PETER JACKSON'S KING KONG THE OFFICIAL GAME OF THE MOVIE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25570",
-   "nazov": "PRINCE OF PERSIA THE SANDS OF TIME (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26087",
-   "nazov": "PRO EVOLUTION SOCCER 4 (PLATINUM) (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26077",
-   "nazov": "PRO EVOLUTION SOCCER 5 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25537",
-   "nazov": "PRO EVOLUTION SOCCER 6 (PLATINUM) (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25576",
-   "nazov": "PRO RALLY 2002 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26082",
-   "nazov": "RETURN TO CASTLE WOLFENSTEIN: OPERATION RESURRECTION (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25563",
-   "nazov": "ROGUE OPS (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26073",
-   "nazov": "SCALER (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25505",
-   "nazov": "SEGA BASS FISHING DUEL (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26084",
-   "nazov": "SINGSTAR SUMMER PARTY (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25558",
-   "nazov": "SOCOM 2: U.S. NAVY SEALS (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25492",
-   "nazov": "SOULCALIBUR 2 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26117",
-   "nazov": "SPORTS PARTY (WII)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26088",
-   "nazov": "SPYHUNTER NOWHERE TO RUN (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25553",
-   "nazov": "SSX 3 (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25502",
-   "nazov": "STAR TREK: SHATTERED UNIVERSE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25562",
-   "nazov": "STAR WARS: STARFIGHTER (PLATINUM) (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26085",
-   "nazov": "STEALTH FORCE: THE WAR ON TERROR (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26079",
-   "nazov": "STUNTMAN (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26100",
-   "nazov": "STUNTMAN (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25474",
-   "nazov": "SWAT GLOBAL STRIKE TEAM (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26068",
-   "nazov": "TEKKEN 6 (PLATINUM) (PS3)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25650",
-   "nazov": "TELLY ADDICTS (WII)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25637",
-   "nazov": "THE ADVENTURES OF TINTIN - THE SECRET OF THE UNICORN (WII)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26099",
-   "nazov": "THE CHRONICLES OF NARNIA THE LION, THE WITCH AND THE WARDROBE (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25494",
-   "nazov": "THE GETAWAY: BLACK MONDAY (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26098",
-   "nazov": "THE JUNGLE BOOK - GROOVE PARTY (PS1)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26042",
-   "nazov": "THE LAST OF US (PS3)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25479",
-   "nazov": "THE LORD OF THE RINGS THE RETURN OF THE KING (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "HD25572",
-   "nazov": "THE LORD OF THE RINGS THE RETURN OF THE KING (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
-  },
-  {
-   "kod": "H26074",
-   "nazov": "THE MARK OF KRI (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00",
-   "vypredane": true
   }
  ]
 }
