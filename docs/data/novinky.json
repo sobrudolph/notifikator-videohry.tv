@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-11T18:31:07+00:00",
+ "aktualizovane": "2026-12-11T19:21:21+00:00",
  "novinky": [
   {
    "kod": "HD25616",
@@ -741,7 +741,8 @@
   {
    "kod": "KD0713",
    "nazov": "SEGA DREAMCAST + PAMÄŤOVÁ KARTA",
-   "cas": "2026-12-10T12:01:16+00:00"
+   "cas": "2026-12-10T12:01:16+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3337",
