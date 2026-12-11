@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-11T08:11:08+00:00",
+ "aktualizovane": "2026-12-11T08:31:08+00:00",
  "novinky": [
+  {
+   "kod": "K2702",
+   "nazov": "SONY PLAYSTATION 3 SLIM 320GB + HRA",
+   "cas": "2026-12-11T08:31:08+00:00"
+  },
   {
    "kod": "H25767",
    "nazov": "BIOSHOCK INFINITE (PS3)",
@@ -1561,11 +1566,6 @@
    "nazov": "THE MARK OF KRI (PS2)",
    "cas": "2026-12-03T20:01:08+00:00",
    "vypredane": true
-  },
-  {
-   "kod": "H26080",
-   "nazov": "THE OPERATIVE: NO ONE LIVES FOREVER (PS2)",
-   "cas": "2026-12-03T20:01:08+00:00"
   }
  ]
 }
