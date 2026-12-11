@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-11T08:31:08+00:00",
+ "aktualizovane": "2026-12-11T10:31:10+00:00",
  "novinky": [
   {
    "kod": "K2702",
@@ -259,7 +259,8 @@
   {
    "kod": "H26223",
    "nazov": "GRAND THEFT AUTO 5 (PS3)",
-   "cas": "2026-12-10T11:21:11+00:00"
+   "cas": "2026-12-10T11:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25666",
@@ -1217,7 +1218,8 @@
   {
    "kod": "H26052",
    "nazov": "CALL OF DUTY WORLD AT WAR (PS3)",
-   "cas": "2026-12-03T20:01:08+00:00"
+   "cas": "2026-12-03T20:01:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25564",
