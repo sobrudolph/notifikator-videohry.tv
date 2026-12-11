@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-11T19:21:21+00:00",
+ "aktualizovane": "2026-12-11T20:41:58+00:00",
  "novinky": [
   {
    "kod": "HD25616",
@@ -494,7 +494,8 @@
   {
    "kod": "H26251",
    "nazov": "SNIPER ELITE 3 ULTIMATE EDITION (PS4)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25608",
@@ -1475,7 +1476,8 @@
   {
    "kod": "H25667",
    "nazov": "KINECT SPORTS (X360)",
-   "cas": "2026-12-09T08:51:11+00:00"
+   "cas": "2026-12-09T08:51:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "H25708",
