@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-11T12:51:08+00:00",
+ "aktualizovane": "2026-12-11T14:11:55+00:00",
  "novinky": [
   {
    "kod": "HD25616",
@@ -797,7 +797,8 @@
   {
    "kod": "P3345",
    "nazov": "SONY PLAYSTATION 1 NAPÁJACÍ KÁBEL  + AV KÁBEL",
-   "cas": "2026-12-10T11:51:08+00:00"
+   "cas": "2026-12-10T11:51:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "PD1045",
