@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-11T15:51:06+00:00",
+ "aktualizovane": "2026-12-11T17:21:08+00:00",
  "novinky": [
   {
    "kod": "HD25616",
@@ -983,7 +983,8 @@
   {
    "kod": "HD25552",
    "nazov": "NEED FOR SPEED UNDERGROUND (PS2)",
-   "cas": "2026-12-10T11:21:11+00:00"
+   "cas": "2026-12-10T11:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25571",
