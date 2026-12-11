@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-10T22:21:08+00:00",
+ "aktualizovane": "2026-12-11T02:21:11+00:00",
  "novinky": [
   {
    "kod": "H25767",
@@ -599,7 +599,8 @@
   {
    "kod": "KD0714",
    "nazov": "NINTENDO WII V ORIGINÁLNOM BALENÍ",
-   "cas": "2026-12-09T09:11:09+00:00"
+   "cas": "2026-12-09T09:11:09+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2778",
