@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-12T09:11:08+00:00",
+ "aktualizovane": "2026-12-12T09:51:09+00:00",
  "novinky": [
   {
    "kod": "H26129",
@@ -494,7 +494,8 @@
   {
    "kod": "HD25540",
    "nazov": "SCOOBY-DOO! NIGHT OF 100 FRIGHTS (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25545",
@@ -638,7 +639,8 @@
   {
    "kod": "HD25689",
    "nazov": "VIRTUA FIGHTER 4 (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25731",
