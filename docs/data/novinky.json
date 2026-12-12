@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-12T07:11:11+00:00",
+ "aktualizovane": "2026-12-12T08:47:23+00:00",
  "novinky": [
   {
    "kod": "HD25616",
@@ -771,7 +771,8 @@
   {
    "kod": "P3223",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAĆ KÁBLOVÝ",
-   "cas": "2026-12-10T12:01:16+00:00"
+   "cas": "2026-12-10T12:01:16+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3303",
