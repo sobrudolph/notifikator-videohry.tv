@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-12T02:41:09+00:00",
+ "aktualizovane": "2026-12-12T05:31:07+00:00",
  "novinky": [
   {
    "kod": "HD25616",
@@ -842,7 +842,8 @@
   {
    "kod": "HD25667",
    "nazov": "BULLY SCHOLARSHIP EDITION (WII)",
-   "cas": "2026-12-10T11:21:11+00:00"
+   "cas": "2026-12-10T11:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25566",
@@ -950,7 +951,8 @@
   {
    "kod": "HD25665",
    "nazov": "LINK'S CROSSBOW TRAINING (WII)",
-   "cas": "2026-12-10T11:21:11+00:00"
+   "cas": "2026-12-10T11:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25539",
