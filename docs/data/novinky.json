@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-12T17:41:05+00:00",
+ "aktualizovane": "2026-12-12T18:31:18+00:00",
  "novinky": [
   {
    "kod": "H26129",
@@ -126,7 +126,8 @@
   {
    "kod": "H26164",
    "nazov": "FIFA 19 LEGACY EDITION (EN) (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25716",
@@ -658,7 +659,8 @@
   {
    "kod": "H26144",
    "nazov": "WRC FIA WORLD RALLY CHAMPIONSHIP (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25703",
@@ -752,7 +754,8 @@
   {
    "kod": "HD23638",
    "nazov": "TITANFALL (X360)",
-   "cas": "2026-12-10T13:41:07+00:00"
+   "cas": "2026-12-10T13:41:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "H25652",
@@ -1127,7 +1130,8 @@
   {
    "kod": "HD25635",
    "nazov": "TRAUMA CENTER: NEW BLOOD (WII)",
-   "cas": "2026-12-10T11:21:11+00:00"
+   "cas": "2026-12-10T11:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25506",
