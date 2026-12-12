@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-12T05:31:07+00:00",
+ "aktualizovane": "2026-12-12T07:01:08+00:00",
  "novinky": [
   {
    "kod": "HD25616",
@@ -700,7 +700,8 @@
   {
    "kod": "H24446",
    "nazov": "CALL OF DUTY BLACK OPS 3 (EN) (X360)",
-   "cas": "2026-12-10T13:41:07+00:00"
+   "cas": "2026-12-10T13:41:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "H25410",
@@ -967,7 +968,8 @@
   {
    "kod": "HD25726",
    "nazov": "MONSTER HOUSE (PS2)",
-   "cas": "2026-12-10T11:21:11+00:00"
+   "cas": "2026-12-10T11:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25649",
