@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-12T08:47:23+00:00",
+ "aktualizovane": "2026-12-12T09:11:08+00:00",
  "novinky": [
+  {
+   "kod": "H26129",
+   "nazov": "UNTIL DAWN (PS4)",
+   "cas": "2026-12-12T09:11:08+00:00"
+  },
   {
    "kod": "HD25616",
    "nazov": "007 QUANTUM OF SOLACE (X360)",
@@ -156,7 +161,8 @@
   {
    "kod": "HD25721",
    "nazov": "GRAND THEFT AUTO 3 (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26170",
@@ -176,7 +182,8 @@
   {
    "kod": "HD25534",
    "nazov": "GRAND THEFT AUTO VICE CITY (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25696",
@@ -543,7 +550,8 @@
   {
    "kod": "HD25705",
    "nazov": "SSX ON TOUR (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25706",
@@ -992,7 +1000,8 @@
   {
    "kod": "H26219",
    "nazov": "NEED FOR SPEED UNDERCOVER CZ (PS2)",
-   "cas": "2026-12-10T11:21:11+00:00"
+   "cas": "2026-12-10T11:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25552",
@@ -1131,12 +1140,6 @@
    "kod": "H26224",
    "nazov": "UNCHARTED: DRAKE'S FORTUNE (PLATINUM) (PS3)",
    "cas": "2026-12-10T11:21:11+00:00"
-  },
-  {
-   "kod": "H26129",
-   "nazov": "UNTIL DAWN (PS4)",
-   "cas": "2026-12-10T11:21:11+00:00",
-   "vypredane": true
   },
   {
    "kod": "HD25694",
@@ -1446,7 +1449,8 @@
   {
    "kod": "H25933",
    "nazov": "GRAND THEFT AUTO SAN ANDREAS (PLATINUM) (PS2)",
-   "cas": "2026-12-09T08:51:11+00:00"
+   "cas": "2026-12-09T08:51:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25065",
