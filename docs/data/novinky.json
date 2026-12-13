@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-13T18:41:07+00:00",
+ "aktualizovane": "2026-12-13T19:31:11+00:00",
  "novinky": [
   {
    "kod": "P3345",
@@ -1204,7 +1204,8 @@
   {
    "kod": "H26021",
    "nazov": "VIKING: BATTLE FOR ASGARD (PS3)",
-   "cas": "2026-12-10T11:21:11+00:00"
+   "cas": "2026-12-10T11:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25541",
