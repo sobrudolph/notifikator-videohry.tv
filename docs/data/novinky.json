@@ -1,6 +1,26 @@
 {
- "aktualizovane": "2026-12-13T10:41:05+00:00",
+ "aktualizovane": "2026-12-13T10:51:06+00:00",
  "novinky": [
+  {
+   "kod": "HD25182",
+   "nazov": "BIG RUMBLE BOXING: CREED CHAMPIONS (XONE)",
+   "cas": "2026-12-13T10:51:06+00:00"
+  },
+  {
+   "kod": "HD24708",
+   "nazov": "CALL OF DUTY BLACK OPS COLD WAR (XONE)",
+   "cas": "2026-12-13T10:51:06+00:00"
+  },
+  {
+   "kod": "H26207",
+   "nazov": "WATCH DOGS 2 CZ (XONE)",
+   "cas": "2026-12-13T10:51:06+00:00"
+  },
+  {
+   "kod": "PD0651",
+   "nazov": "XBOX ONE KRYTKA NA OVLÁDAČ (BIELA) (NOVÁ)",
+   "cas": "2026-12-13T10:51:06+00:00"
+  },
   {
    "kod": "H26129",
    "nazov": "UNTIL DAWN (PS4)",
@@ -826,7 +846,8 @@
   {
    "kod": "P3215",
    "nazov": "XBOX 360 OVLÁDAČ",
-   "cas": "2026-12-10T12:01:16+00:00"
+   "cas": "2026-12-10T12:01:16+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3345",
@@ -1245,7 +1266,8 @@
   {
    "kod": "P3309",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
-   "cas": "2026-12-09T09:41:10+00:00"
+   "cas": "2026-12-09T09:41:10+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3331",
@@ -1550,29 +1572,6 @@
   {
    "kod": "H26183",
    "nazov": "LEGO THE HOBBIT (VITA)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26200",
-   "nazov": "LEGO WORLDS (XONE)",
-   "cas": "2026-12-09T08:51:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25628",
-   "nazov": "MAX PAYNE 3 (X360)",
-   "cas": "2026-12-09T08:51:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26186",
-   "nazov": "MINECRAFT (VITA)",
-   "cas": "2026-12-09T08:51:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H25666",
-   "nazov": "MINECRAFT (X360)",
    "cas": "2026-12-09T08:51:11+00:00"
   }
  ]
