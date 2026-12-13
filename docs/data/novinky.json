@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-13T15:51:14+00:00",
+ "aktualizovane": "2026-12-13T16:11:08+00:00",
  "novinky": [
   {
    "kod": "P3345",
@@ -322,7 +322,8 @@
   {
    "kod": "H26178",
    "nazov": "KINECT STAR WARS (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25614",
@@ -623,7 +624,8 @@
   {
    "kod": "H26179",
    "nazov": "THE GUNSTRINGER (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25699",
@@ -725,7 +727,8 @@
   {
    "kod": "K2719",
    "nazov": "SONY PLAYSTATION 3 SLIM 160GB + HRA",
-   "cas": "2026-12-10T13:51:08+00:00"
+   "cas": "2026-12-10T13:51:08+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD24690",
@@ -1306,7 +1309,8 @@
   {
    "kod": "K2764",
    "nazov": "XBOX 360 E 250GB + 2 OVLÁDAČE + 2 HRY",
-   "cas": "2026-12-09T09:41:10+00:00"
+   "cas": "2026-12-09T09:41:10+00:00",
+   "vypredane": true
   },
   {
    "kod": "N0716",
