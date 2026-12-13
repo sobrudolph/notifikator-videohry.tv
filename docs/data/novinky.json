@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-12T22:41:08+00:00",
+ "aktualizovane": "2026-12-13T01:21:42+00:00",
  "novinky": [
   {
    "kod": "H26129",
@@ -544,7 +544,8 @@
   {
    "kod": "HD25704",
    "nazov": "SPYRO: ENTER THE DRAGONFLY (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25692",
@@ -919,7 +920,8 @@
   {
    "kod": "H26227",
    "nazov": "FIFA 12 CZ (PS3)",
-   "cas": "2026-12-10T11:21:11+00:00"
+   "cas": "2026-12-10T11:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25655",
