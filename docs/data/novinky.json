@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-13T11:01:09+00:00",
+ "aktualizovane": "2026-12-13T15:21:08+00:00",
  "novinky": [
   {
    "kod": "P3345",
@@ -1421,7 +1421,8 @@
   {
    "kod": "H26199",
    "nazov": "BROTHER IN ARMS D-DAY (PSP)",
-   "cas": "2026-12-09T08:51:11+00:00"
+   "cas": "2026-12-09T08:51:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26235",
@@ -1524,7 +1525,8 @@
   {
    "kod": "H26197",
    "nazov": "JAK AND DAXTER: THE LOST FRONTIER (ESSENTIALS) (PSP)",
-   "cas": "2026-12-09T08:51:11+00:00"
+   "cas": "2026-12-09T08:51:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25593",
