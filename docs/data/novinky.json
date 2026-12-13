@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-13T10:51:06+00:00",
+ "aktualizovane": "2026-12-13T11:01:09+00:00",
  "novinky": [
+  {
+   "kod": "P3345",
+   "nazov": "SONY PLAYSTATION 1 NAPÁJACÍ KÁBEL  + AV KÁBEL",
+   "cas": "2026-12-13T11:01:09+00:00"
+  },
+  {
+   "kod": "K2760",
+   "nazov": "SONY PLAYSTATION 2 SLIM BEZ OVLÁDAČA",
+   "cas": "2026-12-13T11:01:09+00:00"
+  },
   {
    "kod": "HD25182",
    "nazov": "BIG RUMBLE BOXING: CREED CHAMPIONS (XONE)",
@@ -850,12 +860,6 @@
    "vypredane": true
   },
   {
-   "kod": "P3345",
-   "nazov": "SONY PLAYSTATION 1 NAPÁJACÍ KÁBEL  + AV KÁBEL",
-   "cas": "2026-12-10T11:51:08+00:00",
-   "vypredane": true
-  },
-  {
    "kod": "PD1045",
    "nazov": "SONY PLAYSTATION 1 OVLÁDAČ",
    "cas": "2026-12-10T11:51:08+00:00"
@@ -1567,11 +1571,6 @@
   {
    "kod": "H26193",
    "nazov": "LEGO PIRATES OF THE CARIBBEAN THE VIDEO GAME (ESSENTIALS) (PSP)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26183",
-   "nazov": "LEGO THE HOBBIT (VITA)",
    "cas": "2026-12-09T08:51:11+00:00"
   }
  ]
