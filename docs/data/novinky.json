@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-13T22:01:10+00:00",
+ "aktualizovane": "2026-12-13T22:21:07+00:00",
  "novinky": [
   {
    "kod": "P3345",
@@ -793,7 +793,8 @@
   {
    "kod": "KD0702",
    "nazov": "SONY PLAYSTATION 2 SLIM + 2 HRY",
-   "cas": "2026-12-10T13:41:07+00:00"
+   "cas": "2026-12-10T13:41:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD23638",
