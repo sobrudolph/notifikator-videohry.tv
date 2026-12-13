@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-13T09:51:05+00:00",
+ "aktualizovane": "2026-12-13T10:41:05+00:00",
  "novinky": [
   {
    "kod": "H26129",
@@ -714,7 +714,8 @@
   {
    "kod": "H24543",
    "nazov": "BIOSHOCK INFINITE (EN) (X360)",
-   "cas": "2026-12-10T13:41:07+00:00"
+   "cas": "2026-12-10T13:41:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "H24446",
