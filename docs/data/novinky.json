@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-14T10:01:06+00:00",
+ "aktualizovane": "2026-12-14T10:51:06+00:00",
  "novinky": [
   {
    "kod": "N0717",
@@ -39,7 +39,8 @@
   {
    "kod": "N0718",
    "nazov": "SONY PLAYSTATION 2 SLIM NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-14T09:51:07+00:00"
+   "cas": "2026-12-14T09:51:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2773",
