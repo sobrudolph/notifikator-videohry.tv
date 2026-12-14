@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-14T15:51:08+00:00",
+ "aktualizovane": "2026-12-14T16:01:08+00:00",
  "novinky": [
   {
    "kod": "H26057",
@@ -60,7 +60,8 @@
   {
    "kod": "K2773",
    "nazov": "SONY PLAYSTATION 4 PRO 1TB + HRA",
-   "cas": "2026-12-14T09:51:07+00:00"
+   "cas": "2026-12-14T09:51:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2771",
@@ -1329,7 +1330,8 @@
   {
    "kod": "P3250",
    "nazov": "SONY PLAYSTATION 4 NABÍJACIA STANICA",
-   "cas": "2026-12-10T12:01:16+00:00"
+   "cas": "2026-12-10T12:01:16+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3223",
