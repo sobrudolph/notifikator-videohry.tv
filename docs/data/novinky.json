@@ -1,6 +1,51 @@
 {
- "aktualizovane": "2026-12-14T09:21:15+00:00",
+ "aktualizovane": "2026-12-14T09:31:11+00:00",
  "novinky": [
+  {
+   "kod": "HD25164",
+   "nazov": "DRIVER SAN FRANCISCO (X360)",
+   "cas": "2026-12-14T09:31:11+00:00"
+  },
+  {
+   "kod": "H25455",
+   "nazov": "FORZA HORIZON 3 (XONE)",
+   "cas": "2026-12-14T09:31:11+00:00"
+  },
+  {
+   "kod": "H25457",
+   "nazov": "FORZA HORIZON 4 (XONE)",
+   "cas": "2026-12-14T09:31:11+00:00"
+  },
+  {
+   "kod": "H25245",
+   "nazov": "RESIDENT EVIL 2 (XONE)",
+   "cas": "2026-12-14T09:31:11+00:00"
+  },
+  {
+   "kod": "P3130",
+   "nazov": "SONY PLAYSTATION 3 MOVE OVLÁDAČ (NOVÁ BATÉRIA)",
+   "cas": "2026-12-14T09:31:11+00:00"
+  },
+  {
+   "kod": "P3220",
+   "nazov": "SONY PLAYSTATION 3 MOVE SET + HRA",
+   "cas": "2026-12-14T09:31:11+00:00"
+  },
+  {
+   "kod": "H25626",
+   "nazov": "THE LAST OF US (PS3)",
+   "cas": "2026-12-14T09:31:11+00:00"
+  },
+  {
+   "kod": "P3251",
+   "nazov": "XBOX SERIES OVLÁDAČ",
+   "cas": "2026-12-14T09:31:11+00:00"
+  },
+  {
+   "kod": "PD0649",
+   "nazov": "XBOX SERIES S / X KRYTKA NA OVLÁDAČ (ČIERNA) (NOVÁ)",
+   "cas": "2026-12-14T09:31:11+00:00"
+  },
   {
    "kod": "H26036",
    "nazov": "FORZA HORIZON 2 (EN) (X360)",
@@ -1542,54 +1587,6 @@
   {
    "kod": "HD25601",
    "nazov": "FORZA MOTORSPORT 2 LIMITED COLLECTOR'S EDITION (POŠKODENÝ COVER) (X360)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "HD25590",
-   "nazov": "GEARS OF WAR (X360)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26198",
-   "nazov": "GERONIMO STILTON IN THE KINGDOM OF FANTASY (PSP)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H25933",
-   "nazov": "GRAND THEFT AUTO SAN ANDREAS (PLATINUM) (PS2)",
-   "cas": "2026-12-09T08:51:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25065",
-   "nazov": "GRAND THEFT AUTO VICE CITY (PS2)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "HD25521",
-   "nazov": "GRAND THEFT AUTO VICE CITY (PS2)",
-   "cas": "2026-12-09T08:51:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H25140",
-   "nazov": "HARRY POTTER AND THE CHAMBER OF SECRETS (PS2)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "HD25626",
-   "nazov": "INJUSTICE GODS AMONG US (X360)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26197",
-   "nazov": "JAK AND DAXTER: THE LOST FRONTIER (ESSENTIALS) (PSP)",
-   "cas": "2026-12-09T08:51:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25593",
-   "nazov": "KINECT ADVENTURES! (X360)",
    "cas": "2026-12-09T08:51:11+00:00"
   }
  ]
