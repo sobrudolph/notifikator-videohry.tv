@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-14T08:21:06+00:00",
+ "aktualizovane": "2026-12-14T09:21:15+00:00",
  "novinky": [
+  {
+   "kod": "H26036",
+   "nazov": "FORZA HORIZON 2 (EN) (X360)",
+   "cas": "2026-12-14T09:21:15+00:00"
+  },
+  {
+   "kod": "HD25176",
+   "nazov": "MAFIA 2 (X360)",
+   "cas": "2026-12-14T09:21:15+00:00"
+  },
   {
    "kod": "HD25260",
    "nazov": "FORZA MOTORSPORT 2 (X360)",
@@ -1581,17 +1591,6 @@
    "kod": "HD25593",
    "nazov": "KINECT ADVENTURES! (X360)",
    "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "HD25611",
-   "nazov": "KINECT JOY RIDE (X360)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H25667",
-   "nazov": "KINECT SPORTS (X360)",
-   "cas": "2026-12-09T08:51:11+00:00",
-   "vypredane": true
   }
  ]
 }
