@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-14T21:11:07+00:00",
+ "aktualizovane": "2026-12-14T22:41:06+00:00",
  "novinky": [
   {
    "kod": "K2775",
@@ -55,7 +55,8 @@
   {
    "kod": "H25493",
    "nazov": "C12: FINAL RESISTANCE (PS1)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25782",
