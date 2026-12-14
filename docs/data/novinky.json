@@ -1,6 +1,36 @@
 {
- "aktualizovane": "2026-12-14T09:41:05+00:00",
+ "aktualizovane": "2026-12-14T09:51:07+00:00",
  "novinky": [
+  {
+   "kod": "P3259",
+   "nazov": "SONY PLAYSTATION 1 PAMÄŤOVÁ KARTA NEORIGINÁL",
+   "cas": "2026-12-14T09:51:07+00:00"
+  },
+  {
+   "kod": "P3353",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-14T09:51:07+00:00"
+  },
+  {
+   "kod": "P3352",
+   "nazov": "SONY PLAYSTATION 2 SLIM AC ADAPTÉR",
+   "cas": "2026-12-14T09:51:07+00:00"
+  },
+  {
+   "kod": "N0718",
+   "nazov": "SONY PLAYSTATION 2 SLIM NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-14T09:51:07+00:00"
+  },
+  {
+   "kod": "K2773",
+   "nazov": "SONY PLAYSTATION 4 PRO 1TB + HRA",
+   "cas": "2026-12-14T09:51:07+00:00"
+  },
+  {
+   "kod": "K2771",
+   "nazov": "SONY PLAYSTATION 4 PRO 1TB BEZ OVLÁDAČA",
+   "cas": "2026-12-14T09:51:07+00:00"
+  },
   {
    "kod": "HD25627",
    "nazov": "ALAN WAKE (X360)",
@@ -1532,37 +1562,6 @@
   {
    "kod": "HD25698",
    "nazov": "SPONGEBOB SQUAREPANTS - THE MOVIE (PS2)",
-   "cas": "2026-12-10T11:21:11+00:00"
-  },
-  {
-   "kod": "H26226",
-   "nazov": "SSX (PS3)",
-   "cas": "2026-12-10T11:21:11+00:00"
-  },
-  {
-   "kod": "HD25663",
-   "nazov": "SUPER MARIO GALAXY (WII)",
-   "cas": "2026-12-10T11:21:11+00:00"
-  },
-  {
-   "kod": "HD25660",
-   "nazov": "SUPER MARIO GALAXY 2 (WII)",
-   "cas": "2026-12-10T11:21:11+00:00"
-  },
-  {
-   "kod": "H26216",
-   "nazov": "TENCHU: WRATH OF HEAVEN (PS2)",
-   "cas": "2026-12-10T11:21:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26228",
-   "nazov": "TEST DRIVE UNLIMITED 2 (PS3)",
-   "cas": "2026-12-10T11:21:11+00:00"
-  },
-  {
-   "kod": "HD25652",
-   "nazov": "THE BIGGEST LOSER (WII)",
    "cas": "2026-12-10T11:21:11+00:00"
   }
  ]
