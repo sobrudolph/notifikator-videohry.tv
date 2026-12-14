@@ -1,6 +1,36 @@
 {
- "aktualizovane": "2026-12-14T03:31:05+00:00",
+ "aktualizovane": "2026-12-14T08:21:06+00:00",
  "novinky": [
+  {
+   "kod": "HD25260",
+   "nazov": "FORZA MOTORSPORT 2 (X360)",
+   "cas": "2026-12-14T08:21:06+00:00"
+  },
+  {
+   "kod": "H26032",
+   "nazov": "FORZA MOTORSPORT 3 (X360)",
+   "cas": "2026-12-14T08:21:06+00:00"
+  },
+  {
+   "kod": "HD22825",
+   "nazov": "FORZA MOTORSPORT 5 (XONE)",
+   "cas": "2026-12-14T08:21:06+00:00"
+  },
+  {
+   "kod": "HD22817",
+   "nazov": "FORZA MOTORSPORT 6 (XONE)",
+   "cas": "2026-12-14T08:21:06+00:00"
+  },
+  {
+   "kod": "H25161",
+   "nazov": "FORZA MOTORSPORT 7 (XONE)",
+   "cas": "2026-12-14T08:21:06+00:00"
+  },
+  {
+   "kod": "H26186",
+   "nazov": "MINECRAFT (VITA)",
+   "cas": "2026-12-14T08:21:06+00:00"
+  },
   {
    "kod": "P3345",
    "nazov": "SONY PLAYSTATION 1 NAPÁJACÍ KÁBEL  + AV KÁBEL",
@@ -1562,37 +1592,6 @@
    "nazov": "KINECT SPORTS (X360)",
    "cas": "2026-12-09T08:51:11+00:00",
    "vypredane": true
-  },
-  {
-   "kod": "H25708",
-   "nazov": "KINECT SPORTS (X360)",
-   "cas": "2026-12-09T08:51:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25625",
-   "nazov": "LEGO BATMAN 2 DC SUPER HEROES (X360)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26190",
-   "nazov": "LEGO BATMAN THE VIDEO GAME (ESSENTIALS) (PSP)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26195",
-   "nazov": "LEGO INDIANA JONES 2: THE ADVENTURE CONTINUES (ESSENTIALS) (PSP)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26204",
-   "nazov": "LEGO JURASSIC WORLD (XONE)",
-   "cas": "2026-12-09T08:51:11+00:00"
-  },
-  {
-   "kod": "H26193",
-   "nazov": "LEGO PIRATES OF THE CARIBBEAN THE VIDEO GAME (ESSENTIALS) (PSP)",
-   "cas": "2026-12-09T08:51:11+00:00"
   }
  ]
 }
