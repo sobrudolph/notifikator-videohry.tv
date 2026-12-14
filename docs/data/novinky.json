@@ -1,6 +1,26 @@
 {
- "aktualizovane": "2026-12-14T18:41:07+00:00",
+ "aktualizovane": "2026-12-14T18:51:19+00:00",
  "novinky": [
+  {
+   "kod": "K2775",
+   "nazov": "SONY PLAYSTATION 3 SUPER SLIM 500GB BEZ OVLÁDAČA",
+   "cas": "2026-12-14T18:51:19+00:00"
+  },
+  {
+   "kod": "K2783",
+   "nazov": "SONY PLAYSTATION 4 PRO 1TB",
+   "cas": "2026-12-14T18:51:19+00:00"
+  },
+  {
+   "kod": "K2770",
+   "nazov": "XBOX 360 E 500GB + 2 OVLÁDAČE + KINECT + 2 HRY",
+   "cas": "2026-12-14T18:51:19+00:00"
+  },
+  {
+   "kod": "K2766",
+   "nazov": "XBOX 360 S 250GB + 2 HRY",
+   "cas": "2026-12-14T18:51:19+00:00"
+  },
   {
    "kod": "K2776",
    "nazov": "SONY PLAYSTTAION 3 SLIM 120GB + 2 HRY",
@@ -1510,27 +1530,6 @@
    "kod": "HD25387",
    "nazov": "NEED FOR SPEED SHIFT (PS3)",
    "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H24985",
-   "nazov": "NEED FOR SPEED THE RUN (PS3)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26165",
-   "nazov": "NHL LEGACY EDITION CZ (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26167",
-   "nazov": "ONCE UPON A MONSTER (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "HD25676",
-   "nazov": "ONIMUSHA 2 (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00",
-   "vypredane": true
   }
  ]
 }
