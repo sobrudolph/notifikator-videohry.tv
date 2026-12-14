@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-14T14:21:07+00:00",
+ "aktualizovane": "2026-12-14T14:51:08+00:00",
  "novinky": [
   {
    "kod": "H26057",
@@ -450,7 +450,8 @@
   {
    "kod": "P3251",
    "nazov": "XBOX SERIES OVLÁDAČ",
-   "cas": "2026-12-14T09:31:11+00:00"
+   "cas": "2026-12-14T09:31:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "PD0649",
