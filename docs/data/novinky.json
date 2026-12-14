@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-14T10:51:06+00:00",
+ "aktualizovane": "2026-12-14T11:01:06+00:00",
  "novinky": [
   {
    "kod": "N0717",
@@ -115,7 +115,8 @@
   {
    "kod": "H26258",
    "nazov": "DISNEY PIXAR CARS 2 (PSP)",
-   "cas": "2026-12-14T09:41:05+00:00"
+   "cas": "2026-12-14T09:41:05+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26240",
@@ -246,7 +247,8 @@
   {
    "kod": "H26260",
    "nazov": "LEGO PIRATES OF THE CARIBBEAN THE VIDEO GAME (ESSENTIALS) (PSP)",
-   "cas": "2026-12-14T09:41:05+00:00"
+   "cas": "2026-12-14T09:41:05+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26257",
