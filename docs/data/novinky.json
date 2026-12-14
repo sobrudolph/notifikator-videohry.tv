@@ -1,6 +1,26 @@
 {
- "aktualizovane": "2026-12-14T09:51:07+00:00",
+ "aktualizovane": "2026-12-14T10:01:06+00:00",
  "novinky": [
+  {
+   "kod": "N0717",
+   "nazov": "SONY PS ONE NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-14T10:01:06+00:00"
+  },
+  {
+   "kod": "K2769",
+   "nazov": "XBOX 360 E 250GB + 2 HRY",
+   "cas": "2026-12-14T10:01:06+00:00"
+  },
+  {
+   "kod": "P3354",
+   "nazov": "XBOX 360 KINECT",
+   "cas": "2026-12-14T10:01:06+00:00"
+  },
+  {
+   "kod": "K2772",
+   "nazov": "XBOX ONE S 1TB + HRA",
+   "cas": "2026-12-14T10:01:06+00:00"
+  },
   {
    "kod": "P3259",
    "nazov": "SONY PLAYSTATION 1 PAMÄŤOVÁ KARTA NEORIGINÁL",
@@ -169,7 +189,8 @@
   {
    "kod": "H26248",
    "nazov": "GRAND THEFT AUTO 5 (PS4)",
-   "cas": "2026-12-14T09:41:05+00:00"
+   "cas": "2026-12-14T09:41:05+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26254",
@@ -1542,26 +1563,6 @@
   {
    "kod": "HD25646",
    "nazov": "RED STEEL (WII)",
-   "cas": "2026-12-10T11:21:11+00:00"
-  },
-  {
-   "kod": "HD25702",
-   "nazov": "SINGSTAR POP HITS (PS2)",
-   "cas": "2026-12-10T11:21:11+00:00"
-  },
-  {
-   "kod": "HD25640",
-   "nazov": "SONIC AND THE SECRET RINGS (WII)",
-   "cas": "2026-12-10T11:21:11+00:00"
-  },
-  {
-   "kod": "HD25661",
-   "nazov": "SONIC UNLEASHED (WII)",
-   "cas": "2026-12-10T11:21:11+00:00"
-  },
-  {
-   "kod": "HD25698",
-   "nazov": "SPONGEBOB SQUAREPANTS - THE MOVIE (PS2)",
    "cas": "2026-12-10T11:21:11+00:00"
   }
  ]
