@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-14T11:31:13+00:00",
+ "aktualizovane": "2026-12-14T12:01:20+00:00",
  "novinky": [
   {
    "kod": "H26057",
@@ -65,7 +65,8 @@
   {
    "kod": "K2771",
    "nazov": "SONY PLAYSTATION 4 PRO 1TB BEZ OVLÁDAČA",
-   "cas": "2026-12-14T09:51:07+00:00"
+   "cas": "2026-12-14T09:51:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25627",
