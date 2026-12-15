@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-15T06:31:05+00:00",
+ "aktualizovane": "2026-12-15T07:41:10+00:00",
  "novinky": [
   {
    "kod": "K2775",
@@ -192,7 +192,8 @@
   {
    "kod": "H26302",
    "nazov": "FIFA 18 LEGACY EDITION (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26310",
