@@ -1,6 +1,26 @@
 {
- "aktualizovane": "2026-12-15T18:41:11+00:00",
+ "aktualizovane": "2026-12-15T18:51:07+00:00",
  "novinky": [
+  {
+   "kod": "K2774",
+   "nazov": "SONY PLAYSTATION 4 SLIM 1TB V ORIGINÁLNOM BALENÍ",
+   "cas": "2026-12-15T18:51:07+00:00"
+  },
+  {
+   "kod": "K2747",
+   "nazov": "SONY PSP - 1004 + 32MB SD KARTA + MUSIC UMD",
+   "cas": "2026-12-15T18:51:07+00:00"
+  },
+  {
+   "kod": "K2784",
+   "nazov": "SONY PSP STREET + 4GB SSD KARTA",
+   "cas": "2026-12-15T18:51:07+00:00"
+  },
+  {
+   "kod": "K2787",
+   "nazov": "XBOX 360 E 500GB SPECIAL EDITION V ORIGINÁLNOM BALENÍ",
+   "cas": "2026-12-15T18:51:07+00:00"
+  },
   {
    "kod": "P3338",
    "nazov": "SONY PLAYSTATION 1 OVLÁDAČ",
@@ -1526,27 +1546,6 @@
   {
    "kod": "HD25609",
    "nazov": "KINECT SPORTS SEASON TWO (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26178",
-   "nazov": "KINECT STAR WARS (X360)",
-   "cas": "2026-12-11T10:51:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25614",
-   "nazov": "KINECTIMALS (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "HD25687",
-   "nazov": "KINGDOM HEARTS 2 (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26176",
-   "nazov": "KUNG-FU HIGH IMPACT (X360)",
    "cas": "2026-12-11T10:51:06+00:00"
   }
  ]
