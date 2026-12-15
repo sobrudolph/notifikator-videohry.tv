@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-15T11:11:06+00:00",
+ "aktualizovane": "2026-12-15T11:21:08+00:00",
  "novinky": [
   {
    "kod": "K2775",
@@ -24,7 +24,8 @@
   {
    "kod": "K2776",
    "nazov": "SONY PLAYSTTAION 3 SLIM 120GB + 2 HRY",
-   "cas": "2026-12-14T18:41:07+00:00"
+   "cas": "2026-12-14T18:41:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25766",
@@ -66,7 +67,8 @@
   {
    "kod": "H26331",
    "nazov": "CALL OF DUTY BLACK OPS 2 (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26291",
