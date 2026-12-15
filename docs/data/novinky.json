@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-15T15:41:05+00:00",
+ "aktualizovane": "2026-12-15T16:31:05+00:00",
  "novinky": [
   {
    "kod": "K2775",
@@ -936,7 +936,8 @@
   {
    "kod": "H26220",
    "nazov": "PRINCE OF PERSIA TRILOGY (EN) (PS2)",
-   "cas": "2026-12-14T09:41:05+00:00"
+   "cas": "2026-12-14T09:41:05+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25737",
