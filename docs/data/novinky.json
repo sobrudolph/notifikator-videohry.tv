@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-15T14:31:09+00:00",
+ "aktualizovane": "2026-12-15T15:41:05+00:00",
  "novinky": [
   {
    "kod": "K2775",
@@ -313,7 +313,8 @@
   {
    "kod": "HD25783",
    "nazov": "LEGO STAR WARS: THE VIDEO GAME (PLATINUM) (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25757",
