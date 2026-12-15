@@ -1,6 +1,51 @@
 {
- "aktualizovane": "2026-12-15T18:31:06+00:00",
+ "aktualizovane": "2026-12-15T18:41:11+00:00",
  "novinky": [
+  {
+   "kod": "P3338",
+   "nazov": "SONY PLAYSTATION 1 OVLÁDAČ",
+   "cas": "2026-12-15T18:41:11+00:00"
+  },
+  {
+   "kod": "P3343",
+   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ",
+   "cas": "2026-12-15T18:41:11+00:00"
+  },
+  {
+   "kod": "N0723",
+   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ NEORIGINÁL NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-15T18:41:11+00:00"
+  },
+  {
+   "kod": "P3346",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
+   "cas": "2026-12-15T18:41:11+00:00"
+  },
+  {
+   "kod": "P3347",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
+   "cas": "2026-12-15T18:41:11+00:00"
+  },
+  {
+   "kod": "P3361",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NEORIGINÁL",
+   "cas": "2026-12-15T18:41:11+00:00"
+  },
+  {
+   "kod": "K2780",
+   "nazov": "SONY PLAYSTATION 4 PRO",
+   "cas": "2026-12-15T18:41:11+00:00"
+  },
+  {
+   "kod": "N0722",
+   "nazov": "SONY PLAYSTATION 4 SLIM NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-15T18:41:11+00:00"
+  },
+  {
+   "kod": "K2782",
+   "nazov": "XBOX 360 S 250GB + KINECT + FREESTYLE 3 + HRY",
+   "cas": "2026-12-15T18:41:11+00:00"
+  },
   {
    "kod": "H25539",
    "nazov": "BATTLEFIELD 4 (X360)",
@@ -1502,51 +1547,6 @@
   {
    "kod": "H26176",
    "nazov": "KUNG-FU HIGH IMPACT (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "HD25732",
-   "nazov": "LEGO BATMAN 2 DC SUPER HEROES (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "HD25733",
-   "nazov": "LEGO BATMAN 3 BEYOND GOTHAM (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26180",
-   "nazov": "LEGO INDIANA JONES THE ORIGINAL ADVENTURES / KUNG FU PANDA (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "HD25734",
-   "nazov": "LEGO MARVEL SUPER HEROES (NTSC) (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26159",
-   "nazov": "LEGO MARVEL SUPER HEROES (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "HD25600",
-   "nazov": "LIPS (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "HD25740",
-   "nazov": "LIPS NUMBER ONE HITS (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26145",
-   "nazov": "LONDON 2012 (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26201",
-   "nazov": "MAFIA 3 (XONE)",
    "cas": "2026-12-11T10:51:06+00:00"
   }
  ]
