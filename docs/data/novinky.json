@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-15T11:21:08+00:00",
+ "aktualizovane": "2026-12-15T14:31:09+00:00",
  "novinky": [
   {
    "kod": "K2775",
@@ -108,12 +108,14 @@
   {
    "kod": "H26267",
    "nazov": "DESTINY (PS4)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26272",
    "nazov": "DEUS EX MANKIND DIVIDED (PS4)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25786",
@@ -559,7 +561,8 @@
   {
    "kod": "H26279",
    "nazov": "WATCH DOGS (PS4)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26281",
@@ -718,7 +721,8 @@
   {
    "kod": "H26149",
    "nazov": "CRASH BANDICOOT N SANE TRILOGY (PS4)",
-   "cas": "2026-12-14T09:41:05+00:00"
+   "cas": "2026-12-14T09:41:05+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25146",
@@ -987,7 +991,8 @@
   {
    "kod": "H26127",
    "nazov": "THE ORDER: 1886 (PS4)",
-   "cas": "2026-12-14T09:41:05+00:00"
+   "cas": "2026-12-14T09:41:05+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25685",
