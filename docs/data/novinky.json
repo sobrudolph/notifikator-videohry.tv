@@ -1,6 +1,56 @@
 {
- "aktualizovane": "2026-12-15T16:31:05+00:00",
+ "aktualizovane": "2026-12-15T18:31:06+00:00",
  "novinky": [
+  {
+   "kod": "H25539",
+   "nazov": "BATTLEFIELD 4 (X360)",
+   "cas": "2026-12-15T18:31:06+00:00"
+  },
+  {
+   "kod": "H24789",
+   "nazov": "FIFA 09 (PS3)",
+   "cas": "2026-12-15T18:31:06+00:00"
+  },
+  {
+   "kod": "H24510",
+   "nazov": "FIFA 10 (PS3)",
+   "cas": "2026-12-15T18:31:06+00:00"
+  },
+  {
+   "kod": "HD25715",
+   "nazov": "GRAN TURISMO 4 (PS2)",
+   "cas": "2026-12-15T18:31:06+00:00"
+  },
+  {
+   "kod": "H25891",
+   "nazov": "GRAN TURISMO SPORT (PS4)",
+   "cas": "2026-12-15T18:31:06+00:00"
+  },
+  {
+   "kod": "HD25470",
+   "nazov": "HALO 3 (X360)",
+   "cas": "2026-12-15T18:31:06+00:00"
+  },
+  {
+   "kod": "HD25582",
+   "nazov": "HALO 3 (X360)",
+   "cas": "2026-12-15T18:31:06+00:00"
+  },
+  {
+   "kod": "HD25421",
+   "nazov": "JUST DANCE (WII)",
+   "cas": "2026-12-15T18:31:06+00:00"
+  },
+  {
+   "kod": "H25268",
+   "nazov": "NEED FOR SPEED THE RUN (PS3)",
+   "cas": "2026-12-15T18:31:06+00:00"
+  },
+  {
+   "kod": "N0720",
+   "nazov": "XBOX ONE S 1TB NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-15T18:31:06+00:00"
+  },
   {
    "kod": "K2775",
    "nazov": "SONY PLAYSTATION 3 SUPER SLIM 500GB BEZ OVLÁDAČA",
@@ -822,7 +872,8 @@
   {
    "kod": "H25375",
    "nazov": "GRAND THEFT AUTO LIBERTY CITY STORIES (BEZ OBALU) (PSP)",
-   "cas": "2026-12-14T09:41:05+00:00"
+   "cas": "2026-12-14T09:41:05+00:00",
+   "vypredane": true
   },
   {
    "kod": "H25748",
@@ -1496,61 +1547,6 @@
   {
    "kod": "H26201",
    "nazov": "MAFIA 3 (XONE)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26161",
-   "nazov": "MEDAL OF HONOR (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "HD25551",
-   "nazov": "MIDNIGHT CLUB 2 (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26250",
-   "nazov": "MINECRAFT (PS4)",
-   "cas": "2026-12-11T10:51:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26208",
-   "nazov": "MINECRAFT (XONE)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26209",
-   "nazov": "MINECRAFT (XONE)",
-   "cas": "2026-12-11T10:51:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25559",
-   "nazov": "MOTOGP 2 (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26171",
-   "nazov": "NEED FOR SPEED HOT PURSUIT (CLASSICS) (X360)",
-   "cas": "2026-12-11T10:51:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26140",
-   "nazov": "NEED FOR SPEED HOT PURSUIT (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "HD25724",
-   "nazov": "NEED FOR SPEED MOST WANTED (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25387",
-   "nazov": "NEED FOR SPEED SHIFT (PS3)",
    "cas": "2026-12-11T10:51:06+00:00"
   }
  ]
