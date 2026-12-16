@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-16T21:31:06+00:00",
+ "aktualizovane": "2026-12-16T22:01:12+00:00",
  "novinky": [
   {
    "kod": "P3367",
@@ -697,7 +697,8 @@
   {
    "kod": "K2780",
    "nazov": "SONY PLAYSTATION 4 PRO",
-   "cas": "2026-12-15T18:41:11+00:00"
+   "cas": "2026-12-15T18:41:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "N0722",
