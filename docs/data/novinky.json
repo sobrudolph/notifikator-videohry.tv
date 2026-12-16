@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-16T16:51:09+00:00",
+ "aktualizovane": "2026-12-16T17:11:08+00:00",
  "novinky": [
   {
    "kod": "K2340",
@@ -52,7 +52,8 @@
   {
    "kod": "K2784",
    "nazov": "SONY PSP STREET + 4GB SSD KARTA",
-   "cas": "2026-12-15T18:51:07+00:00"
+   "cas": "2026-12-15T18:51:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2787",
