@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-16T07:21:06+00:00",
+ "aktualizovane": "2026-12-16T08:01:07+00:00",
  "novinky": [
   {
    "kod": "N0719",
@@ -983,7 +983,8 @@
   {
    "kod": "H25748",
    "nazov": "GRAND THEFT AUTO VICE CITY (PS2)",
-   "cas": "2026-12-14T09:41:05+00:00"
+   "cas": "2026-12-14T09:41:05+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD24703",
