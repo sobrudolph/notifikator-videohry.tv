@@ -1,6 +1,31 @@
 {
- "aktualizovane": "2026-12-16T20:31:07+00:00",
+ "aktualizovane": "2026-12-16T20:41:04+00:00",
  "novinky": [
+  {
+   "kod": "P3367",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-16T20:41:04+00:00"
+  },
+  {
+   "kod": "P3368",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-16T20:41:04+00:00"
+  },
+  {
+   "kod": "P3369",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-16T20:41:04+00:00"
+  },
+  {
+   "kod": "P3370",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-16T20:41:04+00:00"
+  },
+  {
+   "kod": "N0726",
+   "nazov": "SONY PLAYSTATION 3 MOVE OVLÁDÁČ NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-16T20:41:04+00:00"
+  },
   {
    "kod": "KD0529",
    "nazov": "NINTENDO DSI",
@@ -1512,33 +1537,6 @@
    "kod": "H26214",
    "nazov": "FIFA 20 CZ (PS4)",
    "cas": "2026-12-14T09:41:05+00:00"
-  },
-  {
-   "kod": "H26247",
-   "nazov": "FIFA 20 CZ (PS4)",
-   "cas": "2026-12-14T09:41:05+00:00"
-  },
-  {
-   "kod": "HD25722",
-   "nazov": "FIFA STREET (PS2)",
-   "cas": "2026-12-14T09:41:05+00:00"
-  },
-  {
-   "kod": "H26262",
-   "nazov": "FORZA HORIZON (X360)",
-   "cas": "2026-12-14T09:41:05+00:00"
-  },
-  {
-   "kod": "H26238",
-   "nazov": "G-POLICE (PS1)",
-   "cas": "2026-12-14T09:41:05+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H25974",
-   "nazov": "GRAN TURISMO SPORT (PS4)",
-   "cas": "2026-12-14T09:41:05+00:00",
-   "vypredane": true
   }
  ]
 }
