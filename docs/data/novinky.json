@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-16T16:31:06+00:00",
+ "aktualizovane": "2026-12-16T16:51:09+00:00",
  "novinky": [
+  {
+   "kod": "K2340",
+   "nazov": "SONY PLAYSTATION 2 SLIM + HRA (NOVÝ LASER)",
+   "cas": "2026-12-16T16:51:09+00:00"
+  },
   {
    "kod": "N0719",
    "nazov": "XBOX 360 OVLÁDAČ NA NÁHRADNÉ DIELY",
@@ -1561,12 +1566,6 @@
    "kod": "H26249",
    "nazov": "HORIZON ZERO DAWN COMPLETE EDITION (PS4)",
    "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "HD25708",
-   "nazov": "ICE AGE 2 THE MELTDOWN (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00",
-   "vypredane": true
   }
  ]
 }
