@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-16T20:41:04+00:00",
+ "aktualizovane": "2026-12-16T21:31:06+00:00",
  "novinky": [
   {
    "kod": "P3367",
@@ -954,7 +954,8 @@
   {
    "kod": "H26324",
    "nazov": "FIFA 18 LEGACY EDITION (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26302",
@@ -1134,7 +1135,8 @@
   {
    "kod": "H26332",
    "nazov": "NARUTO SHIPPUDEN ULTIMATE NINJA STORM GENERATIONS (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25762",
