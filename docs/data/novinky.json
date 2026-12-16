@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-16T04:41:07+00:00",
+ "aktualizovane": "2026-12-16T05:11:06+00:00",
  "novinky": [
   {
    "kod": "N0719",
@@ -51,7 +51,8 @@
   {
    "kod": "K2787",
    "nazov": "XBOX 360 E 500GB SPECIAL EDITION V ORIGINÁLNOM BALENÍ",
-   "cas": "2026-12-15T18:51:07+00:00"
+   "cas": "2026-12-15T18:51:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3338",
@@ -146,7 +147,8 @@
   {
    "kod": "N0720",
    "nazov": "XBOX ONE S 1TB NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-15T18:31:06+00:00"
+   "cas": "2026-12-15T18:31:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2775",
