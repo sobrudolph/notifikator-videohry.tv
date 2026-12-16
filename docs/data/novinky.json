@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-16T17:31:07+00:00",
+ "aktualizovane": "2026-12-16T17:41:14+00:00",
  "novinky": [
+  {
+   "kod": "H23928",
+   "nazov": "HORIZON ZERO DAWN (PS4)",
+   "cas": "2026-12-16T17:41:14+00:00"
+  },
+  {
+   "kod": "P3159",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NEORIGINÁL",
+   "cas": "2026-12-16T17:41:14+00:00"
+  },
   {
    "kod": "H24960",
    "nazov": "NEED FOR SPEED RIVALS (X360)",
@@ -1556,17 +1566,6 @@
   {
    "kod": "HD25617",
    "nazov": "HITMAN ABSOLUTION (X360)",
-   "cas": "2026-12-11T10:51:06+00:00"
-  },
-  {
-   "kod": "H26146",
-   "nazov": "HITMAN ABSOLUTION (X360)",
-   "cas": "2026-12-11T10:51:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26245",
-   "nazov": "HORIZON ZERO DAWN COMPLETE EDITION (POŠKODENÝ COVER) (PS4)",
    "cas": "2026-12-11T10:51:06+00:00"
   }
  ]
