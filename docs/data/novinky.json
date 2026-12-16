@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-16T08:11:13+00:00",
+ "aktualizovane": "2026-12-16T09:51:08+00:00",
  "novinky": [
   {
    "kod": "N0719",
@@ -1353,7 +1353,8 @@
   {
    "kod": "H25136",
    "nazov": "CRASH BANDICOOT THE WRATH OF CORTEX (PLATINUM) (PS2)",
-   "cas": "2026-12-11T10:51:06+00:00"
+   "cas": "2026-12-11T10:51:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26141",
