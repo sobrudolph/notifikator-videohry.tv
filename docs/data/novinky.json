@@ -1,6 +1,66 @@
 {
- "aktualizovane": "2026-12-16T20:11:06+00:00",
+ "aktualizovane": "2026-12-16T20:31:07+00:00",
  "novinky": [
+  {
+   "kod": "KD0529",
+   "nazov": "NINTENDO DSI",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
+  {
+   "kod": "P1782",
+   "nazov": "NINTENDO GAMEBOY DMG-01 LUPA",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
+  {
+   "kod": "P3373",
+   "nazov": "NINTENDO SWITCH DOKOVACIA STANICA",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
+  {
+   "kod": "P3365",
+   "nazov": "NINTENDO WII NUNCHUCK NEORIGINÁL",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
+  {
+   "kod": "P3371",
+   "nazov": "SONY PLAYSTATION 1 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
+  {
+   "kod": "P3372",
+   "nazov": "SONY PLAYSTATION 2 MULTITAP",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
+  {
+   "kod": "P3374",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
+  {
+   "kod": "P3375",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
+  {
+   "kod": "K2737",
+   "nazov": "SONY PLAYSTATION 2 SLIM + 2 HRY (NOVÝ LASER)",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
+  {
+   "kod": "P3378",
+   "nazov": "SONY PLAYSTATION 3 MOVE KAMERA",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
+  {
+   "kod": "P3226",
+   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
+  {
+   "kod": "N0725",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NEORIGINÁL NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-16T20:31:07+00:00"
+  },
   {
    "kod": "HD25806",
    "nazov": "18 WHEELER AMERICAN PRO TRUCKER (PS2)",
@@ -1479,72 +1539,6 @@
    "nazov": "GRAN TURISMO SPORT (PS4)",
    "cas": "2026-12-14T09:41:05+00:00",
    "vypredane": true
-  },
-  {
-   "kod": "HD25077",
-   "nazov": "GRAND THEFT AUTO 4 (PS3)",
-   "cas": "2026-12-14T09:41:05+00:00"
-  },
-  {
-   "kod": "HD25233",
-   "nazov": "GRAND THEFT AUTO 4 (PS3)",
-   "cas": "2026-12-14T09:41:05+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26248",
-   "nazov": "GRAND THEFT AUTO 5 (PS4)",
-   "cas": "2026-12-14T09:41:05+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26254",
-   "nazov": "GRAND THEFT AUTO 5 (X360)",
-   "cas": "2026-12-14T09:41:05+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H25375",
-   "nazov": "GRAND THEFT AUTO LIBERTY CITY STORIES (BEZ OBALU) (PSP)",
-   "cas": "2026-12-14T09:41:05+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H25748",
-   "nazov": "GRAND THEFT AUTO VICE CITY (PS2)",
-   "cas": "2026-12-14T09:41:05+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD24703",
-   "nazov": "HALO 3 (X360)",
-   "cas": "2026-12-14T09:41:05+00:00"
-  },
-  {
-   "kod": "HD25569",
-   "nazov": "HAVEN: CALL OF THE KING (PS2)",
-   "cas": "2026-12-14T09:41:05+00:00"
-  },
-  {
-   "kod": "HD25712",
-   "nazov": "HERDY GERDY (PS2)",
-   "cas": "2026-12-14T09:41:05+00:00"
-  },
-  {
-   "kod": "HD25686",
-   "nazov": "JAK 2: RENEGADE (PS2)",
-   "cas": "2026-12-14T09:41:05+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26128",
-   "nazov": "JUMANJI THE VIDEO GAME (PS4)",
-   "cas": "2026-12-14T09:41:05+00:00"
-  },
-  {
-   "kod": "H26150",
-   "nazov": "JUST DANCE 2021 (PS4)",
-   "cas": "2026-12-14T09:41:05+00:00"
   }
  ]
 }
