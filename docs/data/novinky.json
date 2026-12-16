@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-16T08:01:07+00:00",
+ "aktualizovane": "2026-12-16T08:11:13+00:00",
  "novinky": [
   {
    "kod": "N0719",
@@ -73,7 +73,8 @@
   {
    "kod": "P3346",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
-   "cas": "2026-12-15T18:41:11+00:00"
+   "cas": "2026-12-15T18:41:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3347",
@@ -159,7 +160,8 @@
   {
    "kod": "K2783",
    "nazov": "SONY PLAYSTATION 4 PRO 1TB",
-   "cas": "2026-12-14T18:51:19+00:00"
+   "cas": "2026-12-14T18:51:19+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2770",
@@ -374,7 +376,8 @@
   {
    "kod": "HD25780",
    "nazov": "FIFA STREET 2 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25795",
