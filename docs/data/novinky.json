@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-16T13:11:09+00:00",
+ "aktualizovane": "2026-12-16T14:41:19+00:00",
  "novinky": [
   {
    "kod": "N0719",
@@ -1278,7 +1278,8 @@
   {
    "kod": "K2760",
    "nazov": "SONY PLAYSTATION 2 SLIM BEZ OVLÁDAČA",
-   "cas": "2026-12-13T11:01:09+00:00"
+   "cas": "2026-12-13T11:01:09+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25182",
