@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-17T14:01:10+00:00",
+ "aktualizovane": "2026-12-17T17:11:11+00:00",
  "novinky": [
   {
    "kod": "P3367",
@@ -1218,7 +1218,8 @@
   {
    "kod": "H26326",
    "nazov": "RED FACTION ARMAGEDDON (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25792",
