@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-17T17:11:11+00:00",
+ "aktualizovane": "2026-12-17T18:01:07+00:00",
  "novinky": [
   {
    "kod": "P3367",
@@ -219,7 +219,8 @@
   {
    "kod": "HD25853",
    "nazov": "DRIV3R (PLATINUM) (PS2)",
-   "cas": "2026-12-16T20:11:06+00:00"
+   "cas": "2026-12-16T20:11:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26367",
@@ -350,7 +351,8 @@
   {
    "kod": "H26352",
    "nazov": "GRAND THEFT AUTO CHINATOWN WARS (PSP)",
-   "cas": "2026-12-16T20:11:06+00:00"
+   "cas": "2026-12-16T20:11:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25881",
