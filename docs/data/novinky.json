@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-16T23:21:07+00:00",
+ "aktualizovane": "2026-12-17T00:31:09+00:00",
  "novinky": [
   {
    "kod": "P3367",
@@ -135,7 +135,8 @@
   {
    "kod": "H26368",
    "nazov": "BURNOUT DOMINATOR (ESSENTIALS) (PSP)",
-   "cas": "2026-12-16T20:11:06+00:00"
+   "cas": "2026-12-16T20:11:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26340",
@@ -521,7 +522,8 @@
   {
    "kod": "H25243",
    "nazov": "STAR WARS JEDI SURVIVOR  (XONE)",
-   "cas": "2026-12-16T20:11:06+00:00"
+   "cas": "2026-12-16T20:11:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25800",
