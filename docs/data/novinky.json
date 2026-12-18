@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-18T18:11:14+00:00",
+ "aktualizovane": "2026-12-18T22:31:12+00:00",
  "novinky": [
   {
    "kod": "P3317",
@@ -171,7 +171,8 @@
   {
    "kod": "HD25858",
    "nazov": "CALL OF DUTY 2: BIG RED ONE (PS2)",
-   "cas": "2026-12-16T20:11:06+00:00"
+   "cas": "2026-12-16T20:11:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25807",
@@ -773,7 +774,8 @@
   {
    "kod": "H25268",
    "nazov": "NEED FOR SPEED THE RUN (PS3)",
-   "cas": "2026-12-15T18:31:06+00:00"
+   "cas": "2026-12-15T18:31:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "N0720",
