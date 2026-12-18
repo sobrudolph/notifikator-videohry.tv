@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-18T16:41:13+00:00",
+ "aktualizovane": "2026-12-18T17:31:08+00:00",
  "novinky": [
   {
    "kod": "P3317",
@@ -855,7 +855,8 @@
   {
    "kod": "H26291",
    "nazov": "CALL OF DUTY BLACK OPS 2 (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD24845",
