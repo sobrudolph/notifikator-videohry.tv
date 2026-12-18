@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-18T22:31:12+00:00",
+ "aktualizovane": "2026-12-18T22:51:09+00:00",
  "novinky": [
   {
    "kod": "P3317",
@@ -259,7 +259,8 @@
   {
    "kod": "HD25863",
    "nazov": "ERAGON (PS2)",
-   "cas": "2026-12-16T20:11:06+00:00"
+   "cas": "2026-12-16T20:11:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25823",
@@ -1245,7 +1246,8 @@
   {
    "kod": "H26320",
    "nazov": "RUSH A DISNEY PIXAR ADVENTURE (XONE)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25759",
