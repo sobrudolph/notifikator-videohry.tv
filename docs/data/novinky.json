@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-19T09:41:13+00:00",
+ "aktualizovane": "2026-12-19T10:21:11+00:00",
  "novinky": [
+  {
+   "kod": "H26291",
+   "nazov": "CALL OF DUTY BLACK OPS 2 (X360)",
+   "cas": "2026-12-19T10:21:11+00:00"
+  },
+  {
+   "kod": "H25382",
+   "nazov": "NEED FOR SPEED UNDERCOVER (X360)",
+   "cas": "2026-12-19T10:21:11+00:00"
+  },
   {
    "kod": "P3317",
    "nazov": "SONY PLAYSTATION 3 OVLÁDAČ NEORIGINÁL",
@@ -859,12 +869,6 @@
    "vypredane": true
   },
   {
-   "kod": "H26291",
-   "nazov": "CALL OF DUTY BLACK OPS 2 (X360)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
    "kod": "HD24845",
    "nazov": "CALL OF DUTY FINEST HOUR (PS2)",
    "cas": "2026-12-14T18:31:17+00:00"
@@ -1561,11 +1565,6 @@
   {
    "kod": "H26264",
    "nazov": "FIFA 14 (X360)",
-   "cas": "2026-12-14T09:41:05+00:00"
-  },
-  {
-   "kod": "H26148",
-   "nazov": "FIFA 18 CZ (PS4)",
    "cas": "2026-12-14T09:41:05+00:00"
   }
  ]
