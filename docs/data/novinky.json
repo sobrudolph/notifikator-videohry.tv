@@ -1,6 +1,51 @@
 {
- "aktualizovane": "2026-12-19T19:51:12+00:00",
+ "aktualizovane": "2026-12-19T20:01:12+00:00",
  "novinky": [
+  {
+   "kod": "N0728",
+   "nazov": "SONY PLAYSTATION 2 FAT NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-19T20:01:12+00:00"
+  },
+  {
+   "kod": "P3383",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-19T20:01:12+00:00"
+  },
+  {
+   "kod": "K2796",
+   "nazov": "SONY PLAYSTATION 3 SLIM 320GB",
+   "cas": "2026-12-19T20:01:12+00:00"
+  },
+  {
+   "kod": "P3263",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
+   "cas": "2026-12-19T20:01:12+00:00"
+  },
+  {
+   "kod": "P3286",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
+   "cas": "2026-12-19T20:01:12+00:00"
+  },
+  {
+   "kod": "KD0709",
+   "nazov": "SONY PSP - 1003 + PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-19T20:01:12+00:00"
+  },
+  {
+   "kod": "P3356",
+   "nazov": "XBOX 360 OVLÁDAČ",
+   "cas": "2026-12-19T20:01:12+00:00"
+  },
+  {
+   "kod": "P3360",
+   "nazov": "XBOX 360 OVLÁDAČ",
+   "cas": "2026-12-19T20:01:12+00:00"
+  },
+  {
+   "kod": "PD1042",
+   "nazov": "XBOX CLASSIC OVLÁDAČ",
+   "cas": "2026-12-19T20:01:12+00:00"
+  },
   {
    "kod": "K2608",
    "nazov": "NINTENDO GAME BOY DMG-01 S IPS DISPLEJOM",
@@ -1510,52 +1555,6 @@
   {
    "kod": "HD25767",
    "nazov": "JAMES BOND 007: NIGHTFIRE (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26268",
-   "nazov": "KILLZONE SHADOW FALL (PS4)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25763",
-   "nazov": "LARA CROFT TOMB RAIDER: THE ANGEL OF DARKNESS (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26293",
-   "nazov": "LEGO MARVEL AVENGERS (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26311",
-   "nazov": "LEGO STAR WARS THE FORCE AWAKENS (XONE)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25783",
-   "nazov": "LEGO STAR WARS: THE VIDEO GAME (PLATINUM) (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25757",
-   "nazov": "LEGO STAR WARS: THE VIDEO GAME (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25770",
-   "nazov": "LMA MANAGER 2006 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25775",
-   "nazov": "MADAGASCAR (PLATINUM) (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26288",
-   "nazov": "MAFIA 2 (X360)",
    "cas": "2026-12-14T18:31:17+00:00"
   }
  ]
