@@ -1,6 +1,126 @@
 {
- "aktualizovane": "2026-12-19T19:31:13+00:00",
+ "aktualizovane": "2026-12-19T19:51:12+00:00",
  "novinky": [
+  {
+   "kod": "K2608",
+   "nazov": "NINTENDO GAME BOY DMG-01 S IPS DISPLEJOM",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3351",
+   "nazov": "SONY PLAYSTATION 1 OVLÁDAČ",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3339",
+   "nazov": "SONY PLAYSTATION 1 OVLÁDAČ NEORIGINÁL",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3228",
+   "nazov": "SONY PLAYSTATION 2 OVLÁDAČ",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3299",
+   "nazov": "SONY PLAYSTATION 2 OVLÁDAČ",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3382",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3384",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA NEORIGINÁL",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "N0730",
+   "nazov": "SONY PLAYSTATION 2 SLIM NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3387",
+   "nazov": "SONY PLAYSTATION 3 GUN",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3389",
+   "nazov": "SONY PLAYSTATION 3 MOVE KAMERA + HRA",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "N0731",
+   "nazov": "SONY PLAYSTATION 3 MOVE OVLÁDAČ NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3322",
+   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ NEORIGINÁL",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3388",
+   "nazov": "SONY PLAYSTATION 3 SING STAR MIKROFÓNY",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3379",
+   "nazov": "SONY PLAYSTATION 3 STOJAN + NABÍJACIA STANICA",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3239",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3357",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3335",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NEORIGINÁL",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "K2793",
+   "nazov": "SONY PLAYSTATION 4 SLIM 500GB",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3267",
+   "nazov": "SONY PLAYSTATION 5 OVLÁDAČ",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3268",
+   "nazov": "SONY PLAYSTATION 5 OVLÁDAČ (HALL EFFECT)",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3349",
+   "nazov": "SONY PS ONE OVLÁDAČ",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3333",
+   "nazov": "XBOX 360 OVLÁDAĆ",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3284",
+   "nazov": "XBOX 360 OVLÁDAČ",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
+  {
+   "kod": "P3390",
+   "nazov": "XBOX 360 S 250GB HARD DISK",
+   "cas": "2026-12-19T19:51:12+00:00"
+  },
   {
    "kod": "H26394",
    "nazov": "50 CENT BULLETPROOF (PLATINUM) (PS2)",
@@ -1437,131 +1557,6 @@
    "kod": "H26288",
    "nazov": "MAFIA 2 (X360)",
    "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26133",
-   "nazov": "MAFIA 2 CZ (X360)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26290",
-   "nazov": "MAX PAYNE 3 (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26313",
-   "nazov": "MINECRAFT (XONE)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26316",
-   "nazov": "MINECRAFT DUNGEONS HERO EDITION (XONE)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25581",
-   "nazov": "MIRROR'S EDGE (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26285",
-   "nazov": "MIRROR´S EDGE (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26332",
-   "nazov": "NARUTO SHIPPUDEN ULTIMATE NINJA STORM GENERATIONS (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25762",
-   "nazov": "NEED FOR SPEED CARBON (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25753",
-   "nazov": "NEED FOR SPEED MOST WANTED (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26329",
-   "nazov": "NEED FOR SPEED THE RUN (ESSENTIALS) (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25776",
-   "nazov": "PETER JACKSON'S KING KONG THE OFFICIAL GAME OF THE MOVIE (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25785",
-   "nazov": "PIRATES OF THE CARIBBEAN: THE LEGEND OF JACK SPARROW (PLATINUM) (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25781",
-   "nazov": "POWER RANGERS DINO THUNDER (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25750",
-   "nazov": "PRO EVOLUTION SOCCER 2 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25793",
-   "nazov": "PRO EVOLUTION SOCCER 2008 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25749",
-   "nazov": "PRO EVOLUTION SOCCER 3 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25774",
-   "nazov": "PRO EVOLUTION SOCCER 4 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25773",
-   "nazov": "PRO EVOLUTION SOCCER 5 (PLATINUM) (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25779",
-   "nazov": "PRO EVOLUTION SOCCER 6 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26135",
-   "nazov": "RAYMAN ORIGINS (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26326",
-   "nazov": "RED FACTION ARMAGEDDON (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25792",
-   "nazov": "RUGBY 2004 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26320",
-   "nazov": "RUSH A DISNEY PIXAR ADVENTURE (XONE)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25759",
-   "nazov": "SECRET WEAPONS OVER NORMANDY (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
   }
  ]
 }
