@@ -1,6 +1,36 @@
 {
- "aktualizovane": "2026-12-19T20:01:12+00:00",
+ "aktualizovane": "2026-12-19T20:11:11+00:00",
  "novinky": [
+  {
+   "kod": "K2790",
+   "nazov": "SONY PLAYSTATION 3 SLIM 120GB BEZ OVLÁDAČA + MINECRAFT",
+   "cas": "2026-12-19T20:11:11+00:00"
+  },
+  {
+   "kod": "N0729",
+   "nazov": "SONY PLAYSTATION 3 SLIM 320GB NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-19T20:11:11+00:00"
+  },
+  {
+   "kod": "K2791",
+   "nazov": "XBOX 360 E 4GB BEZ OVLÁDAČA",
+   "cas": "2026-12-19T20:11:11+00:00"
+  },
+  {
+   "kod": "P3292",
+   "nazov": "XBOX 360 OVLÁDAČ",
+   "cas": "2026-12-19T20:11:11+00:00"
+  },
+  {
+   "kod": "N0732",
+   "nazov": "XBOX 360 S 4GB NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-19T20:11:11+00:00"
+  },
+  {
+   "kod": "N0727",
+   "nazov": "XBOX CLASSIC NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-19T20:11:11+00:00"
+  },
   {
    "kod": "N0728",
    "nazov": "SONY PLAYSTATION 2 FAT NA NÁHRADNÉ DIELY",
@@ -1523,38 +1553,6 @@
   {
    "kod": "HD25588",
    "nazov": "HITMAN ABSOLUTION (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25754",
-   "nazov": "HITMAN: CONTRACTS (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25788",
-   "nazov": "ICE AGE 2 THE MELTDOWN (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25777",
-   "nazov": "JAK 2: RENEGADE (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25768",
-   "nazov": "JAMES BOND 007: EVERYTHING OR NOTHING (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25755",
-   "nazov": "JAMES BOND 007: NIGHTFIRE (PLATINUM) (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25767",
-   "nazov": "JAMES BOND 007: NIGHTFIRE (PS2)",
    "cas": "2026-12-14T18:31:17+00:00"
   }
  ]
