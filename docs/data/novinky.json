@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T20:11:11+00:00",
+ "aktualizovane": "2026-12-19T21:51:13+00:00",
  "novinky": [
   {
    "kod": "K2790",
@@ -9,7 +9,8 @@
   {
    "kod": "N0729",
    "nazov": "SONY PLAYSTATION 3 SLIM 320GB NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-19T20:11:11+00:00"
+   "cas": "2026-12-19T20:11:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2791",
@@ -1203,7 +1204,8 @@
   {
    "kod": "N0723",
    "nazov": "SONY PLAYSTATION 3 OVLÁDAČ NEORIGINÁL NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-15T18:41:11+00:00"
+   "cas": "2026-12-15T18:41:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3346",
