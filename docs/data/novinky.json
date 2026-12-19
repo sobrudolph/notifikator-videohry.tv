@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T23:11:13+00:00",
+ "aktualizovane": "2026-12-19T23:21:12+00:00",
  "novinky": [
   {
    "kod": "K2790",
@@ -284,7 +284,8 @@
   {
    "kod": "HD25389",
    "nazov": "F1 2010 (PS3)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26321",
@@ -294,7 +295,8 @@
   {
    "kod": "H26384",
    "nazov": "FIFA 14 ULTIMATE EDITION CZ (PS3)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26356",
@@ -324,7 +326,8 @@
   {
    "kod": "H26398",
    "nazov": "GRAN TURISMO 5 (PLATINUM) (PS3)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26157",
@@ -1123,7 +1126,8 @@
   {
    "kod": "H23928",
    "nazov": "HORIZON ZERO DAWN (PS4)",
-   "cas": "2026-12-16T17:41:14+00:00"
+   "cas": "2026-12-16T17:41:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3159",
@@ -1389,7 +1393,8 @@
   {
    "kod": "H26312",
    "nazov": "CRASH TEAM RACING NITRO-FUELED (XONE)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26292",
@@ -1517,7 +1522,8 @@
   {
    "kod": "H26306",
    "nazov": "FIFA 21 (XSX)",
-   "cas": "2026-12-14T18:31:17+00:00"
+   "cas": "2026-12-14T18:31:17+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26317",
