@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T23:21:12+00:00",
+ "aktualizovane": "2026-12-19T23:28:08+00:00",
  "novinky": [
   {
    "kod": "K2790",
@@ -174,7 +174,8 @@
   {
    "kod": "P3267",
    "nazov": "SONY PLAYSTATION 5 OVLÁDAČ",
-   "cas": "2026-12-19T19:51:12+00:00"
+   "cas": "2026-12-19T19:51:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3268",
@@ -427,7 +428,8 @@
   {
    "kod": "H26374",
    "nazov": "NEW PLAY CONTROL! DONKEY KONG JUNGLE BEAT (WII)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26358",
@@ -442,7 +444,8 @@
   {
    "kod": "H26359",
    "nazov": "OUTLAST TRINITY (XONE)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25797",
@@ -452,7 +455,8 @@
   {
    "kod": "HD25798",
    "nazov": "ROCKY (PS2)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26351",
