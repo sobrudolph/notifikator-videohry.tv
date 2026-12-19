@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T11:31:14+00:00",
+ "aktualizovane": "2026-12-19T12:11:12+00:00",
  "novinky": [
   {
    "kod": "H26291",
@@ -726,7 +726,8 @@
   {
    "kod": "P3361",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NEORIGINÁL",
-   "cas": "2026-12-15T18:41:11+00:00"
+   "cas": "2026-12-15T18:41:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2780",
