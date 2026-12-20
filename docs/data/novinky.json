@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-20T16:51:15+00:00",
+ "aktualizovane": "2026-12-20T17:11:13+00:00",
  "novinky": [
   {
    "kod": "K2790",
@@ -1034,7 +1034,8 @@
   {
    "kod": "H26353",
    "nazov": "RIDGE RACER (ESSENTIALS) (PSP)",
-   "cas": "2026-12-16T20:11:06+00:00"
+   "cas": "2026-12-16T20:11:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25871",
