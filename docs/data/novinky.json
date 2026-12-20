@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-19T23:28:08+00:00",
+ "aktualizovane": "2026-12-20T06:31:11+00:00",
  "novinky": [
   {
    "kod": "K2790",
@@ -434,7 +434,8 @@
   {
    "kod": "H26358",
    "nazov": "NHL 19 (XONE)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26395",
@@ -747,7 +748,8 @@
   {
    "kod": "H26367",
    "nazov": "EA SPORTS FIGHT NIGHT ROUND 3 (ESSENTIALS) (PSP)",
-   "cas": "2026-12-16T20:11:06+00:00"
+   "cas": "2026-12-16T20:11:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25859",
