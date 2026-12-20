@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-20T13:41:08+00:00",
+ "aktualizovane": "2026-12-20T15:01:12+00:00",
  "novinky": [
   {
    "kod": "K2790",
@@ -401,7 +401,8 @@
   {
    "kod": "HD25837",
    "nazov": "MEDAL OF HONOR FRONTLINE (PS2)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26307",
@@ -945,7 +946,8 @@
   {
    "kod": "HD25808",
    "nazov": "MEDAL OF HONOR RISING SUN (PS2)",
-   "cas": "2026-12-16T20:11:06+00:00"
+   "cas": "2026-12-16T20:11:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25804",
