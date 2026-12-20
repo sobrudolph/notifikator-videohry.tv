@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-20T17:21:16+00:00",
+ "aktualizovane": "2026-12-20T18:21:12+00:00",
  "novinky": [
   {
    "kod": "K2790",
@@ -994,7 +994,8 @@
   {
    "kod": "HD25848",
    "nazov": "PIRATES OF THE CARIBBEAN THE LEGEND OF JACK SPARROW (PS2)",
-   "cas": "2026-12-16T20:11:06+00:00"
+   "cas": "2026-12-16T20:11:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25867",
@@ -1139,7 +1140,8 @@
   {
    "kod": "HD25802",
    "nazov": "WWI: ACES OF THE SKY (PS2)",
-   "cas": "2026-12-16T20:11:06+00:00"
+   "cas": "2026-12-16T20:11:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "H23928",
