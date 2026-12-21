@@ -1,6 +1,31 @@
 {
- "aktualizovane": "2026-12-21T11:01:11+00:00",
+ "aktualizovane": "2026-12-21T11:41:12+00:00",
  "novinky": [
+  {
+   "kod": "HD23852",
+   "nazov": "CRASH (XBOX)",
+   "cas": "2026-12-21T11:41:12+00:00"
+  },
+  {
+   "kod": "HD23469",
+   "nazov": "FIFA 10 (X360)",
+   "cas": "2026-12-21T11:41:12+00:00"
+  },
+  {
+   "kod": "HD24946",
+   "nazov": "FIGHT NIGHT ROUND 3 (CLASSICS) (X360)",
+   "cas": "2026-12-21T11:41:12+00:00"
+  },
+  {
+   "kod": "HD24127",
+   "nazov": "FULL SPECTRUM WARRIOR (XBOX)",
+   "cas": "2026-12-21T11:41:12+00:00"
+  },
+  {
+   "kod": "HD24179",
+   "nazov": "TONY HAWK'S PROJECT 8 (X360)",
+   "cas": "2026-12-21T11:41:12+00:00"
+  },
   {
    "kod": "P3387",
    "nazov": "SONY PLAYSTATION 3 GUN",
@@ -1588,32 +1613,6 @@
    "nazov": "FORMULA ONE 04 (PS2)",
    "cas": "2026-12-14T18:31:17+00:00",
    "vypredane": true
-  },
-  {
-   "kod": "H26328",
-   "nazov": "GRAN TURISMO 6 (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H25692",
-   "nazov": "GRAND THEFT AUTO 5 (EN) (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25778",
-   "nazov": "GUN (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25756",
-   "nazov": "HARRY POTTER AND THE PRISONER OF AZKABAN (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25588",
-   "nazov": "HITMAN ABSOLUTION (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
   }
  ]
 }
