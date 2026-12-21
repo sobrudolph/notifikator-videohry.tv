@@ -1,10 +1,11 @@
 {
- "aktualizovane": "2026-12-21T18:51:14+00:00",
+ "aktualizovane": "2026-12-21T19:01:11+00:00",
  "novinky": [
   {
    "kod": "HD24784",
    "nazov": "GRAN TURISMO (PLATINUM) (PSP)",
-   "cas": "2026-12-21T18:51:14+00:00"
+   "cas": "2026-12-21T18:51:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2749",
@@ -117,7 +118,8 @@
   {
    "kod": "KD0709",
    "nazov": "SONY PSP - 1003 + PAMÄŤOVÁ KARTA",
-   "cas": "2026-12-19T20:01:12+00:00"
+   "cas": "2026-12-19T20:01:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3356",
