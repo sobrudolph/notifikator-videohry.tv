@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-21T00:51:09+00:00",
+ "aktualizovane": "2026-12-21T07:51:12+00:00",
  "novinky": [
+  {
+   "kod": "P3349",
+   "nazov": "SONY PS ONE OVLÁDAČ",
+   "cas": "2026-12-21T07:51:12+00:00"
+  },
   {
    "kod": "K2790",
    "nazov": "SONY PLAYSTATION 3 SLIM 120GB BEZ OVLÁDAČA + MINECRAFT",
@@ -187,12 +192,6 @@
    "kod": "P3268",
    "nazov": "SONY PLAYSTATION 5 OVLÁDAČ (HALL EFFECT)",
    "cas": "2026-12-19T19:51:12+00:00"
-  },
-  {
-   "kod": "P3349",
-   "nazov": "SONY PS ONE OVLÁDAČ",
-   "cas": "2026-12-19T19:51:12+00:00",
-   "vypredane": true
   },
   {
    "kod": "P3333",
