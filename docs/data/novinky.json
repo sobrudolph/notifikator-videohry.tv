@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-21T17:31:15+00:00",
+ "aktualizovane": "2026-12-21T18:51:14+00:00",
  "novinky": [
+  {
+   "kod": "HD24784",
+   "nazov": "GRAN TURISMO (PLATINUM) (PSP)",
+   "cas": "2026-12-21T18:51:14+00:00"
+  },
+  {
+   "kod": "K2749",
+   "nazov": "SONY PSP STREET",
+   "cas": "2026-12-21T18:51:14+00:00"
+  },
   {
    "kod": "HD23852",
    "nazov": "CRASH (XBOX)",
@@ -545,12 +555,6 @@
   {
    "kod": "H24873",
    "nazov": "GOD OF WAR COLLECTION (PS3)",
-   "cas": "2026-12-19T12:51:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD24784",
-   "nazov": "GRAN TURISMO (PLATINUM) (PSP)",
    "cas": "2026-12-19T12:51:13+00:00",
    "vypredane": true
   },
@@ -1608,12 +1612,6 @@
    "kod": "HD25795",
    "nazov": "FINAL FANTASY X (PLATINUM)  (PS2)",
    "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25794",
-   "nazov": "FORMULA ONE 04 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
   }
  ]
 }
