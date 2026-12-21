@@ -1,6 +1,26 @@
 {
- "aktualizovane": "2026-12-21T22:11:13+00:00",
+ "aktualizovane": "2026-12-21T22:21:12+00:00",
  "novinky": [
+  {
+   "kod": "K2795",
+   "nazov": "SONY PLAYSTATION 4 FAT 500GB BEZ OVLÁDAČA",
+   "cas": "2026-12-21T22:21:12+00:00"
+  },
+  {
+   "kod": "K2681",
+   "nazov": "SONY PLAYSTATION 4 SLIM 500GB BEZ OVLÁDAČA",
+   "cas": "2026-12-21T22:21:12+00:00"
+  },
+  {
+   "kod": "K2792",
+   "nazov": "SONY PSP STREET + 4GB KARTA",
+   "cas": "2026-12-21T22:21:12+00:00"
+  },
+  {
+   "kod": "K2798",
+   "nazov": "XBOX 360 E 500GB + 2 HRY + KINECT",
+   "cas": "2026-12-21T22:21:12+00:00"
+  },
   {
    "kod": "K2799",
    "nazov": "SONY PLAYSTATION 2 SLIM + 2 HRY + PAMÄŤOVÁ KARTA",
@@ -1586,27 +1606,6 @@
   {
    "kod": "H26308",
    "nazov": "F1 2019 (XONE)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26305",
-   "nazov": "F1 2021 (XONE)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26266",
-   "nazov": "FALLOUT 76 (PS4)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25784",
-   "nazov": "FANTASTIC FOUR (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25789",
-   "nazov": "FANTASTIC FOUR: RISE OF THE SILVER SURFER (PS2)",
    "cas": "2026-12-14T18:31:17+00:00"
   }
  ]
