@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-21T07:51:12+00:00",
+ "aktualizovane": "2026-12-21T08:31:14+00:00",
  "novinky": [
   {
    "kod": "P3349",
@@ -142,7 +142,8 @@
   {
    "kod": "N0731",
    "nazov": "SONY PLAYSTATION 3 MOVE OVLÁDAČ NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-19T19:51:12+00:00"
+   "cas": "2026-12-19T19:51:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3322",
@@ -223,7 +224,8 @@
   {
    "kod": "H26375",
    "nazov": "ALL STAR KARATE (WII)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26298",
@@ -318,7 +320,8 @@
   {
    "kod": "H26354",
    "nazov": "FIFA 17 (XONE)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26357",
@@ -580,7 +583,8 @@
   {
    "kod": "P3365",
    "nazov": "NINTENDO WII NUNCHUCK NEORIGINÁL",
-   "cas": "2026-12-16T20:31:07+00:00"
+   "cas": "2026-12-16T20:31:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3371",
@@ -622,7 +626,8 @@
   {
    "kod": "N0725",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NEORIGINÁL NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-16T20:31:07+00:00"
+   "cas": "2026-12-16T20:31:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25806",
@@ -1188,7 +1193,8 @@
   {
    "kod": "N0724",
    "nazov": "SONY PLAYSTATION 3 OVLÁDAČ NEORIGINÁL NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-15T19:01:06+00:00"
+   "cas": "2026-12-15T19:01:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2781",
@@ -1286,17 +1292,20 @@
   {
    "kod": "H25539",
    "nazov": "BATTLEFIELD 4 (X360)",
-   "cas": "2026-12-15T18:31:06+00:00"
+   "cas": "2026-12-15T18:31:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "H24789",
    "nazov": "FIFA 09 (PS3)",
-   "cas": "2026-12-15T18:31:06+00:00"
+   "cas": "2026-12-15T18:31:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "H24510",
    "nazov": "FIFA 10 (PS3)",
-   "cas": "2026-12-15T18:31:06+00:00"
+   "cas": "2026-12-15T18:31:06+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25715",
