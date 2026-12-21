@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-21T19:01:11+00:00",
+ "aktualizovane": "2026-12-21T19:21:11+00:00",
  "novinky": [
   {
    "kod": "HD24784",
@@ -10,7 +10,8 @@
   {
    "kod": "K2749",
    "nazov": "SONY PSP STREET",
-   "cas": "2026-12-21T18:51:14+00:00"
+   "cas": "2026-12-21T18:51:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD23852",
