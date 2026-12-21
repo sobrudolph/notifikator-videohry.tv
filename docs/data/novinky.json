@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-21T09:41:09+00:00",
+ "aktualizovane": "2026-12-21T10:31:14+00:00",
  "novinky": [
   {
    "kod": "P3349",
@@ -133,7 +133,8 @@
   {
    "kod": "P3387",
    "nazov": "SONY PLAYSTATION 3 GUN",
-   "cas": "2026-12-19T19:51:12+00:00"
+   "cas": "2026-12-19T19:51:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3389",
@@ -616,7 +617,8 @@
   {
    "kod": "P3378",
    "nazov": "SONY PLAYSTATION 3 MOVE KAMERA",
-   "cas": "2026-12-16T20:31:07+00:00"
+   "cas": "2026-12-16T20:31:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3226",
