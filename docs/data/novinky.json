@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-21T22:31:14+00:00",
+ "aktualizovane": "2026-12-21T22:41:12+00:00",
  "novinky": [
+  {
+   "kod": "K2797",
+   "nazov": "XBOX CLASSIC + 2 HRY",
+   "cas": "2026-12-21T22:41:12+00:00"
+  },
   {
    "kod": "KD0715",
    "nazov": "NINTENDO WII + 2 HRY",
@@ -1598,12 +1603,6 @@
   {
    "kod": "H26267",
    "nazov": "DESTINY (PS4)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26272",
-   "nazov": "DEUS EX MANKIND DIVIDED (PS4)",
    "cas": "2026-12-14T18:31:17+00:00",
    "vypredane": true
   }
