@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-21T22:01:10+00:00",
+ "aktualizovane": "2026-12-21T22:11:13+00:00",
  "novinky": [
+  {
+   "kod": "K2799",
+   "nazov": "SONY PLAYSTATION 2 SLIM + 2 HRY + PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-21T22:11:13+00:00"
+  },
+  {
+   "kod": "K2801",
+   "nazov": "SONY PLAYSTATION 3 SUPER SLIM 500GB + HRA",
+   "cas": "2026-12-21T22:11:13+00:00"
+  },
   {
    "kod": "H25664",
    "nazov": "BATTLEFIELD 4 (X360)",
@@ -1597,17 +1607,6 @@
   {
    "kod": "HD25789",
    "nazov": "FANTASTIC FOUR: RISE OF THE SILVER SURFER (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26286",
-   "nazov": "FAR CRY 3 (CLASSICS)  (X360)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26282",
-   "nazov": "FAR CRY 4 (X360)",
    "cas": "2026-12-14T18:31:17+00:00"
   }
  ]
