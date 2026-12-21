@@ -1,6 +1,66 @@
 {
- "aktualizovane": "2026-12-21T19:21:11+00:00",
+ "aktualizovane": "2026-12-21T22:01:10+00:00",
  "novinky": [
+  {
+   "kod": "H25664",
+   "nazov": "BATTLEFIELD 4 (X360)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
+  {
+   "kod": "H26301",
+   "nazov": "BATTLEFIELD 4 (X360)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
+  {
+   "kod": "H25657",
+   "nazov": "F1 2010 (PS3)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
+  {
+   "kod": "H24796",
+   "nazov": "FIFA 10 (PS3)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
+  {
+   "kod": "H25428",
+   "nazov": "FIFA 10 (PS3)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
+  {
+   "kod": "HD25591",
+   "nazov": "GEARS OF WAR 2 (X360)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
+  {
+   "kod": "HD25385",
+   "nazov": "GRAND THEFT AUTO 4 (PS3)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
+  {
+   "kod": "H25306",
+   "nazov": "KILLZONE (PS2)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
+  {
+   "kod": "H25149",
+   "nazov": "KINECT ADVENTURES! (X360)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
+  {
+   "kod": "H25849",
+   "nazov": "METAL GEAR SOLID 2: SONS OF LIBERTY (PS2)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
+  {
+   "kod": "HD25678",
+   "nazov": "STAR WARS: EPISODE 3 REVENGE OF THE SITH (PS2)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
+  {
+   "kod": "HD25761",
+   "nazov": "STAR WARS: EPISODE 3 REVENGE OF THE SITH (PS2)",
+   "cas": "2026-12-21T22:01:10+00:00"
+  },
   {
    "kod": "HD24784",
    "nazov": "GRAN TURISMO (PLATINUM) (PSP)",
@@ -1548,72 +1608,6 @@
   {
    "kod": "H26282",
    "nazov": "FAR CRY 4 (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25771",
-   "nazov": "FIFA 06 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25772",
-   "nazov": "FIFA 07 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26327",
-   "nazov": "FIFA 15 CZ (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26323",
-   "nazov": "FIFA 16 CZ (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26324",
-   "nazov": "FIFA 18 LEGACY EDITION (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26302",
-   "nazov": "FIFA 18 LEGACY EDITION (X360)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26310",
-   "nazov": "FIFA 19 CZ (XONE)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26280",
-   "nazov": "FIFA 19 LEGACY EDITION (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26306",
-   "nazov": "FIFA 21 (XSX)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26317",
-   "nazov": "FIFA 22 (XONE)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "HD25780",
-   "nazov": "FIFA STREET 2 (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25795",
-   "nazov": "FINAL FANTASY X (PLATINUM)  (PS2)",
    "cas": "2026-12-14T18:31:17+00:00"
   }
  ]
