@@ -1,6 +1,36 @@
 {
- "aktualizovane": "2026-12-22T19:21:10+00:00",
+ "aktualizovane": "2026-12-22T19:31:12+00:00",
  "novinky": [
+  {
+   "kod": "K2794",
+   "nazov": "NINTENDO WII + 2 HRY",
+   "cas": "2026-12-22T19:31:12+00:00"
+  },
+  {
+   "kod": "P3364",
+   "nazov": "NINTENDO WII OVLÁDAČ SUPER MARIO LIMITED EDITION",
+   "cas": "2026-12-22T19:31:12+00:00"
+  },
+  {
+   "kod": "KD0725",
+   "nazov": "SEGA MEGADRIVE 2 + 2 OVLÁDAČE",
+   "cas": "2026-12-22T19:31:12+00:00"
+  },
+  {
+   "kod": "N0736",
+   "nazov": "SONY PLAYSTATION 2 OVLÁDAČ NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-22T19:31:12+00:00"
+  },
+  {
+   "kod": "P3392",
+   "nazov": "SONY PLAYSTATION 3 MOVE KAMERA",
+   "cas": "2026-12-22T19:31:12+00:00"
+  },
+  {
+   "kod": "K2800",
+   "nazov": "SONY PLAYSTATION 3 SUPER SLIM 500GB + 2 HRY",
+   "cas": "2026-12-22T19:31:12+00:00"
+  },
   {
    "kod": "KD0720",
    "nazov": "1 B NINTENDO 2DS",
@@ -1544,39 +1574,6 @@
    "kod": "H23928",
    "nazov": "HORIZON ZERO DAWN (PS4)",
    "cas": "2026-12-16T17:41:14+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3159",
-   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NEORIGINÁL",
-   "cas": "2026-12-16T17:41:14+00:00"
-  },
-  {
-   "kod": "H24960",
-   "nazov": "NEED FOR SPEED RIVALS (X360)",
-   "cas": "2026-12-16T17:31:07+00:00"
-  },
-  {
-   "kod": "K2340",
-   "nazov": "SONY PLAYSTATION 2 SLIM + HRA (NOVÝ LASER)",
-   "cas": "2026-12-16T16:51:09+00:00"
-  },
-  {
-   "kod": "N0719",
-   "nazov": "XBOX 360 OVLÁDAČ NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-15T19:11:09+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "N0721",
-   "nazov": "XBOX 360 OVLÁDAČ NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-15T19:11:09+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "N0724",
-   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ NEORIGINÁL NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-15T19:01:06+00:00",
    "vypredane": true
   }
  ]
