@@ -1,6 +1,41 @@
 {
- "aktualizovane": "2026-12-22T19:11:11+00:00",
+ "aktualizovane": "2026-12-22T19:21:10+00:00",
  "novinky": [
+  {
+   "kod": "KD0720",
+   "nazov": "1 B NINTENDO 2DS",
+   "cas": "2026-12-22T19:21:10+00:00"
+  },
+  {
+   "kod": "KD0719",
+   "nazov": "1 B NINTENDO GAME BOY COLOR",
+   "cas": "2026-12-22T19:21:10+00:00"
+  },
+  {
+   "kod": "KD0718",
+   "nazov": "NINTENDO GAME BOY COLOR",
+   "cas": "2026-12-22T19:21:10+00:00"
+  },
+  {
+   "kod": "PD1065",
+   "nazov": "SONY PLAYSTATION 1 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-22T19:21:10+00:00"
+  },
+  {
+   "kod": "P3362",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
+   "cas": "2026-12-22T19:21:10+00:00"
+  },
+  {
+   "kod": "KD0698",
+   "nazov": "XBOX CLASSIC V ORIGINÁLNOM BALENÍ",
+   "cas": "2026-12-22T19:21:10+00:00"
+  },
+  {
+   "kod": "P3380",
+   "nazov": "XBOX SERIES OVLÁDAČ",
+   "cas": "2026-12-22T19:21:10+00:00"
+  },
   {
    "kod": "HD25914",
    "nazov": "ALIEN 3 (MS)",
@@ -1542,47 +1577,6 @@
    "kod": "N0724",
    "nazov": "SONY PLAYSTATION 3 OVLÁDAČ NEORIGINÁL NA NÁHRADNÉ DIELY",
    "cas": "2026-12-15T19:01:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2781",
-   "nazov": "XBOX 360 E 250GB + 2 HRY",
-   "cas": "2026-12-15T19:01:06+00:00"
-  },
-  {
-   "kod": "K2785",
-   "nazov": "XBOX 360 E 500GB + KINECT + 2 HRY",
-   "cas": "2026-12-15T19:01:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2747",
-   "nazov": "SONY PSP - 1004 + 32MB SD KARTA + MUSIC UMD",
-   "cas": "2026-12-15T18:51:07+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2784",
-   "nazov": "SONY PSP STREET + 4GB SSD KARTA",
-   "cas": "2026-12-15T18:51:07+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2787",
-   "nazov": "XBOX 360 E 500GB SPECIAL EDITION V ORIGINÁLNOM BALENÍ",
-   "cas": "2026-12-15T18:51:07+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3338",
-   "nazov": "SONY PLAYSTATION 1 OVLÁDAČ",
-   "cas": "2026-12-15T18:41:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3343",
-   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ",
-   "cas": "2026-12-15T18:41:11+00:00",
    "vypredane": true
   }
  ]
