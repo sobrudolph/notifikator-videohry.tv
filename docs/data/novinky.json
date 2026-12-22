@@ -1,6 +1,41 @@
 {
- "aktualizovane": "2026-12-22T11:11:11+00:00",
+ "aktualizovane": "2026-12-22T11:51:10+00:00",
  "novinky": [
+  {
+   "kod": "HD25615",
+   "nazov": "FIFA 15 ULTIMATE TEAM EDITION (X360)",
+   "cas": "2026-12-22T11:51:10+00:00"
+  },
+  {
+   "kod": "H25901",
+   "nazov": "LEFT 4 DEAD 2 (X360)",
+   "cas": "2026-12-22T11:51:10+00:00"
+  },
+  {
+   "kod": "H26165",
+   "nazov": "NHL LEGACY EDITION CZ (X360)",
+   "cas": "2026-12-22T11:51:10+00:00"
+  },
+  {
+   "kod": "P3349",
+   "nazov": "SONY PS ONE OVLÁDAČ",
+   "cas": "2026-12-22T11:51:10+00:00"
+  },
+  {
+   "kod": "P3284",
+   "nazov": "XBOX 360 OVLÁDAČ",
+   "cas": "2026-12-22T11:51:10+00:00"
+  },
+  {
+   "kod": "K2766",
+   "nazov": "XBOX 360 S 250GB + 2 HRY",
+   "cas": "2026-12-22T11:51:10+00:00"
+  },
+  {
+   "kod": "K2786",
+   "nazov": "XBOX 360 S 250GB + 2 HRY",
+   "cas": "2026-12-22T11:51:10+00:00"
+  },
   {
    "kod": "K2774",
    "nazov": "SONY PLAYSTATION 4 SLIM 1TB V ORIGINÁLNOM BALENÍ",
@@ -168,12 +203,6 @@
    "kod": "P3378",
    "nazov": "SONY PLAYSTATION 3 MOVE KAMERA",
    "cas": "2026-12-21T11:01:11+00:00"
-  },
-  {
-   "kod": "P3349",
-   "nazov": "SONY PS ONE OVLÁDAČ",
-   "cas": "2026-12-21T07:51:12+00:00",
-   "vypredane": true
   },
   {
    "kod": "K2790",
@@ -364,12 +393,6 @@
   {
    "kod": "P3333",
    "nazov": "XBOX 360 OVLÁDAĆ",
-   "cas": "2026-12-19T19:51:12+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3284",
-   "nazov": "XBOX 360 OVLÁDAČ",
    "cas": "2026-12-19T19:51:12+00:00",
    "vypredane": true
   },
@@ -1367,12 +1390,6 @@
    "vypredane": true
   },
   {
-   "kod": "K2786",
-   "nazov": "XBOX 360 S 250GB + 2 HRY",
-   "cas": "2026-12-15T19:01:06+00:00",
-   "vypredane": true
-  },
-  {
    "kod": "K2747",
    "nazov": "SONY PSP - 1004 + 32MB SD KARTA + MUSIC UMD",
    "cas": "2026-12-15T18:51:07+00:00",
@@ -1516,12 +1533,6 @@
    "vypredane": true
   },
   {
-   "kod": "K2766",
-   "nazov": "XBOX 360 S 250GB + 2 HRY",
-   "cas": "2026-12-14T18:51:19+00:00",
-   "vypredane": true
-  },
-  {
    "kod": "K2776",
    "nazov": "SONY PLAYSTTAION 3 SLIM 120GB + 2 HRY",
    "cas": "2026-12-14T18:41:07+00:00",
@@ -1594,22 +1605,6 @@
    "kod": "H26292",
    "nazov": "CRYSIS 3 (X360)",
    "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26289",
-   "nazov": "DEAD SPACE (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26269",
-   "nazov": "DEATH STRANDING (PS4)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26267",
-   "nazov": "DESTINY (PS4)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
   }
  ]
 }
