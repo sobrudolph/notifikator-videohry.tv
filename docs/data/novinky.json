@@ -1,6 +1,156 @@
 {
- "aktualizovane": "2026-12-22T16:31:13+00:00",
+ "aktualizovane": "2026-12-22T19:11:11+00:00",
  "novinky": [
+  {
+   "kod": "HD25914",
+   "nazov": "ALIEN 3 (MS)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26425",
+   "nazov": "ASSASSIN´S CREED (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26437",
+   "nazov": "ASSASSIN´S CREED 2 (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26426",
+   "nazov": "BROTHERS IN ARMS HELL'S HIGHWAY (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26436",
+   "nazov": "BULLETSTORM (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26454",
+   "nazov": "CALL OF DUTY MODERN WARFARE 2 (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26442",
+   "nazov": "CALL OF DUTY WORLD AT WAR (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26391",
+   "nazov": "CONAN EXILES DAY ONE EDITION (EN) (PS4)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26429",
+   "nazov": "FALLOUT 3 (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26412",
+   "nazov": "FIFA 15 CZ (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26413",
+   "nazov": "FIFA 17 (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26432",
+   "nazov": "FIFA 18 CZ (XONE)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26449",
+   "nazov": "GOD OF WAR 3 (PLATINUM) (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26361",
+   "nazov": "GOD OF WAR RAGNAROK (PS4)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26423",
+   "nazov": "GRAND THEFT AUTO 5 (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26447",
+   "nazov": "INFAMOUS (PLATINUM) (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26418",
+   "nazov": "KANE & LYNCH: DEAD MEN (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26448",
+   "nazov": "MEDAL OF HONOR (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26452",
+   "nazov": "MEDAL OF HONOR WARFIGHTER (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26443",
+   "nazov": "NHL 09 (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26435",
+   "nazov": "NHL 18 CZ (XONE)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26433",
+   "nazov": "NHL 19 (XONE)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26424",
+   "nazov": "RESIDENT EVIL 5 GOLD EDITON (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "HD25913",
+   "nazov": "SONIC THE HEDGEHOG (BEZ OBALU) (MS)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "KD0722",
+   "nazov": "SONY PLAYSTATION 1 FAT V ORIGINÁLNOM BALENÍ",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26430",
+   "nazov": "TEKKEN 6 (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26427",
+   "nazov": "THE SIMS 3 (PLATINUM) (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26417",
+   "nazov": "TOM CLANCY'S GHOST RECON FUTURE SOLDIER (EN) (ESSENTIALS) (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26457",
+   "nazov": "UFC PERSONAL TRAINER (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
+  {
+   "kod": "H26428",
+   "nazov": "UNCHARTED: DRAKE´S FORTUNE (PLATINUM) (DE) (PS3)",
+   "cas": "2026-12-22T19:11:11+00:00"
+  },
   {
    "kod": "H26390",
    "nazov": "GRAND THEFT AUTO 5 (X360)",
@@ -1433,176 +1583,6 @@
    "kod": "P3343",
    "nazov": "SONY PLAYSTATION 3 OVLÁDAČ",
    "cas": "2026-12-15T18:41:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "N0723",
-   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ NEORIGINÁL NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-15T18:41:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3346",
-   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
-   "cas": "2026-12-15T18:41:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3347",
-   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ",
-   "cas": "2026-12-15T18:41:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3361",
-   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NEORIGINÁL",
-   "cas": "2026-12-15T18:41:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2780",
-   "nazov": "SONY PLAYSTATION 4 PRO",
-   "cas": "2026-12-15T18:41:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "N0722",
-   "nazov": "SONY PLAYSTATION 4 SLIM NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-15T18:41:11+00:00"
-  },
-  {
-   "kod": "K2782",
-   "nazov": "XBOX 360 S 250GB + KINECT + FREESTYLE 3 + HRY",
-   "cas": "2026-12-15T18:41:11+00:00"
-  },
-  {
-   "kod": "H25539",
-   "nazov": "BATTLEFIELD 4 (X360)",
-   "cas": "2026-12-15T18:31:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H24789",
-   "nazov": "FIFA 09 (PS3)",
-   "cas": "2026-12-15T18:31:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H24510",
-   "nazov": "FIFA 10 (PS3)",
-   "cas": "2026-12-15T18:31:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25715",
-   "nazov": "GRAN TURISMO 4 (PS2)",
-   "cas": "2026-12-15T18:31:06+00:00"
-  },
-  {
-   "kod": "H25891",
-   "nazov": "GRAN TURISMO SPORT (PS4)",
-   "cas": "2026-12-15T18:31:06+00:00"
-  },
-  {
-   "kod": "HD25470",
-   "nazov": "HALO 3 (X360)",
-   "cas": "2026-12-15T18:31:06+00:00"
-  },
-  {
-   "kod": "HD25582",
-   "nazov": "HALO 3 (X360)",
-   "cas": "2026-12-15T18:31:06+00:00"
-  },
-  {
-   "kod": "HD25421",
-   "nazov": "JUST DANCE (WII)",
-   "cas": "2026-12-15T18:31:06+00:00"
-  },
-  {
-   "kod": "H25268",
-   "nazov": "NEED FOR SPEED THE RUN (PS3)",
-   "cas": "2026-12-15T18:31:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "N0720",
-   "nazov": "XBOX ONE S 1TB NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-15T18:31:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2775",
-   "nazov": "SONY PLAYSTATION 3 SUPER SLIM 500GB BEZ OVLÁDAČA",
-   "cas": "2026-12-14T18:51:19+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2783",
-   "nazov": "SONY PLAYSTATION 4 PRO 1TB",
-   "cas": "2026-12-14T18:51:19+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2776",
-   "nazov": "SONY PLAYSTTAION 3 SLIM 120GB + 2 HRY",
-   "cas": "2026-12-14T18:41:07+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25766",
-   "nazov": "18 WHEELER AMERICAN PRO TRUCKER (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26330",
-   "nazov": "ANGRY BIRDS TRILOGY (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26287",
-   "nazov": "ARMY OF TWO (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H25960",
-   "nazov": "ASSASSIN´S CREED VALHALLA (PS4)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26296",
-   "nazov": "BATTLEFIELD HARDLINE (X360)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H25493",
-   "nazov": "C12: FINAL RESISTANCE (PS1)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25782",
-   "nazov": "CALL OF DUTY 2: BIG RED ONE (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26331",
-   "nazov": "CALL OF DUTY BLACK OPS 2 (PS3)",
-   "cas": "2026-12-14T18:31:17+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD24845",
-   "nazov": "CALL OF DUTY FINEST HOUR (PS2)",
-   "cas": "2026-12-14T18:31:17+00:00"
-  },
-  {
-   "kod": "H26243",
-   "nazov": "CARDINAL SYN (PS1)",
-   "cas": "2026-12-14T18:31:17+00:00",
    "vypredane": true
   }
  ]
