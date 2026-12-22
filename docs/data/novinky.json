@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-22T09:31:15+00:00",
+ "aktualizovane": "2026-12-22T09:51:11+00:00",
  "novinky": [
+  {
+   "kod": "K2774",
+   "nazov": "SONY PLAYSTATION 4 SLIM 1TB V ORIGINÁLNOM BALENÍ",
+   "cas": "2026-12-22T09:51:11+00:00"
+  },
   {
    "kod": "K2797",
    "nazov": "XBOX CLASSIC + 2 HRY",
@@ -544,7 +549,8 @@
   {
    "kod": "H26388",
    "nazov": "KINECT SPORTS (X360)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26387",
@@ -1362,12 +1368,6 @@
    "kod": "K2786",
    "nazov": "XBOX 360 S 250GB + 2 HRY",
    "cas": "2026-12-15T19:01:06+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2774",
-   "nazov": "SONY PLAYSTATION 4 SLIM 1TB V ORIGINÁLNOM BALENÍ",
-   "cas": "2026-12-15T18:51:07+00:00",
    "vypredane": true
   },
   {
