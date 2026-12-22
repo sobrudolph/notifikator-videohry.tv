@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-22T14:41:12+00:00",
+ "aktualizovane": "2026-12-22T15:21:14+00:00",
  "novinky": [
+  {
+   "kod": "K2770",
+   "nazov": "XBOX 360 E 500GB + 2 OVLÁDAČE + KINECT + 2 HRY",
+   "cas": "2026-12-22T15:21:14+00:00"
+  },
   {
    "kod": "PD1052",
    "nazov": "SONY PLAYSTATION 1 PAMÄŤOVÁ KARTA NEORIGINÁL",
@@ -1535,12 +1540,6 @@
   {
    "kod": "K2783",
    "nazov": "SONY PLAYSTATION 4 PRO 1TB",
-   "cas": "2026-12-14T18:51:19+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "K2770",
-   "nazov": "XBOX 360 E 500GB + 2 OVLÁDAČE + KINECT + 2 HRY",
    "cas": "2026-12-14T18:51:19+00:00",
    "vypredane": true
   },
