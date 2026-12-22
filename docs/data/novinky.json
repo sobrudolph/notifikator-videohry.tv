@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-22T12:11:11+00:00",
+ "aktualizovane": "2026-12-22T13:01:12+00:00",
  "novinky": [
+  {
+   "kod": "N0451",
+   "nazov": "SONY PLAYSTATION 2 OVLÁDAČ NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-22T13:01:12+00:00"
+  },
   {
    "kod": "HD25615",
    "nazov": "FIFA 15 ULTIMATE TEAM EDITION (X360)",
@@ -19,7 +24,8 @@
   {
    "kod": "P3349",
    "nazov": "SONY PS ONE OVLÁDAČ",
-   "cas": "2026-12-22T11:51:10+00:00"
+   "cas": "2026-12-22T11:51:10+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3284",
@@ -1601,11 +1607,6 @@
    "nazov": "CRASH TEAM RACING NITRO-FUELED (XONE)",
    "cas": "2026-12-14T18:31:17+00:00",
    "vypredane": true
-  },
-  {
-   "kod": "H26292",
-   "nazov": "CRYSIS 3 (X360)",
-   "cas": "2026-12-14T18:31:17+00:00"
   }
  ]
 }
