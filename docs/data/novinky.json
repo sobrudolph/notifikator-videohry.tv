@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-23T13:51:12+00:00",
+ "aktualizovane": "2026-12-23T17:01:14+00:00",
  "novinky": [
   {
    "kod": "K2803",
@@ -25,7 +25,8 @@
   {
    "kod": "N0735",
    "nazov": "XBOX 360 S 4GB NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-22T19:41:16+00:00"
+   "cas": "2026-12-22T19:41:16+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2794",
@@ -380,12 +381,14 @@
   {
    "kod": "H24796",
    "nazov": "FIFA 10 (PS3)",
-   "cas": "2026-12-21T22:01:10+00:00"
+   "cas": "2026-12-21T22:01:10+00:00",
+   "vypredane": true
   },
   {
    "kod": "H25428",
    "nazov": "FIFA 10 (PS3)",
-   "cas": "2026-12-21T22:01:10+00:00"
+   "cas": "2026-12-21T22:01:10+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25591",
@@ -568,7 +571,8 @@
   {
    "kod": "P3339",
    "nazov": "SONY PLAYSTATION 1 OVLÁDAČ NEORIGINÁL",
-   "cas": "2026-12-19T19:51:12+00:00"
+   "cas": "2026-12-19T19:51:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3228",
