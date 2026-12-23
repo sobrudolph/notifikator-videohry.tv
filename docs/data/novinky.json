@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-23T22:21:12+00:00",
+ "aktualizovane": "2026-12-23T23:31:11+00:00",
  "novinky": [
   {
    "kod": "N0737",
@@ -743,7 +743,8 @@
   {
    "kod": "KD0726",
    "nazov": "SONY PS ONE BEZ OVLÁDAČA",
-   "cas": "2026-12-22T19:41:16+00:00"
+   "cas": "2026-12-22T19:41:16+00:00",
+   "vypredane": true
   },
   {
    "kod": "N0734",
@@ -810,7 +811,8 @@
   {
    "kod": "PD1065",
    "nazov": "SONY PLAYSTATION 1 PAMÄŤOVÁ KARTA",
-   "cas": "2026-12-22T19:21:10+00:00"
+   "cas": "2026-12-22T19:21:10+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3362",
