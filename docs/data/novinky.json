@@ -1,6 +1,46 @@
 {
- "aktualizovane": "2026-12-23T19:41:12+00:00",
+ "aktualizovane": "2026-12-23T20:01:15+00:00",
  "novinky": [
+  {
+   "kod": "KD0717",
+   "nazov": "NINTENDO GAMEBOY DMG-01 S PODSVIETENÝM DISPLEJOM",
+   "cas": "2026-12-23T20:01:15+00:00"
+  },
+  {
+   "kod": "P3376",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-23T20:01:15+00:00"
+  },
+  {
+   "kod": "K2805",
+   "nazov": "SONY PLAYSTATION 3 SLIM 320GB V ORIGINÁLNOM BALENÍ",
+   "cas": "2026-12-23T20:01:15+00:00"
+  },
+  {
+   "kod": "K2807",
+   "nazov": "SONY PLAYSTATION 4 SLIM 500GB BEZ OVLÁDAČA",
+   "cas": "2026-12-23T20:01:15+00:00"
+  },
+  {
+   "kod": "K2808",
+   "nazov": "XBOX 360 FAT 120GB + 2 OVLÁDAČE + 2 HRY",
+   "cas": "2026-12-23T20:01:15+00:00"
+  },
+  {
+   "kod": "P3393",
+   "nazov": "XBOX 360 KINECT",
+   "cas": "2026-12-23T20:01:15+00:00"
+  },
+  {
+   "kod": "K2809",
+   "nazov": "XBOX ONE FAT 500GB + HRA",
+   "cas": "2026-12-23T20:01:15+00:00"
+  },
+  {
+   "kod": "P3397",
+   "nazov": "XBOX ONE KINECT",
+   "cas": "2026-12-23T20:01:15+00:00"
+  },
   {
    "kod": "KD0724",
    "nazov": "SEGA MASTER SYSTEM V CESTOVNOM PÚZDRE + HRA",
@@ -1502,47 +1542,6 @@
   {
    "kod": "H26334",
    "nazov": "GRAND THEFT AUTO 5 (XONE)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26362",
-   "nazov": "GRAND THEFT AUTO LIBERTY CITY STORIES (PSP)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26378",
-   "nazov": "JUST DANCE 2 (WII)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26379",
-   "nazov": "JUST DANCE 3 (WII)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26405",
-   "nazov": "JUST DANCE 3 SPECIAL EDITION (PS3)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26388",
-   "nazov": "KINECT SPORTS (X360)",
-   "cas": "2026-12-19T19:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26387",
-   "nazov": "KINECT SPORTS SEASON TWO (X360)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "HD25828",
-   "nazov": "LEFT 4 DEAD 2 (X360)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26376",
-   "nazov": "LEGO BATMAN THE VIDEOGAME (WII)",
    "cas": "2026-12-19T19:31:13+00:00"
   }
  ]
