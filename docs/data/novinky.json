@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-23T20:01:15+00:00",
+ "aktualizovane": "2026-12-23T20:11:11+00:00",
  "novinky": [
+  {
+   "kod": "N0737",
+   "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NA NÁHRADNÉ DIELY",
+   "cas": "2026-12-23T20:11:11+00:00"
+  },
   {
    "kod": "KD0717",
    "nazov": "NINTENDO GAMEBOY DMG-01 S PODSVIETENÝM DISPLEJOM",
@@ -554,12 +559,14 @@
   {
    "kod": "HD25907",
    "nazov": "RESIDENT EVIL (PS1)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25909",
    "nazov": "RESIDENT EVIL 2 (PS1)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25979",
@@ -614,7 +621,8 @@
   {
    "kod": "HD25911",
    "nazov": "TENCHU: STEALTH ASSASSINS (PS1)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25902",
@@ -1537,11 +1545,6 @@
   {
    "kod": "H26157",
    "nazov": "GRAND THEFT AUTO 5 (X360)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26334",
-   "nazov": "GRAND THEFT AUTO 5 (XONE)",
    "cas": "2026-12-19T19:31:13+00:00"
   }
  ]
