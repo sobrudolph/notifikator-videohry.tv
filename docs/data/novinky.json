@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-22T23:01:12+00:00",
+ "aktualizovane": "2026-12-23T08:01:13+00:00",
  "novinky": [
   {
    "kod": "K2803",
@@ -14,7 +14,8 @@
   {
    "kod": "N0734",
    "nazov": "XBOX 360 E 250GB NA NÁHRADNÉ DIELY + HRY NA HDD",
-   "cas": "2026-12-22T19:41:16+00:00"
+   "cas": "2026-12-22T19:41:16+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3363",
@@ -487,7 +488,8 @@
   {
    "kod": "P3292",
    "nazov": "XBOX 360 OVLÁDAČ",
-   "cas": "2026-12-19T20:11:11+00:00"
+   "cas": "2026-12-19T20:11:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "N0732",
