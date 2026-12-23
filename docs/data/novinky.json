@@ -1,6 +1,31 @@
 {
- "aktualizovane": "2026-12-23T19:21:12+00:00",
+ "aktualizovane": "2026-12-23T19:41:12+00:00",
  "novinky": [
+  {
+   "kod": "KD0724",
+   "nazov": "SEGA MASTER SYSTEM V CESTOVNOM PÚZDRE + HRA",
+   "cas": "2026-12-23T19:41:12+00:00"
+  },
+  {
+   "kod": "P3402",
+   "nazov": "SONY PLAYSTATION 2 DVD OVLÁDAČ",
+   "cas": "2026-12-23T19:41:12+00:00"
+  },
+  {
+   "kod": "P3399",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-23T19:41:12+00:00"
+  },
+  {
+   "kod": "P3400",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-23T19:41:12+00:00"
+  },
+  {
+   "kod": "P3403",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
+   "cas": "2026-12-23T19:41:12+00:00"
+  },
   {
    "kod": "HD25933",
    "nazov": "300 MARCH TO GLORY (PSP)",
@@ -1518,32 +1543,6 @@
   {
    "kod": "H26376",
    "nazov": "LEGO BATMAN THE VIDEOGAME (WII)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "HD25831",
-   "nazov": "LEGO DISNEY´S PIRATES OF THE CARIBBEAN THE VIDEO GAME (WII)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26407",
-   "nazov": "LOST (PS3)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "HD25837",
-   "nazov": "MEDAL OF HONOR FRONTLINE (PS2)",
-   "cas": "2026-12-19T19:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26307",
-   "nazov": "MINECRAFT (XONE)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26397",
-   "nazov": "NEED FOR SPEED RIVALS (ESSENTIALS) (PS3)",
    "cas": "2026-12-19T19:31:13+00:00"
   }
  ]
