@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-24T17:41:13+00:00",
+ "aktualizovane": "2026-12-24T20:11:11+00:00",
  "novinky": [
   {
    "kod": "N0737",
@@ -1462,7 +1462,8 @@
   {
    "kod": "H26403",
    "nazov": "CALL OF DUTY BLACK OPS 3 (PS3)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26402",
