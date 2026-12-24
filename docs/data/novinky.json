@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-24T21:47:20+00:00",
+ "aktualizovane": "2026-12-24T22:21:12+00:00",
  "novinky": [
   {
    "kod": "N0737",
@@ -261,7 +261,8 @@
   {
    "kod": "H26489",
    "nazov": "GRAND THEFT AUTO SAN ANDREAS (PS2)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26399",
