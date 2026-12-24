@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-24T09:41:11+00:00",
+ "aktualizovane": "2026-12-24T10:31:09+00:00",
  "novinky": [
   {
    "kod": "N0737",
@@ -137,7 +137,8 @@
   {
    "kod": "H26420",
    "nazov": "DIRT 3 (EN) (PS3)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25955",
@@ -418,7 +419,8 @@
   {
    "kod": "HD25962",
    "nazov": "MODNATION RACERS (PS3)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26481",
@@ -474,7 +476,8 @@
   {
    "kod": "HD25932",
    "nazov": "NEED FOR SPEED SHIFT CZ (PSP)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26472",
@@ -539,7 +542,8 @@
   {
    "kod": "H26465",
    "nazov": "RACEDRIVER GRID (EN) (X360)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25927",
@@ -857,7 +861,8 @@
   {
    "kod": "H26436",
    "nazov": "BULLETSTORM (PS3)",
-   "cas": "2026-12-22T19:11:11+00:00"
+   "cas": "2026-12-22T19:11:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26454",
@@ -867,7 +872,8 @@
   {
    "kod": "H26442",
    "nazov": "CALL OF DUTY WORLD AT WAR (PS3)",
-   "cas": "2026-12-22T19:11:11+00:00"
+   "cas": "2026-12-22T19:11:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26391",
@@ -1112,7 +1118,8 @@
   {
    "kod": "H26301",
    "nazov": "BATTLEFIELD 4 (X360)",
-   "cas": "2026-12-21T22:01:10+00:00"
+   "cas": "2026-12-21T22:01:10+00:00",
+   "vypredane": true
   },
   {
    "kod": "H25657",
