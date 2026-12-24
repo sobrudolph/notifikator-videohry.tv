@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-24T13:31:14+00:00",
+ "aktualizovane": "2026-12-24T14:11:11+00:00",
  "novinky": [
   {
    "kod": "N0737",
@@ -529,7 +529,8 @@
   {
    "kod": "HD25887",
    "nazov": "POKÉMON YELLOW (POŠKODENA NALEPKA) (GB)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25936",
