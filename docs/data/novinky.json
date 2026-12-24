@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-24T00:11:10+00:00",
+ "aktualizovane": "2026-12-24T08:51:19+00:00",
  "novinky": [
   {
    "kod": "N0737",
@@ -50,7 +50,8 @@
   {
    "kod": "KD0724",
    "nazov": "SEGA MASTER SYSTEM V CESTOVNOM PÚZDRE + HRA",
-   "cas": "2026-12-23T19:41:12+00:00"
+   "cas": "2026-12-23T19:41:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3402",
@@ -90,7 +91,8 @@
   {
    "kod": "H26459",
    "nazov": "BIOSHOCK (EN) (X360)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25891",
