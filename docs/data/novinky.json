@@ -1,10 +1,11 @@
 {
- "aktualizovane": "2026-12-23T23:31:11+00:00",
+ "aktualizovane": "2026-12-24T00:11:10+00:00",
  "novinky": [
   {
    "kod": "N0737",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-23T20:11:11+00:00"
+   "cas": "2026-12-23T20:11:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "KD0717",
@@ -781,7 +782,8 @@
   {
    "kod": "N0736",
    "nazov": "SONY PLAYSTATION 2 OVLÁDAČ NA NÁHRADNÉ DIELY",
-   "cas": "2026-12-22T19:31:12+00:00"
+   "cas": "2026-12-22T19:31:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3392",
@@ -1201,7 +1203,8 @@
   {
    "kod": "P3387",
    "nazov": "SONY PLAYSTATION 3 GUN",
-   "cas": "2026-12-21T11:01:11+00:00"
+   "cas": "2026-12-21T11:01:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3378",
