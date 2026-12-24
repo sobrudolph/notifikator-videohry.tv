@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-24T10:31:09+00:00",
+ "aktualizovane": "2026-12-24T11:01:10+00:00",
  "novinky": [
   {
    "kod": "N0737",
@@ -497,7 +497,8 @@
   {
    "kod": "HD25908",
    "nazov": "ODDWORLD: ABE'S ODDYSEE (PS1)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25942",
