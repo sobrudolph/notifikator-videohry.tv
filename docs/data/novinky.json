@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-24T08:51:19+00:00",
+ "aktualizovane": "2026-12-24T09:41:11+00:00",
  "novinky": [
   {
    "kod": "N0737",
@@ -152,7 +152,8 @@
   {
    "kod": "HD25976",
    "nazov": "DONKEY KONG COUNTRY RETURNS (WII)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25929",
@@ -1064,7 +1065,8 @@
   {
    "kod": "K2707",
    "nazov": "SONY PLAYSTATION 3 SUPER SLIM 12GB BEZ OVLÁDAČA",
-   "cas": "2026-12-21T22:31:14+00:00"
+   "cas": "2026-12-21T22:31:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2765",
@@ -1468,7 +1470,8 @@
   {
    "kod": "H26373",
    "nazov": "CRASH MIND OVER MUTANT (WII)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26372",
