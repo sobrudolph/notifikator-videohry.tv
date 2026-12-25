@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-25T10:41:14+00:00",
+ "aktualizovane": "2026-12-25T11:41:18+00:00",
  "novinky": [
   {
    "kod": "HD25002",
@@ -227,7 +227,8 @@
   {
    "kod": "HD25912",
    "nazov": "FORMULA 1 97 (PS1)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25961",
@@ -252,7 +253,8 @@
   {
    "kod": "H26458",
    "nazov": "GRAND THEFT AUTO 4 (EN) (X360)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26499",
@@ -324,7 +326,8 @@
   {
    "kod": "H26461",
    "nazov": "KANE & LYNCH: DEAD MEN (EN) (X360)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25920",
@@ -745,7 +748,8 @@
   {
    "kod": "HD25975",
    "nazov": "WII PLAY (WII)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25943",
@@ -1030,7 +1034,8 @@
   {
    "kod": "PD1052",
    "nazov": "SONY PLAYSTATION 1 PAMÄŤOVÁ KARTA NEORIGINÁL",
-   "cas": "2026-12-22T14:41:12+00:00"
+   "cas": "2026-12-22T14:41:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3349",
