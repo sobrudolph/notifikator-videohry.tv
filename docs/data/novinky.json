@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-25T00:11:16+00:00",
+ "aktualizovane": "2026-12-25T01:21:09+00:00",
  "novinky": [
   {
    "kod": "N0737",
@@ -380,7 +380,8 @@
   {
    "kod": "HD25898",
    "nazov": "MARIO KART SUPER CIRCUIT V ORIGINÁLNOM BALENÍ (GBA)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25978",
