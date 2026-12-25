@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-25T15:31:13+00:00",
+ "aktualizovane": "2026-12-25T21:11:08+00:00",
  "novinky": [
   {
    "kod": "HD25002",
@@ -311,7 +311,8 @@
   {
    "kod": "H26460",
    "nazov": "HOUR OF VICTORY (EN) (X360)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25903",
@@ -1218,7 +1219,8 @@
   {
    "kod": "HD23852",
    "nazov": "CRASH (XBOX)",
-   "cas": "2026-12-21T11:41:12+00:00"
+   "cas": "2026-12-21T11:41:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD23469",
@@ -1233,12 +1235,14 @@
   {
    "kod": "HD24127",
    "nazov": "FULL SPECTRUM WARRIOR (XBOX)",
-   "cas": "2026-12-21T11:41:12+00:00"
+   "cas": "2026-12-21T11:41:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD24179",
    "nazov": "TONY HAWK'S PROJECT 8 (X360)",
-   "cas": "2026-12-21T11:41:12+00:00"
+   "cas": "2026-12-21T11:41:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3387",
