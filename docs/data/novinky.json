@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-25T01:21:09+00:00",
+ "aktualizovane": "2026-12-25T02:01:08+00:00",
  "novinky": [
   {
    "kod": "N0737",
@@ -876,7 +876,8 @@
   {
    "kod": "H26454",
    "nazov": "CALL OF DUTY MODERN WARFARE 2 (PS3)",
-   "cas": "2026-12-22T19:11:11+00:00"
+   "cas": "2026-12-22T19:11:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26442",
@@ -1380,7 +1381,8 @@
   {
    "kod": "P3388",
    "nazov": "SONY PLAYSTATION 3 SING STAR MIKROFÓNY",
-   "cas": "2026-12-19T19:51:12+00:00"
+   "cas": "2026-12-19T19:51:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3379",
