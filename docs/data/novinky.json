@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-25T02:01:08+00:00",
+ "aktualizovane": "2026-12-25T06:51:14+00:00",
  "novinky": [
+  {
+   "kod": "HD25002",
+   "nazov": "DRIVECLUB (PS4)",
+   "cas": "2026-12-25T06:51:14+00:00"
+  },
+  {
+   "kod": "H26249",
+   "nazov": "HORIZON ZERO DAWN COMPLETE EDITION (PS4)",
+   "cas": "2026-12-25T06:51:14+00:00"
+  },
   {
    "kod": "N0737",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NA NÁHRADNÉ DIELY",
@@ -1567,17 +1577,6 @@
    "nazov": "GOD OF WAR: GHOST OF SPARTA (PSP)",
    "cas": "2026-12-19T19:31:13+00:00",
    "vypredane": true
-  },
-  {
-   "kod": "H26398",
-   "nazov": "GRAN TURISMO 5 (PLATINUM) (PS3)",
-   "cas": "2026-12-19T19:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26157",
-   "nazov": "GRAND THEFT AUTO 5 (X360)",
-   "cas": "2026-12-19T19:31:13+00:00"
   }
  ]
 }
