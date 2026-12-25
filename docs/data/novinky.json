@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-25T12:41:12+00:00",
+ "aktualizovane": "2026-12-25T15:31:13+00:00",
  "novinky": [
   {
    "kod": "HD25002",
@@ -632,7 +632,8 @@
   {
    "kod": "HD25896",
    "nazov": "SONIC ADVANCE V ORIGINÁLNOM BALENÍ (GBA)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25938",
