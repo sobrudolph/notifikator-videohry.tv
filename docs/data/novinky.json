@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-26T22:11:09+00:00",
+ "aktualizovane": "2026-12-26T23:31:10+00:00",
  "novinky": [
   {
    "kod": "HD25237",
@@ -596,7 +596,8 @@
   {
    "kod": "HD25935",
    "nazov": "RATCHET & CLANK: SIZE MATTERS (PSP)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26483",
