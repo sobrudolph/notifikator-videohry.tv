@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-26T19:51:10+00:00",
+ "aktualizovane": "2026-12-26T20:41:12+00:00",
  "novinky": [
   {
    "kod": "HD25237",
@@ -212,7 +212,8 @@
   {
    "kod": "HD25928",
    "nazov": "F1 2010 (PS3)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25934",
@@ -323,7 +324,8 @@
   {
    "kod": "H26494",
    "nazov": "HORIZON ZERO DAWN (PS4)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26460",
@@ -839,7 +841,8 @@
   {
    "kod": "K2800",
    "nazov": "SONY PLAYSTATION 3 SUPER SLIM 500GB + 2 HRY",
-   "cas": "2026-12-22T19:31:12+00:00"
+   "cas": "2026-12-22T19:31:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "KD0720",
@@ -1512,7 +1515,8 @@
   {
    "kod": "H26402",
    "nazov": "CALL OF DUTY GHOSTS (PS3)",
-   "cas": "2026-12-19T19:31:13+00:00"
+   "cas": "2026-12-19T19:31:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26377",
