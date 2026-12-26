@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-26T13:11:11+00:00",
+ "aktualizovane": "2026-12-26T13:31:11+00:00",
  "novinky": [
+  {
+   "kod": "HD25237",
+   "nazov": "CALL OF DUTY 3 (PS3)",
+   "cas": "2026-12-26T13:31:11+00:00"
+  },
   {
    "kod": "N0734",
    "nazov": "XBOX 360 E 250GB NA NÁHRADNÉ DIELY + HRY NA HDD",
@@ -1584,12 +1589,6 @@
    "kod": "H26360",
    "nazov": "GOD OF WAR (PS4)",
    "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26363",
-   "nazov": "GOD OF WAR: GHOST OF SPARTA (PSP)",
-   "cas": "2026-12-19T19:31:13+00:00",
-   "vypredane": true
   }
  ]
 }
