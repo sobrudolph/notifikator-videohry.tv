@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-25T21:11:08+00:00",
+ "aktualizovane": "2026-12-26T09:11:11+00:00",
  "novinky": [
+  {
+   "kod": "N0734",
+   "nazov": "XBOX 360 E 250GB NA NÁHRADNÉ DIELY + HRY NA HDD",
+   "cas": "2026-12-26T09:11:11+00:00"
+  },
+  {
+   "kod": "P3292",
+   "nazov": "XBOX 360 OVLÁDAČ",
+   "cas": "2026-12-26T09:11:11+00:00"
+  },
   {
    "kod": "HD25002",
    "nazov": "DRIVECLUB (PS4)",
@@ -780,12 +790,6 @@
    "vypredane": true
   },
   {
-   "kod": "N0734",
-   "nazov": "XBOX 360 E 250GB NA NÁHRADNÉ DIELY + HRY NA HDD",
-   "cas": "2026-12-22T19:41:16+00:00",
-   "vypredane": true
-  },
-  {
    "kod": "P3363",
    "nazov": "XBOX 360 OVLÁDAČ",
    "cas": "2026-12-22T19:41:16+00:00",
@@ -1270,12 +1274,6 @@
   {
    "kod": "K2791",
    "nazov": "XBOX 360 E 4GB BEZ OVLÁDAČA",
-   "cas": "2026-12-19T20:11:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "P3292",
-   "nazov": "XBOX 360 OVLÁDAČ",
    "cas": "2026-12-19T20:11:11+00:00",
    "vypredane": true
   },
