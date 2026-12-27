@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-27T18:51:11+00:00",
+ "aktualizovane": "2026-12-27T21:21:12+00:00",
  "novinky": [
   {
    "kod": "P3384",
@@ -14,7 +14,8 @@
   {
    "kod": "HD25237",
    "nazov": "CALL OF DUTY 3 (PS3)",
-   "cas": "2026-12-26T13:31:11+00:00"
+   "cas": "2026-12-26T13:31:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "N0734",
@@ -321,7 +322,8 @@
   {
    "kod": "HD25893",
    "nazov": "GT ADVANCE CHAMPIONSHIP RACING V ORIGINÁLNOM BALENÍ (GBA)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26502",
@@ -494,7 +496,8 @@
   {
    "kod": "HD25950",
    "nazov": "NEED FOR SPEED HOT PURSUIT (PS3)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26498",
@@ -761,7 +764,8 @@
   {
    "kod": "HD25890",
    "nazov": "V-RALLY CHAMPIONSHIP EDITION V ORIGINÁLNOM BALENÍ (GBC)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25923",
@@ -792,7 +796,8 @@
   {
    "kod": "HD25943",
    "nazov": "WORMS OPEN WARFARE 2 (PSP)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25951",
@@ -1008,7 +1013,8 @@
   {
    "kod": "H26433",
    "nazov": "NHL 19 (XONE)",
-   "cas": "2026-12-22T19:11:11+00:00"
+   "cas": "2026-12-22T19:11:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26424",
