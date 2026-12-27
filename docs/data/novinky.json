@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-27T10:51:14+00:00",
+ "aktualizovane": "2026-12-27T12:31:13+00:00",
  "novinky": [
   {
    "kod": "P3384",
@@ -77,7 +77,8 @@
   {
    "kod": "K2809",
    "nazov": "XBOX ONE FAT 500GB + HRA",
-   "cas": "2026-12-23T20:01:15+00:00"
+   "cas": "2026-12-23T20:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3397",
