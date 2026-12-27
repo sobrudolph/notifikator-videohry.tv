@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-27T03:51:12+00:00",
+ "aktualizovane": "2026-12-27T10:11:11+00:00",
  "novinky": [
+  {
+   "kod": "P3384",
+   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA NEORIGINÁL",
+   "cas": "2026-12-27T10:11:11+00:00"
+  },
+  {
+   "kod": "HD25485",
+   "nazov": "TONY HAWK'S PRO SKATER 3 (PS2)",
+   "cas": "2026-12-27T10:11:11+00:00"
+  },
   {
    "kod": "HD25237",
    "nazov": "CALL OF DUTY 3 (PS3)",
@@ -1393,12 +1403,6 @@
    "cas": "2026-12-19T19:51:12+00:00"
   },
   {
-   "kod": "P3384",
-   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA NEORIGINÁL",
-   "cas": "2026-12-19T19:51:12+00:00",
-   "vypredane": true
-  },
-  {
    "kod": "N0730",
    "nazov": "SONY PLAYSTATION 2 SLIM NA NÁHRADNÉ DIELY",
    "cas": "2026-12-19T19:51:12+00:00"
@@ -1599,11 +1603,6 @@
   {
    "kod": "H26357",
    "nazov": "FIFA 19 (XONE)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26360",
-   "nazov": "GOD OF WAR (PS4)",
    "cas": "2026-12-19T19:31:13+00:00"
   }
  ]
