@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-27T22:01:12+00:00",
+ "aktualizovane": "2026-12-27T22:41:15+00:00",
  "novinky": [
   {
    "kod": "P3384",
@@ -185,7 +185,8 @@
   {
    "kod": "HD25955",
    "nazov": "DIRT 3 (PS3)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25883",
@@ -280,7 +281,8 @@
   {
    "kod": "HD25924",
    "nazov": "GRAN TURISMO 5 PROLOGUE (PS3)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26458",
@@ -367,7 +369,8 @@
   {
    "kod": "HD25920",
    "nazov": "KILLZONE 3 (PS3)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25469",
@@ -755,7 +758,8 @@
   {
    "kod": "HD25953",
    "nazov": "UNCHARTED 3: DRAKE'S DECEPTION GAME OF THE YEAR EDITION (PS3)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25926",
