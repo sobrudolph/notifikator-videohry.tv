@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-28T20:31:07+00:00",
+ "aktualizovane": "2026-12-28T23:01:11+00:00",
  "novinky": [
   {
    "kod": "KD0570",
@@ -19,7 +19,8 @@
   {
    "kod": "K2813",
    "nazov": "1SONY PLAYSTATION 4 SLIM 1TB + 2 HRY",
-   "cas": "2026-12-28T17:21:11+00:00"
+   "cas": "2026-12-28T17:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2811",
