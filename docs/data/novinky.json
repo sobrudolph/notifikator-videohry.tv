@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-28T14:31:09+00:00",
+ "aktualizovane": "2026-12-28T16:11:10+00:00",
  "novinky": [
   {
    "kod": "HD25244",
@@ -97,7 +97,8 @@
   {
    "kod": "K2805",
    "nazov": "SONY PLAYSTATION 3 SLIM 320GB V ORIGINÁLNOM BALENÍ",
-   "cas": "2026-12-23T20:01:15+00:00"
+   "cas": "2026-12-23T20:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2807",
