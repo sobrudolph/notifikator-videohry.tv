@@ -1,6 +1,16 @@
 {
- "aktualizovane": "2026-12-28T09:01:13+00:00",
+ "aktualizovane": "2026-12-28T09:11:11+00:00",
  "novinky": [
+  {
+   "kod": "HD25244",
+   "nazov": "CALL OF DUTY MODERN WARFARE 3 (PS3)",
+   "cas": "2026-12-28T09:11:11+00:00"
+  },
+  {
+   "kod": "P3002",
+   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ NEORIGINÁL",
+   "cas": "2026-12-28T09:11:11+00:00"
+  },
   {
    "kod": "HD25864",
    "nazov": "BROTHERS IN ARMS ROAD TO HILL 30 (PLATINUM) (PS2)",
@@ -1608,17 +1618,6 @@
   {
    "kod": "H26389",
    "nazov": "DANCE CENTRAL 3 (X360)",
-   "cas": "2026-12-19T19:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26371",
-   "nazov": "DESPICABLE ME (WII)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "HD25389",
-   "nazov": "F1 2010 (PS3)",
    "cas": "2026-12-19T19:31:13+00:00",
    "vypredane": true
   }
