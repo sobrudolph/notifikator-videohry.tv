@@ -1,6 +1,21 @@
 {
- "aktualizovane": "2026-12-28T17:01:15+00:00",
+ "aktualizovane": "2026-12-28T17:11:13+00:00",
  "novinky": [
+  {
+   "kod": "K2814",
+   "nazov": "NINTENDO DS LITE",
+   "cas": "2026-12-28T17:11:13+00:00"
+  },
+  {
+   "kod": "K2678",
+   "nazov": "SONY PLAYSTATION 2 SLIM + 2 HRY",
+   "cas": "2026-12-28T17:11:13+00:00"
+  },
+  {
+   "kod": "K2815",
+   "nazov": "SONY PLAYSTATION 5 SLIM DIGITAL",
+   "cas": "2026-12-28T17:11:13+00:00"
+  },
   {
    "kod": "HD25995",
    "nazov": "ALONE IN THE DARK (POŠKODENÝ COVER) (X360)",
@@ -1545,21 +1560,6 @@
   {
    "kod": "H26418",
    "nazov": "KANE & LYNCH: DEAD MEN (PS3)",
-   "cas": "2026-12-22T19:11:11+00:00"
-  },
-  {
-   "kod": "H26448",
-   "nazov": "MEDAL OF HONOR (PS3)",
-   "cas": "2026-12-22T19:11:11+00:00"
-  },
-  {
-   "kod": "H26452",
-   "nazov": "MEDAL OF HONOR WARFIGHTER (PS3)",
-   "cas": "2026-12-22T19:11:11+00:00"
-  },
-  {
-   "kod": "H26443",
-   "nazov": "NHL 09 (PS3)",
    "cas": "2026-12-22T19:11:11+00:00"
   }
  ]
