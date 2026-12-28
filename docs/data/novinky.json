@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-28T19:51:11+00:00",
+ "aktualizovane": "2026-12-28T20:31:07+00:00",
  "novinky": [
   {
    "kod": "KD0570",
@@ -661,7 +661,8 @@
   {
    "kod": "K2807",
    "nazov": "SONY PLAYSTATION 4 SLIM 500GB BEZ OVLÁDAČA",
-   "cas": "2026-12-23T20:01:15+00:00"
+   "cas": "2026-12-23T20:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2808",
