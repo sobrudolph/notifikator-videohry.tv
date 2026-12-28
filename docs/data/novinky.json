@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-28T18:21:12+00:00",
+ "aktualizovane": "2026-12-28T19:51:11+00:00",
  "novinky": [
   {
    "kod": "KD0570",
@@ -579,17 +579,20 @@
   {
    "kod": "H24832",
    "nazov": "ODDWORLD: ABE'S ODDYSEE (PLATINUM) (PS1)",
-   "cas": "2026-12-28T09:01:13+00:00"
+   "cas": "2026-12-28T09:01:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25570",
    "nazov": "PRINCE OF PERSIA THE SANDS OF TIME (PS2)",
-   "cas": "2026-12-28T09:01:13+00:00"
+   "cas": "2026-12-28T09:01:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD24622",
    "nazov": "SSX 3 (PS2)",
-   "cas": "2026-12-28T09:01:13+00:00"
+   "cas": "2026-12-28T09:01:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25938",
