@@ -1,6 +1,36 @@
 {
- "aktualizovane": "2026-12-27T23:01:13+00:00",
+ "aktualizovane": "2026-12-28T09:01:13+00:00",
  "novinky": [
+  {
+   "kod": "HD25864",
+   "nazov": "BROTHERS IN ARMS ROAD TO HILL 30 (PLATINUM) (PS2)",
+   "cas": "2026-12-28T09:01:13+00:00"
+  },
+  {
+   "kod": "HD24403",
+   "nazov": "COOL BOARDERS 2 (PS1)",
+   "cas": "2026-12-28T09:01:13+00:00"
+  },
+  {
+   "kod": "H24832",
+   "nazov": "ODDWORLD: ABE'S ODDYSEE (PLATINUM) (PS1)",
+   "cas": "2026-12-28T09:01:13+00:00"
+  },
+  {
+   "kod": "HD25570",
+   "nazov": "PRINCE OF PERSIA THE SANDS OF TIME (PS2)",
+   "cas": "2026-12-28T09:01:13+00:00"
+  },
+  {
+   "kod": "HD24622",
+   "nazov": "SSX 3 (PS2)",
+   "cas": "2026-12-28T09:01:13+00:00"
+  },
+  {
+   "kod": "HD25938",
+   "nazov": "STAR WARS LETHAL ALLIANCE (PSP)",
+   "cas": "2026-12-28T09:01:13+00:00"
+  },
   {
    "kod": "P3384",
    "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA NEORIGINÁL",
@@ -675,12 +705,6 @@
   {
    "kod": "HD25896",
    "nazov": "SONIC ADVANCE V ORIGINÁLNOM BALENÍ (GBA)",
-   "cas": "2026-12-23T19:21:12+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD25938",
-   "nazov": "STAR WARS LETHAL ALLIANCE (PSP)",
    "cas": "2026-12-23T19:21:12+00:00",
    "vypredane": true
   },
@@ -1597,34 +1621,6 @@
    "nazov": "F1 2010 (PS3)",
    "cas": "2026-12-19T19:31:13+00:00",
    "vypredane": true
-  },
-  {
-   "kod": "H26321",
-   "nazov": "F1 2011 (PS3)",
-   "cas": "2026-12-19T19:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26384",
-   "nazov": "FIFA 14 ULTIMATE EDITION CZ (PS3)",
-   "cas": "2026-12-19T19:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26356",
-   "nazov": "FIFA 16 (XONE)",
-   "cas": "2026-12-19T19:31:13+00:00"
-  },
-  {
-   "kod": "H26354",
-   "nazov": "FIFA 17 (XONE)",
-   "cas": "2026-12-19T19:31:13+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26357",
-   "nazov": "FIFA 19 (XONE)",
-   "cas": "2026-12-19T19:31:13+00:00"
   }
  ]
 }
