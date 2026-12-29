@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-29T07:31:11+00:00",
+ "aktualizovane": "2026-12-29T08:45:26+00:00",
  "novinky": [
   {
    "kod": "KD0570",
@@ -9,7 +9,8 @@
   {
    "kod": "K2806",
    "nazov": "SONY PLAYSTATION 3 SUPER SLIM 500GB + 2 HRY",
-   "cas": "2026-12-28T17:31:58+00:00"
+   "cas": "2026-12-28T17:31:58+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26228",
