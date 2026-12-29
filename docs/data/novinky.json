@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-29T22:11:13+00:00",
+ "aktualizovane": "2026-12-29T22:31:12+00:00",
  "novinky": [
   {
    "kod": "K2795",
@@ -82,7 +82,8 @@
   {
    "kod": "HD25988",
    "nazov": "ASSASSIN'S CREED ORIGINS DELUXE EDITION (XONE)",
-   "cas": "2026-12-28T17:01:15+00:00"
+   "cas": "2026-12-28T17:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25984",
@@ -443,7 +444,8 @@
   {
    "kod": "H26473",
    "nazov": "PROJECT SPARK (XONE)",
-   "cas": "2026-12-28T17:01:15+00:00"
+   "cas": "2026-12-28T17:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25997",
@@ -519,7 +521,8 @@
   {
    "kod": "HD26056",
    "nazov": "TOM CLANCY'S GHOST RECON WILDLANDS (XONE)",
-   "cas": "2026-12-28T17:01:15+00:00"
+   "cas": "2026-12-28T17:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26438",
@@ -569,7 +572,8 @@
   {
    "kod": "HD26006",
    "nazov": "WWE SMACKDOWN VS. RAW 2011 (PS3)",
-   "cas": "2026-12-28T17:01:15+00:00"
+   "cas": "2026-12-28T17:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25244",
@@ -1298,7 +1302,8 @@
   {
    "kod": "HD25904",
    "nazov": "SNOW RACER 98 (PS1)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25896",
