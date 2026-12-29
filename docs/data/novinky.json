@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-29T21:21:12+00:00",
+ "aktualizovane": "2026-12-29T21:41:13+00:00",
  "novinky": [
   {
    "kod": "K2795",
@@ -1008,7 +1008,8 @@
   {
    "kod": "HD25949",
    "nazov": "LEGO STAR WARS 3 THE CLONE WARS (PS3)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25971",
@@ -1325,7 +1326,8 @@
   {
    "kod": "H26505",
    "nazov": "THE CREW MOTORFEST (PS4)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25888",
