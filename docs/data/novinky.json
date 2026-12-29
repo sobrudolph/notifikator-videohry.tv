@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-29T00:31:29+00:00",
+ "aktualizovane": "2026-12-29T07:31:11+00:00",
  "novinky": [
   {
    "kod": "KD0570",
@@ -411,7 +411,8 @@
   {
    "kod": "HD25900",
    "nazov": "NEW SUPER MARIO BROS. (BEZ OBALU) (DS)",
-   "cas": "2026-12-28T17:01:15+00:00"
+   "cas": "2026-12-28T17:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26480",
