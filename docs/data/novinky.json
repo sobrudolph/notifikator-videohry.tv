@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-28T23:41:12+00:00",
+ "aktualizovane": "2026-12-29T00:31:29+00:00",
  "novinky": [
   {
    "kod": "KD0570",
@@ -446,7 +446,8 @@
   {
    "kod": "H26475",
    "nazov": "RAYMAN LEGENDS (XONE)",
-   "cas": "2026-12-28T17:01:15+00:00"
+   "cas": "2026-12-28T17:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26012",
