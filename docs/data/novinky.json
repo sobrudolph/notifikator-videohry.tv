@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-29T08:45:26+00:00",
+ "aktualizovane": "2026-12-29T10:51:10+00:00",
  "novinky": [
+  {
+   "kod": "K2795",
+   "nazov": "SONY PLAYSTATION 4 FAT 500GB BEZ OVLÁDAČA",
+   "cas": "2026-12-29T10:51:10+00:00"
+  },
   {
    "kod": "KD0570",
    "nazov": "SONY PLAYSTATION 3 SLIM 120GB NA NÁHRADNÉ DIELY",
@@ -1574,12 +1579,6 @@
    "kod": "H26413",
    "nazov": "FIFA 17 (PS3)",
    "cas": "2026-12-22T19:11:11+00:00"
-  },
-  {
-   "kod": "H26432",
-   "nazov": "FIFA 18 CZ (XONE)",
-   "cas": "2026-12-22T19:11:11+00:00",
-   "vypredane": true
   }
  ]
 }
