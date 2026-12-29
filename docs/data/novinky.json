@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-29T22:01:09+00:00",
+ "aktualizovane": "2026-12-29T22:11:13+00:00",
  "novinky": [
   {
    "kod": "K2795",
@@ -264,7 +264,8 @@
   {
    "kod": "H25546",
    "nazov": "GRAND THEFT AUTO 4 (PS3)",
-   "cas": "2026-12-28T17:01:15+00:00"
+   "cas": "2026-12-28T17:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26047",
@@ -937,7 +938,8 @@
   {
    "kod": "H26488",
    "nazov": "GRAND THEFT AUTO VICE CITY (PS2)",
-   "cas": "2026-12-23T19:21:12+00:00"
+   "cas": "2026-12-23T19:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25893",
