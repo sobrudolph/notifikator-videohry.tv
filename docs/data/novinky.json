@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-30T15:11:11+00:00",
+ "aktualizovane": "2026-12-30T15:51:11+00:00",
  "novinky": [
   {
    "kod": "HD24729",
@@ -922,7 +922,8 @@
   {
    "kod": "K2815",
    "nazov": "SONY PLAYSTATION 5 SLIM DIGITAL",
-   "cas": "2026-12-28T17:11:13+00:00"
+   "cas": "2026-12-28T17:11:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25995",
