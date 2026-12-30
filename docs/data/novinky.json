@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-30T11:41:13+00:00",
+ "aktualizovane": "2026-12-30T12:11:14+00:00",
  "novinky": [
   {
    "kod": "HD24729",
@@ -320,7 +320,8 @@
   {
    "kod": "H26518",
    "nazov": "GOD OF WAR RAGNAROK (PS5)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26201",
@@ -355,12 +356,14 @@
   {
    "kod": "HD26095",
    "nazov": "GRAND THEFT AUTO SAN ANDREAS (PS2)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26096",
    "nazov": "GRAND THEFT AUTO VICE CITY (PS2)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD24796",
@@ -572,7 +575,8 @@
   {
    "kod": "HD26129",
    "nazov": "METAL GEAR SOLID 5 THE PHANTOM PAIN (PS4)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26119",
@@ -728,7 +732,8 @@
   {
    "kod": "KD0687",
    "nazov": "SONY PSP - 2003 + HRA (NOVÁ MECHANIKA)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26531",
