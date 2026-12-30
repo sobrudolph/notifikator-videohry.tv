@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-30T12:11:14+00:00",
+ "aktualizovane": "2026-12-30T13:51:09+00:00",
  "novinky": [
   {
    "kod": "HD24729",
@@ -190,7 +190,8 @@
   {
    "kod": "HD26156",
    "nazov": "DISNEY PIRATES OF THE CARIBBEAN: AT WORLD'S END (PS3)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26124",
@@ -706,7 +707,8 @@
   {
    "kod": "HD26128",
    "nazov": "SERIOUS SAM: NEXT ENCOUNTER (PS2)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26161",
