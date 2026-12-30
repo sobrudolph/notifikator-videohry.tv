@@ -1,6 +1,21 @@
 {
- "aktualizovane": "2026-12-30T11:21:13+00:00",
+ "aktualizovane": "2026-12-30T11:41:13+00:00",
  "novinky": [
+  {
+   "kod": "HD24729",
+   "nazov": "DEAD RISING 3 (XONE)",
+   "cas": "2026-12-30T11:41:13+00:00"
+  },
+  {
+   "kod": "H26201",
+   "nazov": "MAFIA 3 (XONE)",
+   "cas": "2026-12-30T11:41:13+00:00"
+  },
+  {
+   "kod": "H26483",
+   "nazov": "RATCHET: GLADIATOR (PLATINUM) (PS2)",
+   "cas": "2026-12-30T11:41:13+00:00"
+  },
   {
    "kod": "HD26176",
    "nazov": "ASSASSIN'S CREED BROTHERHOOD (PS3)",
@@ -1513,22 +1528,6 @@
    "kod": "N0737",
    "nazov": "SONY PLAYSTATION 4 OVLÁDAČ NA NÁHRADNÉ DIELY",
    "cas": "2026-12-23T20:11:11+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "KD0717",
-   "nazov": "NINTENDO GAMEBOY DMG-01 S PODSVIETENÝM DISPLEJOM",
-   "cas": "2026-12-23T20:01:15+00:00"
-  },
-  {
-   "kod": "P3376",
-   "nazov": "SONY PLAYSTATION 2 PAMÄŤOVÁ KARTA",
-   "cas": "2026-12-23T20:01:15+00:00"
-  },
-  {
-   "kod": "K2805",
-   "nazov": "SONY PLAYSTATION 3 SLIM 320GB V ORIGINÁLNOM BALENÍ",
-   "cas": "2026-12-23T20:01:15+00:00",
    "vypredane": true
   }
  ]
