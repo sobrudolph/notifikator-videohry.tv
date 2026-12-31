@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-31T11:51:08+00:00",
+ "aktualizovane": "2026-12-31T12:11:06+00:00",
  "novinky": [
   {
    "kod": "K2819",
@@ -335,7 +335,8 @@
   {
    "kod": "H26534",
    "nazov": "LEGO THE HOBBIT (DE) (X360)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26307",
@@ -1522,7 +1523,8 @@
   {
    "kod": "HD25995",
    "nazov": "ALONE IN THE DARK (POŠKODENÝ COVER) (X360)",
-   "cas": "2026-12-28T17:01:15+00:00"
+   "cas": "2026-12-28T17:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26419",
