@@ -1,6 +1,46 @@
 {
- "aktualizovane": "2026-12-31T18:21:11+00:00",
+ "aktualizovane": "2026-12-31T18:41:07+00:00",
  "novinky": [
+  {
+   "kod": "P3282",
+   "nazov": "SONY PLAYSTATION 2 OVLÁDAČ",
+   "cas": "2026-12-31T18:41:07+00:00"
+  },
+  {
+   "kod": "P3385",
+   "nazov": "SONY PLAYSTATION 2 OVLÁDAČ",
+   "cas": "2026-12-31T18:41:07+00:00"
+  },
+  {
+   "kod": "P3277",
+   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ",
+   "cas": "2026-12-31T18:41:07+00:00"
+  },
+  {
+   "kod": "P3355",
+   "nazov": "XBOX 360 OVLÁDAČ",
+   "cas": "2026-12-31T18:41:07+00:00"
+  },
+  {
+   "kod": "P3381",
+   "nazov": "XBOX 360 OVLÁDAČ",
+   "cas": "2026-12-31T18:41:07+00:00"
+  },
+  {
+   "kod": "P3394",
+   "nazov": "XBOX 360 OVLÁDAČ",
+   "cas": "2026-12-31T18:41:07+00:00"
+  },
+  {
+   "kod": "P3395",
+   "nazov": "XBOX 360 OVLÁDAČ",
+   "cas": "2026-12-31T18:41:07+00:00"
+  },
+  {
+   "kod": "P3398",
+   "nazov": "XBOX 360 OVLÁDAČ",
+   "cas": "2026-12-31T18:41:07+00:00"
+  },
   {
    "kod": "HD26323",
    "nazov": "ARMY OF TWO (X360)",
@@ -1489,47 +1529,6 @@
   {
    "kod": "HD26150",
    "nazov": "KINECT DISNEYLAND ADVENTURES (X360)",
-   "cas": "2026-12-30T08:21:12+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD26017",
-   "nazov": "KINECT JOY RIDE (X360)",
-   "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "HD26204",
-   "nazov": "LEFT 4 DEAD 2 (CLASSICS) (X360)",
-   "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "HD26137",
-   "nazov": "LEGO BATMAN 2 DC SUPER HEROES (X360)",
-   "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "HD26088",
-   "nazov": "LEGO HARRY POTTER: YEARS 1-4 (PS3)",
-   "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "HD26138",
-   "nazov": "LEGO INDIANA JONES THE ORIGINAL ADVENTURES / KUNG FU PANDA (X360)",
-   "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "HD26136",
-   "nazov": "LEGO JURASSIC WORLD (X360)",
-   "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "H26527",
-   "nazov": "LEGO JURASSIC WORLD (XONE)",
-   "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "HD26144",
-   "nazov": "LEGO STAR WARS 3: THE CLONE WARS (X360)",
    "cas": "2026-12-30T08:21:12+00:00",
    "vypredane": true
   }
