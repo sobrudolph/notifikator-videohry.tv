@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-30T18:51:10+00:00",
+ "aktualizovane": "2026-12-31T00:21:14+00:00",
  "novinky": [
   {
    "kod": "HD24729",
@@ -416,7 +416,8 @@
   {
    "kod": "HD26191",
    "nazov": "HITMAN BLOOD MONEY (POŠKODENÝ COVER) (X360)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25991",
@@ -880,7 +881,8 @@
   {
    "kod": "K2795",
    "nazov": "SONY PLAYSTATION 4 FAT 500GB BEZ OVLÁDAČA",
-   "cas": "2026-12-29T10:51:10+00:00"
+   "cas": "2026-12-29T10:51:10+00:00",
+   "vypredane": true
   },
   {
    "kod": "KD0570",
@@ -1118,7 +1120,8 @@
   {
    "kod": "H26355",
    "nazov": "FIFA 20 (XONE)",
-   "cas": "2026-12-28T17:01:15+00:00"
+   "cas": "2026-12-28T17:01:15+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD25856",
