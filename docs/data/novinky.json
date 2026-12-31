@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2026-12-31T08:51:13+00:00",
+ "aktualizovane": "2026-12-31T09:31:12+00:00",
  "novinky": [
+  {
+   "kod": "K2819",
+   "nazov": "XBOX 360 S 250GB + 2 OVLÁDAČE + 2 HRY",
+   "cas": "2026-12-31T09:31:12+00:00"
+  },
   {
    "kod": "K2818",
    "nazov": "SONY PLAYSTATION 3 FAT 40GB + 2 HRY",
@@ -1518,11 +1523,6 @@
   {
    "kod": "HD25993",
    "nazov": "ASSASSIN'S CREED 2 (X360)",
-   "cas": "2026-12-28T17:01:15+00:00"
-  },
-  {
-   "kod": "HD25985",
-   "nazov": "ASSASSIN'S CREED 4 BLACK FLAG (XONE)",
    "cas": "2026-12-28T17:01:15+00:00"
   }
  ]
