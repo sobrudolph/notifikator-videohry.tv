@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-31T20:01:08+00:00",
+ "aktualizovane": "2026-12-31T21:21:07+00:00",
  "novinky": [
   {
    "kod": "P3282",
@@ -14,7 +14,8 @@
   {
    "kod": "P3277",
    "nazov": "SONY PLAYSTATION 3 OVLÁDAČ",
-   "cas": "2026-12-31T18:41:07+00:00"
+   "cas": "2026-12-31T18:41:07+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3355",
@@ -728,7 +729,8 @@
   {
    "kod": "HD26240",
    "nazov": "FIFA STREET 2 (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26248",
@@ -763,7 +765,8 @@
   {
    "kod": "HD26303",
    "nazov": "GRAND THEFT AUTO VICE CITY (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26228",
@@ -773,7 +776,8 @@
   {
    "kod": "HD26238",
    "nazov": "JAMES BOND 007: NIGHTFIRE (PLATINUM) (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26253",
@@ -951,7 +955,8 @@
   {
    "kod": "HD26242",
    "nazov": "SPIDER-MAN 2 (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26218",
@@ -1071,7 +1076,8 @@
   {
    "kod": "HD26176",
    "nazov": "ASSASSIN'S CREED BROTHERHOOD (PS3)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26202",
@@ -1465,7 +1471,8 @@
   {
    "kod": "HD26164",
    "nazov": "HITMAN ABSOLUTION (PS3)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26191",
