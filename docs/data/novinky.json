@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-31T10:01:05+00:00",
+ "aktualizovane": "2026-12-31T10:21:10+00:00",
  "novinky": [
   {
    "kod": "K2819",
@@ -171,12 +171,14 @@
   {
    "kod": "HD26230",
    "nazov": "CRASH NITRO KART (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26234",
    "nazov": "CRASH TAG TEAM RACING (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26232",
@@ -543,7 +545,8 @@
   {
    "kod": "HD26301",
    "nazov": "TONY HAWK'S UNDERGROUND (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26288",
