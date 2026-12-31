@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-31T10:21:10+00:00",
+ "aktualizovane": "2026-12-31T11:01:14+00:00",
  "novinky": [
   {
    "kod": "K2819",
@@ -9,7 +9,8 @@
   {
    "kod": "K2818",
    "nazov": "SONY PLAYSTATION 3 FAT 40GB + 2 HRY",
-   "cas": "2026-12-31T08:51:13+00:00"
+   "cas": "2026-12-31T08:51:13+00:00",
+   "vypredane": true
   },
   {
    "kod": "K2820",
@@ -198,7 +199,8 @@
   {
    "kod": "HD26296",
    "nazov": "CRISIS CORE FINAL FANTASY VII REUNION (PS5)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26535",
@@ -363,7 +365,8 @@
   {
    "kod": "HD26237",
    "nazov": "MAXIMO (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26222",
@@ -378,7 +381,8 @@
   {
    "kod": "HD26258",
    "nazov": "MINI NINJAS (X360)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26268",
@@ -515,7 +519,8 @@
   {
    "kod": "HD26278",
    "nazov": "TETRIS WORLDS (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26262",
