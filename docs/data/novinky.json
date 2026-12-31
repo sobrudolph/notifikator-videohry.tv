@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-31T09:31:12+00:00",
+ "aktualizovane": "2026-12-31T09:51:09+00:00",
  "novinky": [
   {
    "kod": "K2819",
@@ -34,7 +34,8 @@
   {
    "kod": "PD1064",
    "nazov": "SONY PLAYSTATION 1 OVLÁDAČ",
-   "cas": "2026-12-31T08:41:09+00:00"
+   "cas": "2026-12-31T08:41:09+00:00",
+   "vypredane": true
   },
   {
    "kod": "P3401",
@@ -460,12 +461,14 @@
   {
    "kod": "PD1063",
    "nazov": "SONY PLAYSTATION 1 OVLÁDAČ",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "PD1062",
    "nazov": "SONY PLAYSTATION 1 PAMÄŤOVÁ KARTA",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26280",
