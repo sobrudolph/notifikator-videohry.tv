@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-31T09:51:09+00:00",
+ "aktualizovane": "2026-12-31T10:01:05+00:00",
  "novinky": [
   {
    "kod": "K2819",
@@ -1097,12 +1097,14 @@
   {
    "kod": "HD26144",
    "nazov": "LEGO STAR WARS 3: THE CLONE WARS (X360)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26143",
    "nazov": "LEGO STAR WARS THE COMPLETE SAGA (CLASSICS) (X360)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26142",
