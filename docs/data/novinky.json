@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-31T18:41:07+00:00",
+ "aktualizovane": "2026-12-31T20:01:08+00:00",
  "novinky": [
   {
    "kod": "P3282",
@@ -194,7 +194,8 @@
   {
    "kod": "HD26371",
    "nazov": "DRAGON AGE INQUISITION (PS4)",
-   "cas": "2026-12-31T18:21:11+00:00"
+   "cas": "2026-12-31T18:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26372",
@@ -344,7 +345,8 @@
   {
    "kod": "HD26397",
    "nazov": "OVERLORD (X360)",
-   "cas": "2026-12-31T18:21:11+00:00"
+   "cas": "2026-12-31T18:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26399",
