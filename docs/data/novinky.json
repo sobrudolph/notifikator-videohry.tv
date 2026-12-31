@@ -1,6 +1,21 @@
 {
- "aktualizovane": "2026-12-31T08:21:14+00:00",
+ "aktualizovane": "2026-12-31T08:41:09+00:00",
  "novinky": [
+  {
+   "kod": "P3366",
+   "nazov": "NINTENDO WII VOLANT + HRA (WII)",
+   "cas": "2026-12-31T08:41:09+00:00"
+  },
+  {
+   "kod": "PD1064",
+   "nazov": "SONY PLAYSTATION 1 OVLÁDAČ",
+   "cas": "2026-12-31T08:41:09+00:00"
+  },
+  {
+   "kod": "P3401",
+   "nazov": "SONY PLAYSTATION 2 OVLÁDAČ",
+   "cas": "2026-12-31T08:41:09+00:00"
+  },
   {
    "kod": "P3377",
    "nazov": "NINTENDO WII VOLANT",
@@ -54,7 +69,8 @@
   {
    "kod": "HD26304",
    "nazov": "BLOODRAYNE (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26209",
@@ -1508,21 +1524,6 @@
   {
    "kod": "H26455",
    "nazov": "ASSASSIN´S CREED (PLATINUM) (PS3)",
-   "cas": "2026-12-28T17:01:15+00:00"
-  },
-  {
-   "kod": "HD26058",
-   "nazov": "BATTLEFIELD 1 (XONE)",
-   "cas": "2026-12-28T17:01:15+00:00"
-  },
-  {
-   "kod": "HD26022",
-   "nazov": "BATTLEFIELD 3 LIMITED EDITION (PS3)",
-   "cas": "2026-12-28T17:01:15+00:00"
-  },
-  {
-   "kod": "HD25901",
-   "nazov": "BOULDER DASH ROCKS! (BEZ OBALU) (DS)",
    "cas": "2026-12-28T17:01:15+00:00"
   }
  ]
