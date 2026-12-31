@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2026-12-31T00:21:14+00:00",
+ "aktualizovane": "2026-12-31T01:51:15+00:00",
  "novinky": [
   {
    "kod": "HD24729",
@@ -585,7 +585,8 @@
   {
    "kod": "HD26119",
    "nazov": "METAL GEAR SOLID HD COLLECTION (PS3)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26205",
