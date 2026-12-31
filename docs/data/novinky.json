@@ -1,6 +1,26 @@
 {
- "aktualizovane": "2026-12-31T08:11:14+00:00",
+ "aktualizovane": "2026-12-31T08:21:14+00:00",
  "novinky": [
+  {
+   "kod": "P3377",
+   "nazov": "NINTENDO WII VOLANT",
+   "cas": "2026-12-31T08:21:14+00:00"
+  },
+  {
+   "kod": "P3410",
+   "nazov": "SONY PLAYSTATION 3 MOVE OVLÁDAČ",
+   "cas": "2026-12-31T08:21:14+00:00"
+  },
+  {
+   "kod": "PD1061",
+   "nazov": "SONY PS ONE OVLÁDAČ",
+   "cas": "2026-12-31T08:21:14+00:00"
+  },
+  {
+   "kod": "P3407",
+   "nazov": "XBOX ONE NABÍJACIA STANICA PRE OVLÁDAČE",
+   "cas": "2026-12-31T08:21:14+00:00"
+  },
   {
    "kod": "HD26282",
    "nazov": "AGE OF EMPIRES 2: THE AGE OF KINGS (PS2)",
@@ -1503,27 +1523,6 @@
   {
    "kod": "HD25901",
    "nazov": "BOULDER DASH ROCKS! (BEZ OBALU) (DS)",
-   "cas": "2026-12-28T17:01:15+00:00"
-  },
-  {
-   "kod": "HD25986",
-   "nazov": "CALL OF DUTY BLACK OPS COLD WAR (XONE)",
-   "cas": "2026-12-28T17:01:15+00:00"
-  },
-  {
-   "kod": "HD25477",
-   "nazov": "CALL OF DUTY FINEST HOUR (PS2)",
-   "cas": "2026-12-28T17:01:15+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "H26415",
-   "nazov": "CALL OF DUTY GHOSTS (EN) (PS3)",
-   "cas": "2026-12-28T17:01:15+00:00"
-  },
-  {
-   "kod": "H26439",
-   "nazov": "CALL OF DUTY GHOSTS (PS3)",
    "cas": "2026-12-28T17:01:15+00:00"
   }
  ]
