@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2027-01-01T13:01:11+00:00",
+ "aktualizovane": "2027-01-01T14:01:13+00:00",
  "novinky": [
   {
    "kod": "H25447",
@@ -117,7 +117,8 @@
   {
    "kod": "HD26357",
    "nazov": "BATTLEFIELD HARDLINE (PS4)",
-   "cas": "2026-12-31T18:21:11+00:00"
+   "cas": "2026-12-31T18:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26387",
@@ -1345,7 +1346,8 @@
   {
    "kod": "HD26135",
    "nazov": "FAST & FURIOUS SHOWDOWN (X360)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26178",
