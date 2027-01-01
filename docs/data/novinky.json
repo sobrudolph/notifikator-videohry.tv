@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2027-01-01T02:01:11+00:00",
+ "aktualizovane": "2027-01-01T09:51:05+00:00",
  "novinky": [
   {
    "kod": "P3282",
@@ -318,7 +318,8 @@
   {
    "kod": "HD26423",
    "nazov": "LEGO CITY UNDERCOVER (XONE)",
-   "cas": "2026-12-31T18:21:11+00:00"
+   "cas": "2026-12-31T18:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26402",
