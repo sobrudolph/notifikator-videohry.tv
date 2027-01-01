@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2027-01-01T14:01:13+00:00",
+ "aktualizovane": "2027-01-01T15:21:06+00:00",
  "novinky": [
   {
    "kod": "H25447",
@@ -394,7 +394,8 @@
   {
    "kod": "HD26366",
    "nazov": "RED DEAD REDEMPTION 2 (PS4)",
-   "cas": "2026-12-31T18:21:11+00:00"
+   "cas": "2026-12-31T18:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26408",
