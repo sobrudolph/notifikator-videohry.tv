@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2027-01-01T12:41:08+00:00",
+ "aktualizovane": "2027-01-01T13:01:11+00:00",
  "novinky": [
   {
    "kod": "H25447",
@@ -453,7 +453,8 @@
   {
    "kod": "HD26413",
    "nazov": "THE ELDER SCROLLS ONLINE: TAMRIEL UNLIMITED (XONE)",
-   "cas": "2026-12-31T18:21:11+00:00"
+   "cas": "2026-12-31T18:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26375",
