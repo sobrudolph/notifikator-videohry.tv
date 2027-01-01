@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2027-01-01T15:21:06+00:00",
+ "aktualizovane": "2027-01-01T19:51:08+00:00",
  "novinky": [
   {
    "kod": "H25447",
@@ -208,7 +208,8 @@
   {
    "kod": "HD26393",
    "nazov": "DEAD OR ALIVE 4 (X360)",
-   "cas": "2026-12-31T18:21:11+00:00"
+   "cas": "2026-12-31T18:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26324",
@@ -315,7 +316,8 @@
   {
    "kod": "HD26392",
    "nazov": "GRAND THEFT AUTO 4 (X360)",
-   "cas": "2026-12-31T18:21:11+00:00"
+   "cas": "2026-12-31T18:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26538",
@@ -1030,7 +1032,8 @@
   {
    "kod": "HD26257",
    "nazov": "THE ELDER SCROLLS 4: OBLIVION (X360)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26300",
