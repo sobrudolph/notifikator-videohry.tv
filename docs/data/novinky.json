@@ -1,6 +1,26 @@
 {
- "aktualizovane": "2027-01-01T10:51:11+00:00",
+ "aktualizovane": "2027-01-01T11:21:08+00:00",
  "novinky": [
+  {
+   "kod": "H25447",
+   "nazov": "GRAND THEFT AUTO 5 (PS4)",
+   "cas": "2027-01-01T11:21:08+00:00"
+  },
+  {
+   "kod": "HD24657",
+   "nazov": "PARIS-DAKAR RALLY (PS2)",
+   "cas": "2027-01-01T11:21:08+00:00"
+  },
+  {
+   "kod": "HD24863",
+   "nazov": "PRISONER OF WAR (PS2)",
+   "cas": "2027-01-01T11:21:08+00:00"
+  },
+  {
+   "kod": "HD24876",
+   "nazov": "ROCKY LEGENDS (PS2)",
+   "cas": "2027-01-01T11:21:08+00:00"
+  },
   {
    "kod": "P3282",
    "nazov": "SONY PLAYSTATION 2 OVLÁDAČ",
@@ -1533,27 +1553,6 @@
    "kod": "HD26118",
    "nazov": "KILLZONE 2 (PS3)",
    "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "HD26121",
-   "nazov": "KILLZONE 3 (PS3)",
-   "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "HD26127",
-   "nazov": "KILLZONE SHADOW FALL (PS4)",
-   "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "HD26019",
-   "nazov": "KINECT ADVENTURES! (X360)",
-   "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "HD26150",
-   "nazov": "KINECT DISNEYLAND ADVENTURES (X360)",
-   "cas": "2026-12-30T08:21:12+00:00",
-   "vypredane": true
   }
  ]
 }
