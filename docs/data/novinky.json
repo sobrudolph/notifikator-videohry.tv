@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2027-01-01T09:51:05+00:00",
+ "aktualizovane": "2027-01-01T10:51:11+00:00",
  "novinky": [
   {
    "kod": "P3282",
@@ -335,7 +335,8 @@
   {
    "kod": "H26537",
    "nazov": "MIRROR´S EDGE (PS3)",
-   "cas": "2026-12-31T18:21:11+00:00"
+   "cas": "2026-12-31T18:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26370",
@@ -709,7 +710,8 @@
   {
    "kod": "HD26305",
    "nazov": "DYNASTY WARRIORS 2 (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "H26304",
@@ -1369,7 +1371,8 @@
   {
    "kod": "HD26131",
    "nazov": "FINAL FANTASY XII (PS2)",
-   "cas": "2026-12-30T08:21:12+00:00"
+   "cas": "2026-12-30T08:21:12+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26130",
