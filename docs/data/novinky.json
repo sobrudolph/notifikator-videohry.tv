@@ -1,5 +1,5 @@
 {
- "aktualizovane": "2027-01-02T07:11:07+00:00",
+ "aktualizovane": "2027-01-02T10:41:09+00:00",
  "novinky": [
   {
    "kod": "H25022",
@@ -271,7 +271,8 @@
   {
    "kod": "HD26424",
    "nazov": "FAR CRY 5 (XONE)",
-   "cas": "2026-12-31T18:21:11+00:00"
+   "cas": "2026-12-31T18:21:11+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26401",
@@ -613,7 +614,8 @@
   {
    "kod": "HD26235",
    "nazov": "CALL OF DUTY FINEST HOUR (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
+   "cas": "2026-12-31T08:11:14+00:00",
+   "vypredane": true
   },
   {
    "kod": "HD26292",
