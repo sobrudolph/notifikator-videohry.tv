@@ -1,6 +1,46 @@
 {
- "aktualizovane": "2027-01-02T18:31:10+00:00",
+ "aktualizovane": "2027-01-02T18:51:07+00:00",
  "novinky": [
+  {
+   "kod": "P3330",
+   "nazov": "NINTENDO WII OVLÁDAČ",
+   "cas": "2027-01-02T18:51:07+00:00"
+  },
+  {
+   "kod": "P3258",
+   "nazov": "SONY PLAYSTATION 2 OVLÁDAČ",
+   "cas": "2027-01-02T18:51:07+00:00"
+  },
+  {
+   "kod": "P3411",
+   "nazov": "SONY PLAYSTATION 3 NABÍJACIA STANICA",
+   "cas": "2027-01-02T18:51:07+00:00"
+  },
+  {
+   "kod": "P3391",
+   "nazov": "SONY PLAYSTATION 3 OVLÁDAČ",
+   "cas": "2027-01-02T18:51:07+00:00"
+  },
+  {
+   "kod": "P3350",
+   "nazov": "SONY PS ONE OVLÁDAČ",
+   "cas": "2027-01-02T18:51:07+00:00"
+  },
+  {
+   "kod": "P3396",
+   "nazov": "XBOX ONE OVLÁDAČ",
+   "cas": "2027-01-02T18:51:07+00:00"
+  },
+  {
+   "kod": "P3404",
+   "nazov": "XBOX ONE OVLÁDAČ",
+   "cas": "2027-01-02T18:51:07+00:00"
+  },
+  {
+   "kod": "P3406",
+   "nazov": "XBOX ONE OVLÁDAČ",
+   "cas": "2027-01-02T18:51:07+00:00"
+  },
   {
    "kod": "HD26354",
    "nazov": "187 RIDE OR DIE (PS2)",
@@ -1499,50 +1539,6 @@
    "kod": "HD26286",
    "nazov": "SBK-07: SUPERBIKE WORLD CHAMPIONSHIP (PS2)",
    "cas": "2026-12-31T08:11:14+00:00"
-  },
-  {
-   "kod": "HD26284",
-   "nazov": "SINGSTAR ABBA (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00"
-  },
-  {
-   "kod": "HD26254",
-   "nazov": "SKATE (X360)",
-   "cas": "2026-12-31T08:11:14+00:00"
-  },
-  {
-   "kod": "HD26214",
-   "nazov": "SONIC GENERATIONS (CLASSICS) (X360)",
-   "cas": "2026-12-31T08:11:14+00:00"
-  },
-  {
-   "kod": "HD26246",
-   "nazov": "SONIC MEGA COLLECTION PLUS (PS2)",
-   "cas": "2026-12-31T08:11:14+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "HD26294",
-   "nazov": "SONIC ORIGINS PLUS (PS5)",
-   "cas": "2026-12-31T08:11:14+00:00"
-  },
-  {
-   "kod": "HD26255",
-   "nazov": "SONIC UNLEASHED (X360)",
-   "cas": "2026-12-31T08:11:14+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "PD1063",
-   "nazov": "SONY PLAYSTATION 1 OVLÁDAČ",
-   "cas": "2026-12-31T08:11:14+00:00",
-   "vypredane": true
-  },
-  {
-   "kod": "PD1062",
-   "nazov": "SONY PLAYSTATION 1 PAMÄŤOVÁ KARTA",
-   "cas": "2026-12-31T08:11:14+00:00",
-   "vypredane": true
   }
  ]
 }
