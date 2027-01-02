@@ -1,6 +1,11 @@
 {
- "aktualizovane": "2027-01-01T22:51:09+00:00",
+ "aktualizovane": "2027-01-02T07:11:07+00:00",
  "novinky": [
+  {
+   "kod": "H25022",
+   "nazov": "RESIDENT EVIL 4 (PS4)",
+   "cas": "2027-01-02T07:11:07+00:00"
+  },
   {
    "kod": "H25447",
    "nazov": "GRAND THEFT AUTO 5 (PS4)",
@@ -1560,11 +1565,6 @@
   {
    "kod": "H25747",
    "nazov": "KILLZONE (PS2)",
-   "cas": "2026-12-30T08:21:12+00:00"
-  },
-  {
-   "kod": "HD26118",
-   "nazov": "KILLZONE 2 (PS3)",
    "cas": "2026-12-30T08:21:12+00:00"
   }
  ]
